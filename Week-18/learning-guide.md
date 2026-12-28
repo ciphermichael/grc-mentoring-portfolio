@@ -13,14 +13,14 @@ Managing a single compliance framework is challenging. Managing three simultaneo
 A GRC Programme is the organised, managed collection of governance, risk management, and compliance activities across an organisation. Programme management refers to the planning, coordination, resourcing, and execution of all these activities in an integrated, efficient way.
 
 The key challenge of GRC programme management is **efficiency across multiple frameworks**. Most large organisations must comply with multiple frameworks simultaneously:
-- A UK insurer might need: ISO 27001 + SOC 2 + GDPR + FCA/PRA requirements + Solvency II + DORA
+- A UK insurer might need: ISO 27001 + SOC 2 + UK GDPR + FCA/PRA requirements (including operational resilience, PS21/3 and SS1/21) + UK Solvency II (restated in the PRA Rulebook from 31 December 2024) — plus EU DORA only for EU-regulated entities
 - A UK SaaS company might need: ISO 27001 + SOC 2 + GDPR + Cyber Essentials
 
 Without programme management, each compliance requirement becomes a separate project — creating duplicate work, inconsistent documentation, confused stakeholders, and unsustainable resource demands.
 
 With programme management, overlapping requirements across frameworks are identified and addressed once, evidence is collected once and mapped to multiple frameworks, and stakeholders receive consistent, coordinated communications.
 
-**The unified control framework approach**: Most experienced GRC professionals build a **unified control library** — a single list of controls that maps to all applicable frameworks. One access review procedure satisfies: ISO 27001 A.5.18, SOC 2 CC6.3, NIST CSF PR.AA-03, and CIS Control 5.3 simultaneously. This is the core efficiency of mature GRC programme management.
+**The unified control framework approach**: Most experienced GRC professionals build a **unified control library** — a single list of controls that maps to all applicable frameworks. One access review procedure satisfies: ISO 27001 A.5.18, SOC 2 CC6.3, NIST CSF PR.AA-05, and CIS Control 5.3 simultaneously. This is the core efficiency of mature GRC programme management.
 
 ### Key Terminology
 
@@ -31,8 +31,8 @@ With programme management, overlapping requirements across frameworks are identi
 | **Unified Control Library** | Single control list mapped to multiple frameworks | "Quarterly access review" maps to ISO A.5.18, SOC 2 CC6.3, NIST PR.AA |
 | **Compliance Calendar** | Annual schedule of all compliance activities | SOC 2 observation period, ISO 27001 internal audit, GDPR DPIA reviews |
 | **Control Overlap** | Where two frameworks require the same or similar control | ISO A.8.5 (MFA) maps to SOC 2 CC6.1 maps to NIST CSF PR.AA-03 |
-| **GRC Platform** | Technology tool managing compliance activities | Vanta, Drata, ServiceNow GRC, RSA Archer |
-| **Compliance Automation** | Technology automatically collecting evidence | Vanta auto-collects MFA status from Azure AD |
+| **GRC Platform** | Technology tool managing compliance activities | Vanta, Drata, ServiceNow GRC, Archer |
+| **Compliance Automation** | Technology automatically collecting evidence | Vanta auto-collects MFA status from Microsoft Entra ID |
 | **Programme Health** | Overall status of the GRC programme | Green = on track; Amber = at risk; Red = in crisis |
 | **Stakeholder Map** | Document identifying all stakeholders and their needs | CISO (risk), CFO (cost), Legal (regulatory), IT (implementation) |
 
@@ -44,7 +44,7 @@ With programme management, overlapping requirements across frameworks are identi
 
 1. **Start with a Programme Charter** — Get board-level approval before doing anything else. The charter defines: programme scope (which frameworks, which entities), governance (who makes decisions), budget, timeline, and success criteria. Without a charter, the programme lacks authority.
 
-2. **Map all compliance obligations** — For each framework, document all requirements. Then map overlaps: where does ISO 27001 A.9 (access control) overlap with SOC 2 CC6? Where does GDPR Article 32 overlap with ISO 27001 A.5 (organizational controls)?
+2. **Map all compliance obligations** — For each framework, document all requirements. Then map overlaps: where do ISO 27001 A.5.15–A.5.18 and A.8.2–A.8.5 (access control; A.9 was the 2013 numbering) overlap with SOC 2 CC6? Where does GDPR Article 32 overlap with ISO 27001 A.5 (organizational controls)?
 
 3. **Build a unified control library** — Create a single list of controls that satisfies all framework requirements. Each control entry includes: control description, what it satisfies (ISO ref, SOC 2 criteria, NIST subcategory, GDPR article), who owns it, how it's evidenced.
 
@@ -85,14 +85,14 @@ Results: Annual compliance cost reduced by 35% to £1.17M. Audit preparation tim
 
 **Tier 2 — Enterprise GRC Platforms:**
 - **ServiceNow GRC**: Enterprise-grade; integrates with ServiceNow ITSM; expensive; high configurability.
-- **RSA Archer**: Legacy enterprise GRC; extensive; complex; requires significant configuration.
+- **Archer** (formerly RSA Archer; independent since Cinven acquired it in 2023): Long-established enterprise GRC; extensive; complex; requires significant configuration.
 - **MetricStream**: Enterprise GRC with strong risk and audit modules.
 - **IBM OpenPages**: Enterprise risk and compliance management.
 
 **Tier 3 — Audit Management:**
 - **AuditBoard**: Purpose-built audit management; strong reporting; used by internal audit teams.
 - **TeamMate+**: Audit management for internal audit departments.
-- **Galvanize**: Risk and compliance with audit workflow.
+- **Diligent (formerly Galvanize / ACL, acquired 2021)**: Risk and compliance with audit workflow.
 
 ---
 
@@ -184,4 +184,4 @@ Results: Annual compliance cost reduced by 35% to £1.17M. Audit preparation tim
 - Stakeholder management
 - Programme health dashboard
 - ISO 27001 + SOC 2 + GDPR unified approach
-- ServiceNow GRC, RSA Archer (enterprise platforms)
+- ServiceNow GRC, Archer (enterprise platforms)

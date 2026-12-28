@@ -76,15 +76,15 @@ He creates a one-page landscape report for the CISO showing the three compliance
 
 ### The Major Frameworks You Must Know
 
-**ISO/IEC 27001:2022** — The international standard for information security management systems. Published by ISO, it specifies requirements for establishing, implementing, maintaining, and continually improving an ISMS. The 2022 version has 93 Annex A controls across 4 domains. Organisations can achieve UKAS-accredited certification by passing external audits (Stage 1 + Stage 2). Used globally across all industries.
+**ISO/IEC 27001:2022** — The international standard for information security management systems. Published by ISO, it specifies requirements for establishing, implementing, maintaining, and continually improving an ISMS. The 2022 version has 93 Annex A controls across 4 themes. Organisations can achieve UKAS-accredited certification by passing external audits (Stage 1 + Stage 2). Used globally across all industries.
 
 **NIST Cybersecurity Framework (CSF) 2.0** — A voluntary framework published by the US National Institute of Standards and Technology. Version 2.0 (2024) introduced the GOVERN function, making 6 total functions: GOVERN, IDENTIFY, PROTECT, DETECT, RESPOND, RECOVER. Each function contains categories and subcategories. Widely used in US regulated industries and increasingly globally.
 
-**SOC 2** — Published by the AICPA (American Institute of Certified Public Accountants). SOC 2 audits assess a service organisation's controls against 5 Trust Services Criteria: Security (mandatory), Availability, Confidentiality, Processing Integrity, Privacy. Type I = point-in-time assessment. Type II = over a 6-12 month observation period. Essential for US enterprise SaaS sales.
+**SOC 2** — Published by the AICPA (American Institute of Certified Public Accountants). SOC 2 audits assess a service organisation's controls against 5 Trust Services Criteria: Security (mandatory), Availability, Confidentiality, Processing Integrity, Privacy. Type I = point-in-time assessment. Type II = design and operating effectiveness over a review period (the AICPA sets no fixed minimum; first reports often cover 3–6 months, mature ones 12). SOC 2 is an attestation report, not a certification. Essential for US enterprise SaaS sales.
 
-**GDPR / UK GDPR** — The General Data Protection Regulation. EU GDPR applies to organisations processing EU residents' data. UK GDPR (post-Brexit) applies to UK-based processing. Key principles: lawfulness, fairness, transparency; purpose limitation; data minimisation; accuracy; storage limitation; integrity and confidentiality; accountability. Fines up to 4% global annual turnover or €20M (whichever higher).
+**GDPR / UK GDPR** — The General Data Protection Regulation. EU GDPR applies to organisations processing EU residents' data. UK GDPR (post-Brexit) applies to UK-based processing. Key principles: lawfulness, fairness, transparency; purpose limitation; data minimisation; accuracy; storage limitation; integrity and confidentiality; accountability. Maximum fines: EU GDPR up to €20M or 4% of worldwide annual turnover; UK GDPR up to £17.5M or 4% (whichever is higher). Since 2025 the UK GDPR has been amended by the Data (Use and Access) Act 2025.
 
-**PCI-DSS v4.0** — Payment Card Industry Data Security Standard. Mandatory for any organisation that stores, processes, or transmits cardholder data. 12 requirements organised around: build and maintain secure networks, protect cardholder data, maintain a vulnerability management program, implement strong access control, monitor and test networks, maintain an information security policy.
+**PCI DSS v4.0.1** — Payment Card Industry Data Security Standard. Mandatory for any organisation that stores, processes, or transmits cardholder data. 12 requirements organised around: build and maintain secure networks, protect cardholder data, maintain a vulnerability management program, implement strong access control, monitor and test networks, maintain an information security policy.
 
 ---
 
@@ -111,7 +111,7 @@ He creates a one-page landscape report for the CISO showing the three compliance
 - **Always start with the business context** — before opening any framework document, understand what the company does, what data it holds, and what regulations apply to it.
 - **Build a compliance obligations register** in your first week on any engagement — it prevents missing regulatory requirements.
 - **Learn to speak "business risk" not "technical risk"** — say "a data breach could cost £2M in ICO fines and 3 months of reputational damage" not "we have a SQL injection vulnerability".
-- **Use the overlap between frameworks** — ISO 27001 A.9 (Access Control) maps closely to NIST CSF PR.AC and SOC 2 CC6. Doing one assessment well can inform three frameworks.
+- **Use the overlap between frameworks** — ISO 27001:2022 access control (A.5.15–A.5.18 and A.8.2–A.8.5) maps closely to NIST CSF 2.0 PR.AA (Identity Management, Authentication and Access Control) and SOC 2 CC6. Doing one assessment well can inform three frameworks.
 - **Document everything in real-time** — GRC work is only as good as its documentation. If it's not written down, it didn't happen.
 - **GitHub is your credibility** — maintaining a professional, well-documented GitHub portfolio demonstrates organisational skill and technical literacy to hiring managers.
 - **Read actual job descriptions weekly** — they tell you what frameworks, tools, and skills employers currently value.
@@ -130,8 +130,8 @@ He creates a one-page landscape report for the CISO showing the three compliance
 - [GDPR Full Text — GDPR-info.eu](https://gdpr-info.eu/) — Bookmark and reference Articles 5, 6, 32, 33, 34, 83
 - [NCSC Cyber Essentials Guidance](https://www.ncsc.gov.uk/cyberessentials/overview) — UK baseline controls framework
 - [ICO Guide to UK GDPR](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/) — The UK regulator's own guidance
-- [CIS Controls v8 Overview](https://www.cisecurity.org/controls/v8) — Free download of the 18 control groups
-- [PCI-DSS v4.0 Quick Reference Guide](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf) — 2-page summary of all 12 requirements
+- [CIS Controls v8.1 Overview](https://www.cisecurity.org/controls/v8) — Free download of the 18 control groups
+- [PCI DSS v4.0.1 Quick Reference Guide](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf) — 2-page summary of all 12 requirements
 - [AICPA SOC 2 Overview](https://us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome) — Trust Services Criteria explained
 
 ### Books
@@ -233,7 +233,7 @@ He creates a one-page landscape report for the CISO showing the three compliance
 
 - Information Security Management System (ISMS)
 - Risk appetite and risk tolerance
-- Three Lines of Defense
+- Three Lines Model
 - Regulatory obligations
 - Framework maturity assessment
 - Compliance obligations register

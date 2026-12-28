@@ -10,7 +10,7 @@ Week 23 delivers three integrated components: a unified multi-framework complian
 
 ### The Unified Compliance Matrix at Enterprise Scale
 
-By Week 18 (InsureCo), you built a unified compliance matrix for ISO 27001 + SOC 2 + GDPR. NovaTech's matrix is more complex: ISO 27001 + PCI-DSS v4.0 + GDPR. The regulatory pressure from all three simultaneously is the lived reality of a regulated UK fintech.
+By Week 18 (InsureCo), you built a unified compliance matrix for ISO 27001 + SOC 2 + GDPR. NovaTech's matrix is more complex: ISO 27001 + PCI DSS v4.0.1 + GDPR. The regulatory pressure from all three simultaneously is the lived reality of a regulated UK fintech.
 
 **Why this matrix is so valuable:**
 1. **Audit efficiency**: One access review procedure satisfies ISO 27001 A.5.18, PCI-DSS Req 7.2 (access control), and GDPR Art. 32 simultaneously. The matrix proves this overlap to auditors.
@@ -53,11 +53,11 @@ In Week 8 (DataBridge), you assessed 3 vendors. NovaTech's vendor programme is l
 
 1. **CloudPay Ltd.** — NovaTech's primary payment processor. Processes all cardholder transactions. Tier 1 (Critical). PCI-DSS L1 service provider. Access: direct cardholder data. Previous assessment: never formally assessed. Risk: Any CloudPay compromise directly exposes NovaTech cardholder data — maximum PCI-DSS and reputational risk.
 
-2. **Microsoft Azure** — Identity (Azure AD) and Office 365. Tier 1 (Critical). ISO 27001 certified; SOC 2 Type II; FedRAMP. Access: NovaTech employee credentials and corporate email. Assessment approach: Review Azure's published compliance reports (SOC 2, ISO 27001) rather than VRAQ (sub-service organisation approach).
+2. **Microsoft Azure** — Identity (Microsoft Entra ID) and Office 365. Tier 1 (Critical). ISO 27001 certified; SOC 2 Type II reports (FedRAMP is a US federal authorisation and adds little for a UK fintech). Access: NovaTech employee credentials and corporate email. Assessment approach: Review Microsoft's published compliance reports (SOC 2, ISO 27001) via the Microsoft Service Trust Portal rather than a VRAQ.
 
-3. **DataInsights Analytics** — Third-party analytics company processing NovaTech customer behavioural data for marketing analytics. Tier 1 (Critical). EU-US data transfer involved (DPA required; SCCs needed). No published certifications. This is the high-risk vendor.
+3. **DataInsights Analytics** — Third-party analytics company processing NovaTech customer behavioural data for marketing analytics. Tier 1 (Critical). UK–US restricted transfer involved (DPA required; IDTA or UK Addendum with a transfer risk assessment, unless the vendor is certified under the UK–US data bridge). No published certifications. This is the high-risk vendor.
 
-4. **LegalEagle LLP** — NovaTech's external legal counsel. Holds privileged legal communications including regulatory correspondence. Tier 2 (High). Law firm — cannot receive a full VRAQ (professional privilege); assess via limited questionnaire.
+4. **LegalEagle LLP** — NovaTech's external legal counsel. Holds privileged legal communications including regulatory correspondence. Tier 2 (High). Law firm — assess via a proportionate, limited questionnaire (privilege protects the content of advice, not the firm's security controls).
 
 5. **TalentBridge HR** — HR SaaS platform managing all 2,000 employee records including salary, performance reviews, sensitive personal data. Tier 2 (High). ISO 27001 certified. Penetration test conducted 8 months ago.
 
@@ -96,7 +96,7 @@ In Week 8 (DataBridge), you assessed 3 vendors. NovaTech's vendor programme is l
 
 ## Section 6: Resources for Week 23
 
-- [PCI-DSS v4.0 Control Objectives](https://www.pcisecuritystandards.org/document_library/) — Detailed requirements for compliance mapping
+- [PCI DSS v4.0.1 Control Objectives](https://www.pcisecuritystandards.org/document_library/) — Detailed requirements for compliance mapping
 - [ISO 27001:2022 Annex A — Full control list](https://www.iso.org/standard/27001) — Gap assessment reference
 - [GDPR Article 28 — ico.org.uk](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/accountability-framework/using-processors/) — DPA requirements
 - [NCSC: Supply Chain Security](https://www.ncsc.gov.uk/collection/supply-chain-security) — Vendor risk context
@@ -117,6 +117,6 @@ In Week 8 (DataBridge), you assessed 3 vendors. NovaTech's vendor programme is l
 7. All deliverables reference NovaTech's specific regulatory obligations
 
 **Discussion questions:**
-1. "DataInsights Analytics processes NovaTech customer data in the US with no SCCs. What is the immediate action?"
+1. "DataInsights Analytics processes NovaTech customer data in the US with no UK transfer mechanism (IDTA or UK Addendum). What is the immediate action?"
 2. "Your ISO 27001 gap assessment shows A.8.2 (Privileged Access) at maturity 1. How does this connect to your Week 22 risk register?"
 3. "Your annual audit programme has 6 audits. Which audit domain has the highest priority and why?"

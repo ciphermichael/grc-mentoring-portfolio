@@ -20,6 +20,8 @@ This assessment evaluates the organisation's cybersecurity posture against the N
 
 ## NIST CSF 2.0 Implementation Tiers
 
+*Tiers characterise how rigorous an organisation's cybersecurity risk governance and management practices are. NIST does not describe them as a maturity model; scoring subcategories against tier descriptions is a programme convention.*
+
 | Tier | Name | Description |
 |------|------|-------------|
 | **Tier 1** | Partial | Cybersecurity risk management is not formalised. Reactive approach. No risk awareness at organisational level. |
@@ -54,8 +56,8 @@ This assessment evaluates the organisation's cybersecurity posture against the N
 | Subcategory | ID | Description | Current Tier | Evidence | Gap | Recommended Action |
 |-------------|-----|-------------|-------------|---------|-----|-------------------|
 | Organisational mission is understood | GV.OC-01 | The organisational mission, objectives, stakeholders, and activities are understood and inform cyber risk management decisions | 1 | No documented security strategy | No alignment between business strategy and cybersecurity | Develop GRC Strategy document |
-| Legal requirements are identified | GV.OC-02 | Legal, regulatory, contractual requirements regarding cybersecurity — including privacy and civil liberties obligations — are understood and managed | 2 | GDPR obligations known; FCA requirements not formally documented | Regulatory obligations not comprehensively documented | Build compliance obligations register |
-| Information security strategy is aligned | GV.OC-03 | Organisational cybersecurity risk strategy risk tolerances and assumptions are established, communicated, and used to make decisions | 1 | No formal risk strategy or risk appetite statement | No risk appetite defined | Define risk appetite; communicate to all risk owners |
+| Legal requirements are identified | GV.OC-03 | Legal, regulatory, contractual requirements regarding cybersecurity — including privacy and civil liberties obligations — are understood and managed | 2 | GDPR obligations known; FCA requirements not formally documented | Regulatory obligations not comprehensively documented | Build compliance obligations register |
+| Mission informs cybersecurity risk management | GV.OC-01 | The organisational mission is understood and informs cybersecurity risk management | 1 | No formal risk strategy or risk appetite statement | No risk appetite defined | Define risk appetite; communicate to all risk owners |
 
 ### GV.RM — Risk Management Strategy
 
@@ -83,13 +85,13 @@ This assessment evaluates the organisation's cybersecurity posture against the N
 | Hardware assets inventoried | ID.AM-01 | Inventories of hardware managed by the organisation are maintained | 2 | Partial spreadsheet inventory; 3 unregistered servers | Incomplete; not automated | Implement automated asset discovery (CrowdStrike Falcon or AWS Config) |
 | Software assets inventoried | ID.AM-02 | Inventories of software, services, and systems managed by the organisation are maintained | 2 | SCCM deployed for Windows; cloud services not inventoried | Cloud and SaaS not covered | Add cloud asset discovery; shadow IT detection |
 | Network flows documented | ID.AM-03 | Representations of the organisation's authorised network communication and internal and external network data flows are maintained | 1 | No data flow maps exist | No network documentation | Commission network mapping exercise |
-| External systems catalogued | ID.AM-07 | Inventories of services provided by suppliers, components, and third parties are maintained | 1 | No vendor inventory | No supplier inventory | Build vendor register (all third parties) |
+| External systems catalogued | ID.AM-04 | Inventories of services provided by suppliers, components, and third parties are maintained | 1 | No vendor inventory | No supplier inventory | Build vendor register (all third parties) |
 
 ### ID.RA — Risk Assessment
 
 | Subcategory | ID | Description | Current Tier | Evidence | Gap | Recommended Action |
 |-------------|-----|-------------|-------------|---------|-----|-------------------|
-| Threats identified | ID.RA-01 | Vulnerabilities in assets are identified, validated, and recorded | 2 | Qualys scanner deployed; results not actioned systematically | Scanning without systematic remediation | Implement vulnerability management SLA |
+| Asset vulnerabilities identified | ID.RA-01 | Vulnerabilities in assets are identified, validated, and recorded | 2 | Qualys scanner deployed; results not actioned systematically | Scanning without systematic remediation | Implement vulnerability management SLA |
 | Cyber threat intelligence gathered | ID.RA-02 | Cyber threat intelligence is received from information sharing forums and sources | 1 | No formal threat intel programme | No threat intelligence process | Subscribe to NCSC feeds; ISAC membership |
 | Risk assessment conducted | ID.RA-05 | Threats, vulnerabilities, likelihoods, and impacts are used to understand inherent risk and inform risk response priorities | 1 | Risk register exists but 11 months old | Risk assessment not maintained | Conduct formal risk assessment; monthly updates |
 
@@ -127,8 +129,8 @@ This assessment evaluates the organisation's cybersecurity posture against the N
 
 | Subcategory | ID | Description | Current Tier | Evidence | Gap | Recommended Action |
 |-------------|-----|-------------|-------------|---------|-----|-------------------|
-| Event thresholds established | DE.AE-03 | Information is correlated from multiple sources | 1 | Events in silos; no correlation | No event correlation | SIEM implementation with correlation rules |
-| Impact estimated | DE.AE-07 | Cyber threat intelligence and other contextual information are integrated into the analysis of adverse events | 1 | No threat intelligence integration | No threat-informed detection | Integrate threat intel feeds with SIEM |
+| Information correlated from multiple sources | DE.AE-03 | Information is correlated from multiple sources | 1 | Events in silos; no correlation | No event correlation | SIEM implementation with correlation rules |
+| Threat intelligence integrated into analysis | DE.AE-07 | Cyber threat intelligence and other contextual information are integrated into the analysis of adverse events | 1 | No threat intelligence integration | No threat-informed detection | Integrate threat intel feeds with SIEM |
 
 ---
 
@@ -139,7 +141,7 @@ This assessment evaluates the organisation's cybersecurity posture against the N
 | Subcategory | ID | Description | Current Tier | Evidence | Gap | Recommended Action |
 |-------------|-----|-------------|-------------|---------|-----|-------------------|
 | Incident response plan executed | RS.MA-01 | The incident response plan is executed in coordination with relevant third parties once an incident is declared | 1 | No formal IR plan | No IR programme | Develop IR Policy, IR Plan, and 3 playbooks |
-| Incidents categorised | RS.MA-02 | Incidents are categorised and prioritised | 1 | IT handles incidents informally; no severity classification | No incident classification | Implement P1–P4 severity classification |
+| Incidents categorised | RS.MA-03 | Incidents are categorised and prioritised | 1 | IT handles incidents informally; no severity classification | No incident classification | Implement P1–P4 severity classification |
 
 ---
 
@@ -150,7 +152,7 @@ This assessment evaluates the organisation's cybersecurity posture against the N
 | Subcategory | ID | Description | Current Tier | Evidence | Gap | Recommended Action |
 |-------------|-----|-------------|-------------|---------|-----|-------------------|
 | Recovery plan executed | RC.RP-01 | The recovery portion of the incident response plan is executed once initiated from the incident response process | 1 | No documented recovery plan | No recovery planning | Develop DR plan; define RTOs/RPOs |
-| Recovery actions communicated | RC.RP-04 | The timing of restoration of affected systems or services and the status of the organisation's recovery activities are communicated to stakeholders | 1 | No communication templates | No recovery communication plan | Add communication procedures to DR plan |
+| Recovery progress communicated | RC.CO-03 | Recovery activities and progress in restoring operational capabilities are communicated to designated internal and external stakeholders | 1 | No communication templates | No recovery communication plan | Add communication procedures to DR plan |
 
 ---
 

@@ -15,6 +15,8 @@ Risk is the **potential for loss or harm** resulting from a threat exploiting a 
 The core equation every GRC professional must memorise is:
 
 > **Risk = Threat × Vulnerability × Impact**
+>
+> *This is a mnemonic for the ingredients of risk, not a formula to multiply. In the register you score **Likelihood × Impact** on defined 1–5 scales.*
 
 Or in simpler terms: a risk only materialises when a **threat** (something that can cause harm — a hacker, a fire, a disgruntled employee) exploits a **vulnerability** (a weakness in your defences — unpatched software, no MFA, lack of access reviews) and causes an **impact** (financial loss, data breach, operational disruption).
 
@@ -64,7 +66,7 @@ Sarah Mitchell joined CloudSafe Ltd. as their first GRC Analyst. CloudSafe is a 
 
 Sarah started by running a two-day risk workshop with the CISO, IT Manager, Head of Operations, and Legal Counsel. She used a structured questionnaire to identify threats relevant to a cloud storage company: ransomware, insider data theft, third-party cloud provider failure (they used AWS), accidental data deletion by customers, and GDPR non-compliance.
 
-She then produced a 5×5 risk matrix showing 22 risks. The top 3 (Critical): Ransomware encryption of customer data (Likelihood 4 × Impact 5 = 20), Third-party AWS outage (Likelihood 3 × Impact 5 = 15), Customer data leaked by misconfigured storage bucket (Likelihood 4 × Impact 4 = 16).
+She then produced a 5×5 risk matrix showing 22 risks. The top 3: Ransomware encryption of customer data (Likelihood 4 × Impact 5 = 20, Critical), Customer data leaked by misconfigured storage bucket (Likelihood 4 × Impact 4 = 16, High) and Third-party AWS outage (Likelihood 3 × Impact 5 = 15, High). On the 1–4/5–9/10–16/17–25 bands, 15 and 16 are High, not Critical.
 
 The CISO used the risk register to secure a £140,000 budget for endpoint detection and response (EDR), privileged access management (PAM), and backup hardening — exactly the controls Sarah recommended to mitigate the top 3 risks.
 
@@ -98,7 +100,9 @@ The CISO used the risk register to secure a £140,000 budget for endpoint detect
 - **PROTECT (PR)**: Controls implemented based on risk assessment findings
 - **DETECT/RESPOND/RECOVER**: Assume breach — detect incidents, respond, and recover
 
-### Risk Treatment Options (ISO 27001 Terminology)
+### Risk Treatment Options (common terms, with ISO/IEC 27005:2022 equivalents)
+
+ISO/IEC 27005:2022 calls the four options **risk modification**, **risk retention**, **risk avoidance** and **risk sharing**. The everyday terms below map to them: mitigate = modification, accept = retention, transfer = sharing, avoid = avoidance.
 
 | Treatment | Description | When to Use |
 |-----------|-------------|-------------|

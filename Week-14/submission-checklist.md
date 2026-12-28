@@ -18,11 +18,10 @@
 
 ### Deliverables Checklist
 - [ ] Incident Response Policy
-- [ ] Full Incident Response Plan
+- [ ] Incident Response Plan (full lifecycle)
 - [ ] 3 playbooks: ransomware, phishing, data breach
-- [ ] Post-Incident Review template
-- [ ] Incident metrics dashboard
-- [ ] Regulatory notification checklist
+- [ ] GDPR Breach Notification Procedure
+- [ ] BioMed Lessons Learned Report (with the Post-Incident Review template)
 
 ---
 

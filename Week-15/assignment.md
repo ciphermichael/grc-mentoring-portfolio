@@ -8,7 +8,7 @@
 | **Your Role** | GRC Analyst |
 | **Estimated Time** | 8–12 hours |
 | **Difficulty** | 🌟🌟🌟 |
-| **Frameworks** | ISO 27001 (Clause 9.1), NIST CSF 2.0, CIS Controls v8 |
+| **Frameworks** | ISO 27001 (Clause 9.1), NIST CSF 2.0, CIS Controls v8.1 |
 
 ---
 
@@ -25,12 +25,12 @@ The CFO has separately asked the CISO: "Can you quantify the return on our secur
 - Patch compliance rate (Q1): 78% | (Q2): 82% | (Q3): 86% | Target: ≥ 95% [Amber — improving]
 - Mean Time to Detect (MTTD): Q1: 19.3hr | Q2: 14.2hr | Q3: 11.8hr | Target: < 8hr [Amber — improving]
 - Phishing simulation failure rate: Q1: 28% | Q2: 19% | Q3: 14% | Target: < 10% [Amber — improving]
-- Open critical vulnerabilities >90 days: Q1: 34 | Q2: 21 | Q3: 12 | Target: 0 [Amber — improving]
+- Open critical vulnerabilities >90 days: Q1: 34 | Q2: 21 | Q3: 12 | Target: 0 [Red — improving, but 12 is above the Red threshold of >10]
 - Security awareness training completion: Q1: 88% | Q2: 91% | Q3: 94% | Target: ≥ 95% [Amber — near target]
 - Policy review compliance (within review date): Q3: 76% | Target: 100% [Red — no improvement trend data]
 - Vendor assessments completed (Tier 1, annual): 18 of 25 = 72% | Target: 100% [Red]
-- ISO 27001 gap closure rate: Q1: 8 gaps | Q2: 6 gaps | Q3: 9 gaps closed | Total remaining: 41 gaps [Amber]
-- Security incidents this quarter: P1=0, P2=2, P3=8, P4=19 | Q3 MTTR average: 6.8 hours [Green — P1=0]
+- ISO 27001 gap closure rate: Q1: 8 gaps | Q2: 6 gaps | Q3: 9 gaps closed | Total remaining: 41 gaps [Green for Q3 — 9 closed meets the ≥8/quarter threshold]
+- Security incidents this quarter: P1=0, P2=2, P3=8, P4=19 | Q3 MTTR (mean time to resolve, detection to closure) average: 6.8 hours [Green — P1=0]
 - Penetration test: Last conducted: 18 months ago | Target: Annual [Red — overdue]
 
 ---
@@ -61,7 +61,7 @@ The CFO has separately asked the CISO: "Can you quantify the return on our secur
 **Step-by-Step Instructions:**
 
 1. Create a visual dashboard (Excel, Google Sheets, or PowerPoint) with:
-   - Dashboard title: TechCorp | Q3 2025 Security Metrics Dashboard | Prepared by: [Your Name] | Classification: Confidential
+   - Dashboard title: TechCorp | Q3 2026 Security Metrics Dashboard | Prepared by: [Your Name] | Classification: Confidential
    - 10 metric rows, each showing: Metric Name | Q1 | Q2 | Q3 | Target | RAG | Trend Arrow (↑↓→)
 
 2. Apply RAG thresholds:
@@ -82,7 +82,7 @@ The CFO has separately asked the CISO: "Can you quantify the return on our secur
 
 5. Overall RAG Summary: Total Green/Amber/Red count; overall programme RAG
 
-6. Dashboard narrative (max 150 words): "Q3 2025 shows continued improvement across 7 of 10 metrics. Key areas of concern are [X] and [Y]. The positive trend in [phishing / MTTD] demonstrates the impact of [training programme / SIEM investment]. Recommended actions for Q4: [2–3 specific actions]."
+6. Dashboard narrative (max 150 words): "Q3 2026 shows continued improvement across [N] of 10 metrics (count only metrics with a Q1–Q3 trend: 5 improve steadily, 1 is volatile, 4 have no trend data). Key areas of concern are [X] and [Y]. The positive trend in [phishing / MTTD] demonstrates the impact of [training programme / SIEM investment]. Recommended actions for Q4: [2–3 specific actions]."
 
 **Quality Bar:** Dashboard is visually clear; RAG correctly applied; trend arrows accurately reflect direction; narrative is written for a non-technical board member.
 
@@ -130,7 +130,7 @@ Complete for all 10 metrics using the TechCorp data.
 **What It Is:** A 1-page summary of TechCorp's current compliance posture across their active compliance programmes.
 
 **Include:**
-- ISO 27001 gap closure progress: 41 gaps remaining; at 8 gaps/quarter, certification in 5 quarters
+- ISO 27001 gap closure progress: 41 gaps remaining; at 8 gaps/quarter that is 5.1, so 6 quarters to close all gaps, plus time for internal audit, management review and the Stage 1 and Stage 2 audits before certification
 - Policy review compliance: 76% — which policies are overdue? (Identify top 3 by risk)
 - Vendor assessment status: 7 of 25 Tier 1 vendors unassessed — name them if possible (use fictional names)
 - Penetration test: 18 months overdue — risk statement
@@ -153,7 +153,7 @@ Top 3 risks requiring board attention:
 3. 7 Tier 1 vendors unassessed — what's the risk; 90-day assessment plan
 
 **Slide 3 — Programme Progress and ROI**
-Show the improvement story: 6 metrics improving. Investment made (training, SIEM). Outcomes (phishing drop, MTTD improvement). "Our £2.8M security investment is delivering measurable improvement."
+Show the improvement story: which metrics are improving, the investment made (training, SIEM) and the outcomes (phishing drop, MTTD improvement). Claim only what the data supports: the trends show improvement alongside the investment, not a measured return on the £2.8M.
 
 **Slide 4 — ISO 27001 Certification Roadmap**
 Progress toward certification: gaps remaining, rate of closure, projected certification date.
@@ -199,7 +199,7 @@ Budget request: £35,000 for pen test.
 |-----------|------------|
 | **ISO 27001:2022 Clause 9.1** | Monitoring and measurement requirements |
 | **NIST CSF 2.0 — GOVERN.OV** | Oversight — results reviewed and used to inform strategy |
-| **CIS Controls v8** | Metrics framework for specific controls |
+| **CIS Controls v8.1** | Metrics framework for specific controls |
 
 ---
 
@@ -209,7 +209,7 @@ Budget request: £35,000 for pen test.
 - [NCSC Board Toolkit — Security Metrics](https://www.ncsc.gov.uk/collection/board-toolkit) — What boards need to see
 - [CISA: Cyber Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals) — CPG metrics framework
 - [Security Metrics by Andrew Jaquith](https://www.pearson.com/en-gb/subject-catalog/p/security-metrics/P200000009568) — The definitive book on security measurement
-- [CIS Controls v8 — Metrics per Control](https://www.cisecurity.org/controls/v8) — Control-specific measurement
+- [CIS Controls v8.1 — Metrics per Control](https://www.cisecurity.org/controls/v8) — Control-specific measurement
 - [ISO 27001:2022 Clause 9.1 Explained — Advisera](https://advisera.com/27001academy/blog/2022/06/27/how-to-monitor-measure-analyse-evaluate-your-isms/) — Performance evaluation guidance
 
 ---
@@ -220,7 +220,7 @@ Budget request: £35,000 for pen test.
 Week-15/Deliverables/
 ├── TechCorp-Security-Dashboard-Q3-2025-v1.0.xlsx
 ├── TechCorp-KPI-Framework-v1.0.xlsx
-├── TechCorp-Risk-Trend-Analysis-Q1-Q3-2025-v1.0.md
+├── TechCorp-Risk-Trend-Analysis-Q1-Q3-2026-v1.0.md
 ├── TechCorp-Compliance-Posture-Summary-Q3-2025-v1.0.md
 ├── TechCorp-Board-Briefing-Pack-Q3-2025-v1.0.pptx
 └── TechCorp-Executive-Risk-Report-Q3-2025-v1.0.md

@@ -18,7 +18,7 @@
 
 This data constitutes **special category personal data under GDPR Article 9** (health data) — the highest-risk data category, subject to the most stringent protection requirements and the most significant ICO enforcement risk.
 
-HealthTrack recently signed a commercial analytics partnership with **HealthMetrics Inc.**, a US data analytics company, to analyse anonymised patient data to improve their AI recommendation engine. This partnership involves **transferring UK health data to the United States** — a jurisdiction without a UK adequacy decision for this type of transfer. Their DPO, Sarah Nkosi, has flagged this as a potential GDPR violation.
+HealthTrack recently signed a commercial analytics partnership with **HealthMetrics Inc.**, a US data analytics company, to analyse anonymised patient data to improve their AI recommendation engine. This partnership involves **transferring UK health data to the United States** — a restricted transfer under UK GDPR. The UK–US data bridge (UK adequacy regulations) covers only US organisations certified under the UK Extension to the EU–US Data Privacy Framework; HealthMetrics is not certified, so another mechanism is needed. The data is described as "anonymised" yet treated as health data: resolve which it is, because truly anonymised data is outside UK GDPR, while pseudonymised data is still personal data. Also consider whether HealthMetrics, using the data to improve its own models, is a controller rather than a processor. Their DPO, Sarah Nkosi, has flagged this as a potential GDPR violation.
 
 Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month — all from the same solicitor representing a group of users. The solicitor has indicated the group is considering legal action over HealthTrack's data retention practices (users claim their data was retained for years after account deletion).
 
@@ -26,9 +26,9 @@ Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month �
 - Record of Processing Activities (RoPA) last updated in 2022; does not include the HealthMetrics partnership
 - Data Protection Impact Assessment (DPIA) not conducted for the HealthMetrics analytics partnership
 - Data retention schedule exists but is not enforced — deleted accounts retain data in backup systems
-- No Standard Contractual Clauses (SCCs) in place with HealthMetrics for international transfer
+- No UK transfer mechanism (IDTA, or the UK Addendum to the EU SCCs) and no transfer risk assessment in place with HealthMetrics
 - Privacy notice does not mention the analytics partnership
-- SAR response process: informal; first two SARs missed the 30-day deadline
+- SAR response process: informal; two SARs missed the one-month deadline (UK GDPR Art. 12(3): one month, extendable by two further months for complex or numerous requests)
 
 ---
 
@@ -74,7 +74,8 @@ Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month �
    - All required fields present: purposes, categories, recipients, retention, transfers, security measures?
 
    **Part 4 — Individual Rights (Articles 15–22)**
-   - SAR response process defined? 30-day deadline met? (Flag: 2 missed deadlines)
+   - SAR response process defined? One-month deadline met? Stop-the-clock rules (Art. 12A, from the Data (Use and Access) Act 2025) and reasonable and proportionate searches (Art. 15(1A)) applied? (Flag: 2 missed deadlines)
+   - Data protection complaints procedure in place? (From 19 June 2026 controllers must facilitate complaints, acknowledge them within 30 days and respond without undue delay)
    - Right to erasure process? (Flag: deleted accounts retain data in backups)
    - Right to data portability? (Users can export their health data?)
 
@@ -84,11 +85,11 @@ Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month �
    - Individual notification criteria and template exists?
 
    **Part 6 — International Transfers (Articles 44–49)**
-   - HealthMetrics US transfer: Is adequate mechanism in place? (Flag: No SCCs)
+   - HealthMetrics US transfer: Is a valid mechanism in place? (Flag: no IDTA / UK Addendum, no transfer risk assessment, not on the UK–US data bridge)
    - Transfer Impact Assessment conducted?
 
    **Part 7 — Third Party (Article 28)**
-   - DPA in place with HealthMetrics? With cloud providers? With app stores (Apple/Google)?
+   - DPA in place with HealthMetrics? With cloud providers? (App stores distribute the app; they are not normally HealthTrack's processors for in-app data — check what, if anything, they receive.)
    - Sub-processor list maintained?
 
 2. For each item: Status (Compliant/Partial/Non-Compliant/Not Applicable) | Evidence | Gap | Risk Level (Critical/High/Medium/Low) | Action | Owner | Priority
@@ -124,7 +125,7 @@ Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month �
 - Processor: HealthMetrics Inc. (US)
 - Purposes: Statistical analysis of anonymised health data to improve AI model
 - Categories of data: Anonymised health metrics (note: if re-identification risk exists, this may still be personal data)
-- Transfer mechanism: To be determined — document as "SCCs to be implemented"
+- Transfer mechanism: To be determined — document as "IDTA or UK Addendum to be implemented, with transfer risk assessment"
 
 ---
 
@@ -132,7 +133,7 @@ Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month �
 
 **What It Is:** A formal DPIA for the HealthMetrics analytics partnership as required by GDPR Article 35.
 
-**Why a DPIA is required here:** GDPR Art. 35(3) mandates a DPIA for: (a) systematic and extensive profiling; (b) large-scale processing of special category data; (c) systematic monitoring. The HealthMetrics partnership involves large-scale processing of health data (120,000 individuals) AND profiling — both triggers apply.
+**Why a DPIA is required here:** UK GDPR Art. 35(3) mandates a DPIA for: (a) systematic and extensive evaluation of personal aspects based on automated processing, including profiling, on which decisions with legal or similarly significant effects are based; (b) large-scale processing of special category data; (c) systematic monitoring of a publicly accessible area on a large scale. The ICO's list of high-risk processing adds further triggers. The HealthMetrics partnership involves large-scale processing of health data (120,000 individuals) AND profiling — both triggers apply.
 
 **DPIA structure (following ICO template):**
 
@@ -146,7 +147,7 @@ Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month �
    - Risk 4: HealthMetrics using data beyond the agreed purposes
 5. **Identify measures to address risks**:
    - For re-identification: Contractual prohibition; technical de-identification standards; right to audit
-   - For US law risk: Transfer Impact Assessment; SCCs with supplementary measures; assess if processing can occur in EU/UK
+   - For US law risk: Transfer risk assessment (UK test from 5 February 2026: protection must not be materially lower than in the UK); IDTA or UK Addendum with supplementary measures; assess if processing can occur in the UK
    - For data breach: Breach notification SLA in contract; data minimisation
 6. **DPO sign-off**: Sarah Nkosi (DPO) must review and sign off
 7. **ICO consultation**: If residual risk remains high, must consult ICO before proceeding (Art. 36)
@@ -163,13 +164,13 @@ Additionally, HealthTrack received 3 Subject Access Requests (SARs) last month �
 
 **Immediate (0–30 days) — Critical/ICO-visible:**
 - Complete DPIA for HealthMetrics partnership (mandatory before continuing data flows)
-- Halt HealthMetrics data transfer until SCCs are signed
+- Halt HealthMetrics data transfer until a UK transfer mechanism (IDTA or UK Addendum) and transfer risk assessment are in place
 - Update RoPA to include HealthMetrics
-- Fix SAR response process — assign a named owner, set up a 30-day tracking system
+- Fix SAR response process — assign a named owner, set up a one-month tracking system
 - Notify the 3 affected SAR requestors of delay with apology and revised timeline
 
 **Short-term (31–60 days):**
-- Negotiate and sign SCCs with HealthMetrics
+- Negotiate and sign the IDTA (or UK Addendum) with HealthMetrics
 - Update Privacy Notice to disclose HealthMetrics partnership and US transfer
 - Implement data retention enforcement for deleted accounts in backup systems
 - Conduct staff training on SAR handling
@@ -224,10 +225,10 @@ For each action: GDPR article addressed | Risk if not completed | Owner | Succes
 
 - [GDPR Full Text — gdpr-info.eu](https://gdpr-info.eu/) — Arts. 9, 28, 30, 33, 35, 44–49
 - [ICO: Data Protection Impact Assessments](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/data-protection-impact-assessments-dpias/) — Full DPIA guidance
-- [ICO: International Transfers Post-Brexit](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/) — SCCs and adequacy
+- [ICO: International Transfers](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/international-transfers/) — IDTA, UK Addendum, adequacy and the UK–US data bridge
 - [ICO: Record of Processing Activities](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/documentation/record-of-processing-activities/) — RoPA guidance
 - [ICO: Subject Access Requests](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/individual-rights/right-of-access/) — SAR guidance
-- [EDPB: DPIA Guidelines](https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-092022-personal-data-breach-notification_en) — Breach notification guidelines
+- [EDPB: Guidelines 9/2022 on personal data breach notification](https://edpb.europa.eu/our-work-tools/our-documents/guidelines/guidelines-092022-personal-data-breach-notification_en) — EU breach notification guidance (useful context; the ICO is the UK authority)
 - [NHS DSPT — Data Security and Protection Toolkit](https://www.dsptoolkit.nhs.uk/) — NHS health data requirements
 
 ---

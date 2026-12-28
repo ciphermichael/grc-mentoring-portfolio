@@ -19,7 +19,7 @@
 ### Deliverables Checklist
 - [ ] Executive risk dashboard (RAG status)
 - [ ] 10 cybersecurity KPIs with targets
-- [ ] Risk trend analysis (3-month)
+- [ ] Risk trend analysis (Q1–Q3, three quarters)
 - [ ] Compliance posture summary
 - [ ] Board briefing pack (5 slides)
 - [ ] Narrative executive report

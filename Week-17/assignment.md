@@ -16,17 +16,17 @@
 
 **GlobalBank PLC** is a major UK retail and commercial bank regulated by both the FCA (Financial Conduct Authority) and the PRA (Prudential Regulation Authority). They have 8,000 employees, 400 branches, 9 million personal banking customers, and £85 billion in assets under management. Their technology estate includes: a mainframe core banking system (IBM z/OS), a cloud-hosted digital banking platform (AWS eu-west-2), 8,000 Windows endpoints, Office 365, Salesforce, and a complex network of 3rd party integrations including SWIFT for international payments.
 
-The Bank's new Chief Risk Officer (CRO), Helen Nakamura, has commissioned a complete overhaul of their Enterprise Information Security Risk Assessment Programme. The FCA's DORA (Digital Operational Resilience Act) requirements have increased the regulatory bar for operational risk quantification. The PRA has also requested that GlobalBank provide quantified estimates of their top 5 cyber risks as part of the annual ICAAP (Internal Capital Adequacy Assessment Process) — meaning cyber risks must be expressed in financial terms that feed into capital adequacy calculations.
+The Bank's new Chief Risk Officer (CRO) has commissioned a complete overhaul of their Enterprise Information Security Risk Assessment Programme. The UK operational resilience regime (FCA PS21/3 and PRA SS1/21, fully in force since March 2025) has raised the regulatory bar for operational risk analysis. (DORA, the EU Digital Operational Resilience Act, applies to EU financial entities — relevant to GlobalBank only if it has EU-regulated subsidiaries.) The PRA has also requested that GlobalBank provide quantified estimates of their top 5 cyber risks as part of the annual ICAAP (Internal Capital Adequacy Assessment Process) — meaning cyber risks must be expressed in financial terms that feed into capital adequacy calculations.
 
-Helen has tasked you with: (1) designing the enterprise risk methodology, (2) applying the FAIR model to GlobalBank's top 3 cyber risks, (3) producing a risk appetite and tolerance statement, and (4) building a risk register with 25+ risks.
+The CRO has tasked you with: (1) designing the enterprise risk methodology, (2) applying the FAIR model to GlobalBank's top 3 cyber risks, (3) producing a risk appetite and tolerance statement, and (4) building a risk register with 25+ risks.
 
 **GlobalBank's known risk context:**
-- Ransomware targeting financial institutions increasing 40% year-over-year (NCSC data)
+- Ransomware targeting financial institutions increasing year-over-year (find and cite a current NCSC or industry figure — the brief's earlier "40%" had no source)
 - Core banking mainframe: last security assessment 18 months ago; privileged access unmanaged
 - SWIFT integration: nation-state actor targeting of SWIFT system has been published by NCSC
 - 3rd party risk: 15 critical vendors, 3 of which have not been assessed in over 2 years
 - Insider threat: 3 suspicious access anomalies flagged by SIEM in the last 6 months; all investigated and closed
-- Cloud security: AWS Security Hub score 73% (NIST CSF benchmark); 47 High findings open
+- Cloud security: AWS Security Hub CSPM security score 73% (against the AWS Foundational Security Best Practices / CIS standards it runs — Security Hub has no NIST CSF standard); 47 High findings open
 - GDPR: 9 million customer records; data retention practices under ICO review
 
 ---
@@ -37,12 +37,12 @@ Helen has tasked you with: (1) designing the enterprise risk methodology, (2) ap
 - [ ] Read `learning-guide.md` for Week 17 — especially the FAIR model calculation
 - [ ] Download and read the FAIR Institute's FAIR introduction at fairinstitute.org
 - [ ] Read ISO 27005:2022 overview
-- [ ] Review Verizon DBIR 2024 financial sector section for threat frequency calibration
+- [ ] Review the latest Verizon DBIR (2026) financial sector section for threat frequency calibration
 
 ### Questions to Answer Before Starting
 1. What is the difference between Annual Loss Expectancy (ALE) and Probable Loss Magnitude (PLM)?
-2. GlobalBank has 9 million customers whose data could be breached. At GDPR maximum fine (4% of global annual turnover), what is the theoretical maximum regulatory fine if a material breach occurred?
-3. DORA (Digital Operational Resilience Act) requires what from financial institutions regarding ICT risk quantification?
+2. GlobalBank has 9 million customers whose data could be breached. The UK GDPR maximum is the higher of £17.5M or 4% of total worldwide annual turnover — what turnover figure do you need, and what is the theoretical maximum? Why should a FAIR analysis weight this by its probability rather than use the maximum?
+3. What do FCA PS21/3 and PRA SS1/21 require of a UK bank (important business services, impact tolerances, mapping, scenario testing)? When would EU DORA also apply?
 4. What is a risk appetite statement and who at GlobalBank should approve it?
 5. Why must GlobalBank include secondary losses (regulatory fines, litigation) in their FAIR analysis?
 
@@ -61,7 +61,7 @@ Helen has tasked you with: (1) designing the enterprise risk methodology, (2) ap
 4. **Qualitative scoring methodology**: 5×5 likelihood × impact matrix with detailed definitions for each level:
    - Likelihood 1–5 definitions customised for a major bank (Tier 1 bank faces different probabilities than an SMB)
    - Impact 1–5 across 5 dimensions: Financial, Operational, Reputational, Regulatory, Customer Impact
-5. **Quantitative FAIR methodology**: When applied, data sources for calibration, who conducts analysis, tools used (RiskLens or manual FAIR)
+5. **Quantitative FAIR methodology**: When applied, data sources for calibration, who conducts analysis, tools used (a FAIR platform such as Safe Security, which acquired RiskLens in 2023, open-source FAIR tools, or a spreadsheet Monte Carlo model)
 6. **Risk categorisation**: IS, Operational, Compliance, Third-Party, Technology, Regulatory, Physical
 7. **Risk appetite integration**: How risk register ratings map to GlobalBank's risk appetite
 8. **Risk treatment options**: Mitigate (with specific control recommendations), Accept (documentation requirements), Transfer (cyber insurance parameters), Avoid
@@ -87,24 +87,24 @@ Helen has tasked you with: (1) designing the enterprise risk methodology, (2) ap
 **Loss Event Frequency (LEF)**: TEF × V = (15–25) × (6–12%) = 0.9–3.0 events/year. Median: ~1.8 events/year.
 
 **Primary Loss Magnitude**:
-- Revenue loss during estimated 7-day core banking outage: 8M customers × average daily transaction fee revenue × 7 days
+- Revenue loss during estimated 7-day core banking outage: 9M customers (the brief's customer count) × average daily transaction fee revenue × 7 days — the brief gives no daily fee figure, so state your assumption
 - Customer compensation costs
 - Incident response and forensics: £500K–£2M
 - Restoration costs: £1M–£4M
 - Ransom demand (if applicable): £1M–£10M
 
 **Secondary Loss Magnitude**:
-- FCA/PRA regulatory fine for operational resilience failure under DORA: £5M–£50M (historical FCA fines as calibration)
+- FCA/PRA regulatory fine for operational resilience failure (UK regime, not DORA): £5M–£50M (historical FCA fines as calibration). Fines are secondary losses: weight them by the probability that a fine follows (secondary loss event frequency × secondary loss magnitude)
 - PRA capital requirement increase
 - Reputational damage: customer attrition (estimate: 2–5% of 9M customers close accounts at average £150 lifetime value)
 - Litigation from affected customers
 - SWIFT network suspension costs
 
-**Probable Loss Magnitude (PLM)**: £18M–£65M (median: ~£32M)
+**Probable Loss Magnitude (PLM)**: £18M–£65M (median: ~£32M) — *check this: the attrition component alone (2–5% × 9M × £150) is £27M–£67.5M, so the brief's range is too low. Rebuild PLM from your own components; a simulation of the brief's inputs gives a mean nearer £66M and a P90 near £141M, depending on distribution choices*
 
-**Annual Loss Expectancy (ALE)**: LEF × PLM = 1.8 × £32M = £57.6M annualised expected loss
+**Annual Loss Expectancy (ALE)**: LEF × PLM = 1.8 × £32M = £57.6M as a quick point estimate (note: midpoint × median is not the simulated mean; an LEF of 1.8 also implies about an 83% chance of at least one core-banking encryption event a year — sense-check that against reality)
 
-**Control investment evaluation**: PAM for mainframe at £2.5M reduces vulnerability from 9% to 2%. New LEF = 0.45. New ALE = 0.45 × £32M = £14.4M. Risk reduction: £43.2M. ROI: 17:1.
+**Control investment evaluation**: PAM for mainframe at £2.5M reduces vulnerability from 9% to 2%. New LEF = 1.8 × 2/9 = 0.40. New ALE = 0.40 × £32M = £12.8M. Risk reduction: about £44.8M per year, against a £2.5M one-off cost plus running costs. Present it that way (or as NPV over the PAM's life) rather than as a single "ROI" ratio that mixes a one-off cost with a yearly benefit.
 
 **Write up all 3 FAIR analyses** (Risk 2 = SWIFT system compromise by nation-state actor; Risk 3 = Insider data theft by authorised user) using the same structured format as Risk 1. Calibrate using appropriate threat data for each scenario.
 
@@ -184,7 +184,7 @@ For each top 5 risk:
 | **FAIR Model** | Quantitative risk analysis for top 3 risks |
 | **ISO 27005:2022** | Risk assessment methodology framework |
 | **ISO 27001:2022** | Risk treatment and risk register format |
-| **FCA/PRA DORA** | Regulatory context requiring operational risk quantification |
+| **FCA PS21/3 / PRA SS1/21** | UK operational resilience regime (EU DORA only if EU entities are in scope) |
 
 ---
 
@@ -193,10 +193,10 @@ For each top 5 risk:
 - [FAIR Institute: Introduction to FAIR](https://www.fairinstitute.org/what-is-fair) — Free methodology overview
 - [Open FAIR Body of Knowledge](https://www.opengroup.org/forum/open-fair-forum) — Open standard FAIR documentation
 - [ISO 27005:2022 Overview](https://www.iso.org/standard/80585.html) — Risk management standard
-- [Verizon DBIR 2024 — Financial Sector](https://www.verizon.com/business/resources/reports/dbir/) — Threat frequency calibration
-- [FCA: Operational Resilience Guidance](https://www.fca.org.uk/firms/operational-resilience) — DORA context
+- [Verizon DBIR (latest edition) — Financial Sector](https://www.verizon.com/business/resources/reports/dbir/) — Threat frequency calibration
+- [FCA: Operational Resilience](https://www.fca.org.uk/firms/operational-resilience) — UK operational resilience regime
 - [NCSC: UK Financial Sector Threat Intelligence](https://www.ncsc.gov.uk/sector/finance) — UK financial sector threats
-- [RiskLens: FAIR Analysis Examples](https://www.risklens.com/resources) — FAIR calculation examples
+- [FAIR Institute](https://www.fairinstitute.org/) — FAIR calculation examples (RiskLens was acquired by Safe Security in July 2023; the old risklens.com resources may redirect)
 
 ---
 

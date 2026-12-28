@@ -28,7 +28,7 @@
 
 - Compliance program structure
 - Gap assessment methodology
-- PCI-DSS v4.0 overview
+- PCI DSS v4.0.1 overview
 - GDPR key requirements
 - Evidence collection and tracking
 - Remediation roadmap building
@@ -101,4 +101,4 @@ Example completed evidence is in [`/Example-Evidence`](../Example-Evidence/).
 
 ---
 
-*Week 4 of 24 | Phase 1: Foundations | Frameworks: PCI-DSS v4.0 | GDPR*
+*Week 4 of 24 | Phase 1: Foundations | Frameworks: PCI DSS v4.0.1 | GDPR*

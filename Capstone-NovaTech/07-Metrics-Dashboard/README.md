@@ -41,7 +41,7 @@ This folder contains NovaTech Corp's security metrics dashboard deliverables pro
 
 - ISO 27001:2022 Clause 9.1 (Monitoring and measurement)
 - NIST CSF 2.0 — GOVERN.OV (Oversight)
-- CIS Controls v8 — Implementation metrics
+- CIS Controls v8.1 — Implementation metrics
 
 ## Instructions
 

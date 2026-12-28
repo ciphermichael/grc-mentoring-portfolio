@@ -8,7 +8,7 @@
 | **Your Role** | GRC Analyst |
 | **Estimated Time** | 8–12 hours |
 | **Difficulty** | 🌟🌟🌟 |
-| **Frameworks** | NIST CSF 2.0, ISO 27001 (cross-mapping), CIS Controls v8 |
+| **Frameworks** | NIST CSF 2.0, ISO 27001 (cross-mapping), CIS Controls v8.1 |
 
 ---
 
@@ -47,7 +47,7 @@ Dr. Kim has chosen NIST CSF 2.0 as the assessment framework for three reasons: (
 2. CloudFirst manages client environments. Which CSF function most directly addresses supply chain and third-party risk?
 3. If CloudFirst has no incident response plan, what tier would you assign to the RESPOND function?
 4. How does NIST CSF 2.0 map to ISO 27001 Annex A controls?
-5. What does "GV.RM" mean and why is it the most important GV subcategory for CloudFirst?
+5. What does "GV.RM" mean, and why is it arguably the most important GOVERN category for CloudFirst? (GV.RM is a Category; its Subcategories are GV.RM-01 to GV.RM-07.)
 
 ---
 
@@ -165,7 +165,7 @@ Dr. Kim has chosen NIST CSF 2.0 as the assessment framework for three reasons: (
 |-----------|------------|
 | **NIST CSF 2.0** | Full 6-function maturity assessment; CSF Profile development |
 | **ISO 27001:2022** | Cross-mapping to show dual-framework value |
-| **CIS Controls v8** | Referenced as informative resource for control recommendations |
+| **CIS Controls v8.1** | Referenced as informative resource for control recommendations |
 
 ---
 
@@ -177,7 +177,7 @@ Dr. Kim has chosen NIST CSF 2.0 as the assessment framework for three reasons: (
 - [NIST CSF 2.0 FAQ — What Changed from 1.1](https://www.nist.gov/cyberframework/csf-20-faqs) — Official change summary
 - [Axio360 Free CSF Assessment](https://axio.com/cyber-risk-assessment/) — Online CSF assessment tool
 - [Verizon DBIR 2024](https://www.verizon.com/business/resources/reports/dbir/) — For DETECT/RESPOND context
-- [AWS Security Hub — NIST CSF Compliance Checks](https://docs.aws.amazon.com/securityhub/latest/userguide/nist-standard.html) — Cloud-specific CSF implementation
+- [AWS Security Hub CSPM — NIST SP 800-53 Rev 5 standard](https://docs.aws.amazon.com/securityhub/latest/userguide/nist-standard.html) — automated checks against SP 800-53 controls, which map to CSF via informative references (Security Hub has no CSF standard)
 
 ---
 

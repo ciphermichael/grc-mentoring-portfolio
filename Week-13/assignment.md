@@ -14,7 +14,7 @@
 
 ## Scenario Brief — Read This Carefully
 
-**GlobalLogistics Ltd.** is a 24/7 UK logistics and supply chain management company employing 3,500 people. They operate logistics services for 180 corporate clients including major retailers (Next, Marks & Spencer) and pharmaceutical distributors. Their operations run continuously — 24 hours a day, 7 days a week, 365 days a year. Any system downtime has immediate financial consequences including £85,000 per hour in lost revenue and contractual penalties.
+**GlobalLogistics Ltd.** is a 24/7 UK logistics and supply chain management company employing 3,500 people. They operate logistics services for 180 corporate clients including major high-street retailers and pharmaceutical distributors. Their operations run continuously — 24 hours a day, 7 days a week, 365 days a year. Any system downtime has immediate financial consequences including £85,000 per hour in lost revenue and contractual penalties.
 
 GlobalLogistics manages 8 regional distribution centres across the UK, a fleet management platform tracking 2,400 vehicles in real-time, a customer order management system processing 45,000 shipments per day, and a temperature monitoring system for pharmaceutical shipments (critical for regulatory compliance with MHRA).
 
@@ -29,7 +29,7 @@ GlobalLogistics has no formal Business Continuity Management System (BCMS). They
 - Warehouse Management System (WMS) — On-premise at 8 distribution centres; site-by-site backups; no central DR
 - Finance System (SAP) — AWS hosted; 4-hourly backup; no tested recovery plan
 - HR System (Workday) — SaaS; provider-managed backup; Workday SLA = 99.9% uptime
-- Communication Platform (Microsoft Teams + Exchange) — M365; Microsoft SLA; 30-day recycle bin
+- Communication Platform (Microsoft Teams + Exchange) — M365; Microsoft SLA; 30-day recycle bin (note: an uptime SLA and a recycle bin are not a backup or a recovery capability — assess whether a third-party M365 backup is needed)
 - Customer Portal — AWS hosted; daily backup
 
 ---
@@ -39,7 +39,7 @@ GlobalLogistics has no formal Business Continuity Management System (BCMS). They
 ### Pre-Work Checklist
 - [ ] Read `learning-guide.md` for Week 13 — especially the RTO/RPO/MTD/MBCO definitions
 - [ ] Read ISO 22301:2019 Clause 8.2 overview
-- [ ] Read the BCI Good Practice Guidelines BIA chapter
+- [ ] Read the BCI Good Practice Guidelines BIA chapter (BCI member resource; use ISO/TS 22317 or your mentor's copy if you don't have access)
 - [ ] Understand the formula: RTO must always be < MTD
 
 ### Questions to Answer Before Starting
@@ -125,9 +125,9 @@ GlobalLogistics has no formal Business Continuity Management System (BCMS). They
 
 **Process 3: Temperature Monitoring (Pharmaceutical)**
 - MHRA requires continuous temperature records for pharmaceutical shipments
-- If offline, all pharmaceutical shipments must halt (regulatory requirement)
+- If offline, pharmaceutical shipments cannot be shown to stay in their temperature range: MHRA Good Distribution Practice and client quality agreements require temperature records, so affected shipments may have to be quarantined or halted
 - Financial: £120,000/hour (pharmaceutical shipments highest-value)
-- MTD: 2 hours (regulatory requirement to halt if monitoring fails)
+- MTD: 2 hours (GDP and client quality agreements)
 - Recommended RTO: 30 minutes | RPO: 5 minutes
 - Current state: 15-minute snapshots → RPO acceptable; no tested recovery plan → GAP
 
@@ -146,7 +146,7 @@ GlobalLogistics has no formal Business Continuity Management System (BCMS). They
 | Temp Monitoring | Critical | 2hr | 30min | 5min | Minimum viable monitoring for pharma | 15min | Unknown | PARTIAL — needs test |
 [Continue for all 8 processes]
 
-**Below the table**: A prioritised recovery sequence — the order in which processes should be recovered in a disaster. (Temp Monitoring first due to 2hr MTD, then OMS, then Fleet.)
+**Below the table**: A prioritised recovery sequence — the order in which processes should be recovered in a disaster. (Temp Monitoring first due to 2hr MTD, then OMS, then Fleet — but check dependencies: any shared infrastructure these systems need must come first or in parallel.)
 
 ---
 
@@ -204,8 +204,8 @@ Write in business language: no acronyms without explanation. Focus on: £ impact
 ## Week-Specific Resources
 
 - [ISO 22301:2019 Overview — iso.org](https://www.iso.org/standard/75106.html) — BCMS standard
-- [BCI Good Practice Guidelines — BIA Chapter](https://www.thebci.org/knowledge/good-practice-guidelines.html) — Free from BCI
-- [CISA: Business Continuity Planning](https://www.cisa.gov/business-continuity-planning) — US guidance with BIA methodology
+- [BCI Good Practice Guidelines](https://www.thebci.org/certification-training/good-practice-guidelines-2018.html) — BIA chapter (BCI member / paid resource)
+- [ISO/TS 22317:2021 — BIA Guidelines](https://www.iso.org/standard/79000.html) — BIA methodology standard (the former CISA link no longer resolves)
 - [NCSC: Incident Management Guidance](https://www.ncsc.gov.uk/guidance/incident-management) — UK BC guidance
 - [AWS Disaster Recovery Guide](https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html) — Technical DR options (relevant to strategy options)
 - [MHRA: Cold Chain Management](https://www.gov.uk/guidance/good-distribution-practice) — Pharmaceutical temperature monitoring context

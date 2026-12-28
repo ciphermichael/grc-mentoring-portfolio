@@ -16,7 +16,7 @@
 
 ## 📚 Learning Objectives
 
-- [ ] Understand CIS Controls v8: 18 groups
+- [ ] Understand CIS Controls v8.1: 18 groups
 - [ ] Assess against IG1 and IG2
 - [ ] Map CIS to ISO 27001 and NIST CSF
 - [ ] Build a unified compliance matrix
@@ -26,7 +26,7 @@
 
 ## 📖 Topics Covered This Week
 
-- CIS Controls v8 structure
+- CIS Controls v8.1 structure
 - Implementation Groups: IG1, IG2, IG3
 - Top controls: asset inventory, access, patching, logging
 - CIS Benchmarks for hardening
@@ -47,7 +47,7 @@ Read the full scenario brief in [`assignment.md`](./assignment.md) before starti
 
 ## 📋 Assignment Deliverables
 
-- [ ] CIS Controls v8 Assessment (IG1 + IG2)
+- [ ] CIS Controls v8.1 Assessment (IG1 + IG2)
 - [ ] Cross-framework mapping (CIS → ISO → NIST)
 - [ ] Implementation roadmap
 - [ ] Executive summary
@@ -101,4 +101,4 @@ Example completed evidence is in [`/Example-Evidence`](../Example-Evidence/).
 
 ---
 
-*Week 16 of 24 | Phase 3: Audit & Control Testing | Frameworks: CIS Controls v8 | ISO 27001 | NIST CSF*
+*Week 16 of 24 | Phase 3: Audit & Control Testing | Frameworks: CIS Controls v8.1 | ISO 27001 | NIST CSF*

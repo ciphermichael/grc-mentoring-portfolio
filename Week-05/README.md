@@ -19,7 +19,7 @@
 - [ ] Understand ISO 27001:2022 structure: Clauses 4–10 and Annex A
 - [ ] Conduct a Statement of Applicability (SoA)
 - [ ] Define ISMS scope
-- [ ] Map all 93 controls across 4 domains
+- [ ] Map all 93 controls across 4 themes
 - [ ] Plan an ISO 27001 implementation
 
 ---
@@ -52,7 +52,7 @@ Read the full scenario brief in [`assignment.md`](./assignment.md) before starti
 - [ ] Statement of Applicability (all 93 controls)
 - [ ] Gap Assessment with maturity scoring (0–5)
 - [ ] Top 10 critical gaps with recommendations
-- [ ] ISO 27001 Implementation Roadmap (8-week plan)
+- [ ] ISO 27001 Implementation Roadmap (12-month plan, per assignment.md)
 
 > See [`assignment.md`](./assignment.md) for detailed instructions and templates to use.
 

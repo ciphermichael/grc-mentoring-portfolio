@@ -31,8 +31,8 @@ This means a GRC professional assessing a cloud-hosted company cannot just revie
 AI Governance is the framework of policies, processes, and controls that organisations implement to ensure AI systems are developed, deployed, and operated in ways that are ethical, accountable, transparent, and legally compliant.
 
 The need for AI governance is driven by:
-- **GDPR/UK GDPR**: Article 22 restricts automated decision-making that significantly affects individuals
-- **EU AI Act** (2024): Classifies AI systems by risk (Minimal, Limited, High, Unacceptable) with different governance requirements
+- **UK GDPR / EU GDPR**: UK GDPR Arts. 22A–22D (in force 5 February 2026, replacing Art. 22) regulate solely automated decisions with legal or similarly significant effects — tightly restricted for special category data, otherwise allowed with safeguards (information, representations, human intervention, contest). EU GDPR Art. 22 still applies to EU data subjects
+- **EU AI Act** (Regulation (EU) 2024/1689): Classifies AI systems by risk (minimal, limited/transparency, high, unacceptable). Prohibitions apply from February 2025 and transparency duties (Art. 50) from 2 August 2026; after the AI Omnibus (Regulation (EU) 2026/1744), Annex III high-risk obligations apply from 2 December 2027 and Annex I from 2 August 2028
 - **NIST AI RMF** (2023): A framework for managing AI risk — GOVERN, MAP, MEASURE, MANAGE
 - **Business risk**: AI hallucinations, bias, data poisoning, and model opacity can cause significant harm
 
@@ -47,7 +47,7 @@ The need for AI governance is driven by:
 | **AWS Config** | AWS service monitoring resource configurations | Checks if MFA is enabled on all IAM users |
 | **AI RMF** | NIST AI Risk Management Framework (2023) | GOVERN, MAP, MEASURE, MANAGE functions |
 | **EU AI Act** | EU regulation classifying and regulating AI systems | High-risk AI requires conformity assessment |
-| **GDPR Art. 22** | Restrictions on automated decision-making | Credit scoring AI must allow human review |
+| **UK GDPR Arts. 22A–22D** (EU: Art. 22) | Rules on solely automated decisions with significant effects | Credit scoring AI must offer human intervention and a way to contest |
 | **AI Risk** | Risks specific to AI systems | Hallucination, bias, data poisoning, opacity |
 | **Algorithmic Bias** | AI producing systematically unfair outcomes | Loan rejection AI disproportionately rejecting minorities |
 | **Model Card** | Documentation of an AI model's purpose, training, and limitations | Required by some AI governance frameworks |
@@ -65,7 +65,7 @@ The need for AI governance is driven by:
 
 3. **Obtain cloud provider compliance documentation** — AWS, Azure, and GCP all publish SOC 2 reports, ISO 27001 certificates, and compliance documentation via their compliance portals (AWS Artifact, Microsoft Trust Center, GCP Compliance Reports).
 
-4. **Assess cloud configuration against CIS Benchmarks** — The CIS Benchmark for AWS (Level 1 and Level 2) provides specific configuration requirements for 497 AWS services. Use AWS Security Hub or a CSPM tool to score current compliance.
+4. **Assess cloud configuration against CIS Benchmarks** — The CIS Benchmark for AWS (Level 1 and Level 2) provides specific configuration recommendations for core AWS services (IAM, storage, logging, monitoring, networking). Use AWS Security Hub or a CSPM tool to score current compliance.
 
 5. **Review IAM configuration** — IAM is the most common source of cloud security failures. Check: Are all IAM users using MFA? Are there any users/roles with AdministratorAccess policy? Are root account credentials protected? Is least privilege applied?
 
@@ -87,7 +87,7 @@ The need for AI governance is driven by:
    - **MEASURE**: Assess and monitor AI risk using quantitative and qualitative metrics
    - **MANAGE**: Respond to identified AI risks; implement controls; document
 
-4. **GDPR Article 22 compliance** — If AI makes or significantly influences decisions about individuals (credit, insurance, employment), ensure: legal basis (Art. 6); right to explanation; human review available.
+4. **Automated decision-making compliance (UK GDPR Arts. 22A–22D)** — If AI makes solely automated decisions with legal or similarly significant effects (credit, insurance, employment), ensure: lawful basis (Art. 6); information about the decision; the ability to make representations, obtain human intervention and contest the decision.
 
 5. **AI security controls** — Protect AI systems against adversarial attacks (prompt injection, data poisoning, model extraction); implement input validation; monitor model behaviour.
 
@@ -97,7 +97,9 @@ The need for AI governance is driven by:
 
 ## Section 3: Framework Deep Dive
 
-### NIST AI RMF 2.0 (2024)
+### NIST AI RMF 1.0 (January 2023) and the Generative AI Profile (NIST AI 600-1, July 2024)
+
+*There is no "AI RMF 2.0". The AI RMF is voluntary.*
 
 **GOVERN (GV)**: Cross-cutting function — policies, processes, plans, and procedures for organisational AI risk management
 - GV.1: Organisational policies and practices are in place to govern the organisation's AI
@@ -115,16 +117,16 @@ The need for AI governance is driven by:
 - MG.1: Risks based on assessments are prioritised and addressed
 - MG.4: Identified risks in AI systems are managed
 
-### CIS AWS Foundations Benchmark (Level 1 key controls)
+### CIS AWS Foundations Benchmark (Level 1 key controls — v5.0.0 numbering)
 
 | Check | Control | Risk if Fails |
 |-------|---------|---------------|
-| 1.1 | Avoid root account usage | Root compromise = total account takeover |
+| 1.6 | Eliminate root user use for administrative and daily tasks | Root compromise = total account takeover |
 | 1.4 | MFA enabled for root account | Root without MFA = critical vulnerability |
-| 1.10 | MFA enabled for all IAM users | Account takeover risk |
-| 2.1.1 | S3 buckets not publicly accessible | Data exposure to internet |
+| † | MFA enabled for all IAM console users (look up v5.0.0 ID) | Account takeover risk |
+| 2.1.4 | S3 Block Public Access enabled | Data exposure to internet |
 | 3.1 | CloudTrail enabled in all regions | Audit trail gap |
-| 4.1 | No unrestricted inbound access on SSH | Exposed attack surface |
+| 5.x † | No unrestricted inbound SSH (networking is section 5 in v5.0.0) | Exposed attack surface |
 
 ---
 
@@ -134,7 +136,7 @@ The need for AI governance is driven by:
 
 2. **Ignoring IaC (Infrastructure-as-Code) security.** If your company uses Terraform or CloudFormation to provision cloud resources, misconfigurations in the IaC code become production vulnerabilities. IaC security scanning (Checkov, tfsec) is a critical GRC control.
 
-3. **Treating AI governance as optional.** The EU AI Act is law in the EU (affecting UK companies selling to EU). GDPR Article 22 is already in force. AI governance is not aspirational — it is a regulatory requirement.
+3. **Treating AI governance as optional.** The EU AI Act is law in the EU (affecting UK companies selling to EU). UK GDPR Arts. 22A–22D (and EU GDPR Art. 22) already apply. AI governance is not aspirational — it is a regulatory requirement.
 
 4. **Applying traditional GRC controls to AI systems without adaptation.** A security policy that requires "all data to be encrypted at rest" needs to address whether training data for AI models meets this requirement.
 
@@ -146,10 +148,10 @@ The need for AI governance is driven by:
 
 ## Section 5: Professional Tips From Experienced GRC Analysts
 
-- **AWS Security Hub is your cloud GRC friend** — it aggregates findings from AWS Config, GuardDuty, and Inspector against NIST CSF, CIS AWS Benchmark, and other standards. It's the starting point for cloud GRC assessment.
+- **AWS Security Hub CSPM is your cloud GRC friend** — it aggregates findings from AWS Config, GuardDuty and Inspector and checks against AWS Foundational Security Best Practices, CIS AWS Foundations, NIST SP 800-53 Rev 5 and PCI DSS (there is no NIST CSF standard; map via SP 800-53). It's the starting point for cloud GRC assessment.
 - **Request cloud provider compliance documentation** — AWS Artifact, Microsoft Trust Center, and GCP Compliance Reports provide provider-side SOC 2 reports and ISO 27001 certificates. Use them as your provider attestation.
-- **The CIS AWS Benchmark Level 1 is achievable for most companies** — 80% of Level 1 checks can be automated using AWS Config rules and AWS Security Hub.
-- **NIST AI RMF is the framework to use for AI governance** — it aligns with the EU AI Act risk categories and is increasingly required by regulators.
+- **The CIS AWS Benchmark Level 1 is achievable for most companies** — most Level 1 checks can be automated using AWS Config rules and Security Hub CSPM; the rest need manual review.
+- **NIST AI RMF is the framework to use for AI governance** — it is voluntary, but widely used and maps well onto EU AI Act and ISO/IEC 42001 requirements.
 - **Build an AI register before you need it** — catalogue all AI systems in use now. In 2 years, regulators will expect it.
 - **AI hallucination is a GRC risk** — if your company uses AI for any customer-facing or regulated decision, "the AI said so" is not a valid explanation to a regulator. Human oversight controls are essential.
 
@@ -187,7 +189,7 @@ The need for AI governance is driven by:
 - 20 min: Shared responsibility model — use AWS diagram; work through 5 services (EC2, S3, RDS, Lambda, IAM) and identify what's provider vs customer responsibility for each
 - 20 min: CIS AWS Benchmark — walk through the top 10 Level 1 controls together; discuss what each requires technically
 - 20 min: NIST AI RMF — walk through all 4 functions; for each, give a TechVenture AI use case example
-- 15 min: GDPR Article 22 — work through: "TechVenture uses AI to score customer support tickets as 'urgent/not urgent'. Does this trigger Article 22?"
+- 15 min: UK GDPR Arts. 22A–22D — work through: "TechVenture uses AI to score customer support tickets as 'urgent/not urgent'. Does this trigger Article 22?"
 - 15 min: AI risk register exercise — identify 5 AI risks together for TechVenture
 
 ### Session B Focus (60 min)
@@ -208,7 +210,7 @@ The need for AI governance is driven by:
 3. "What is the CIS AWS Foundations Benchmark?"
 4. "What are the key cloud IAM security risks?"
 5. "What is the NIST AI RMF?"
-6. "What does GDPR Article 22 say about AI?"
+6. "What does UK GDPR Arts. 22A–22D say about AI?"
 7. "What is the EU AI Act and how does it classify AI risk?"
 8. "How do you assess a cloud-native company for ISO 27001 compliance?"
 9. "What cloud security tools have you worked with?"
@@ -223,6 +225,6 @@ The need for AI governance is driven by:
 - AWS Security Hub / Microsoft Defender for Cloud
 - NIST AI RMF — GOVERN, MAP, MEASURE, MANAGE
 - EU AI Act — risk classification
-- GDPR Article 22 — automated decision-making
+- UK GDPR Arts. 22A–22D — automated decision-making
 - AI governance policy
 - IaC security (Terraform, CloudFormation)

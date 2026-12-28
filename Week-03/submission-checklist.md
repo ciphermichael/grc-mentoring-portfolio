@@ -21,7 +21,7 @@
 - [ ] RACI Matrix for all security roles
 - [ ] Committee charters (Risk + Security Steering)
 - [ ] KPI/KRI dashboard template
-- [ ] Three Lines of Defense diagram
+- [ ] Three Lines Model diagram
 
 ---
 
@@ -44,7 +44,7 @@ Rate yourself on each objective (1–5):
 | Objective | Self-Rating (1–5) | Notes |
 |-----------|------------------|-------|
 | Design a cybersecurity governance structure... | __ / 5 | |
-| Apply the Three Lines of Defense model... | __ / 5 | |
+| Apply the Three Lines Model... | __ / 5 | |
 | Create a RACI matrix for GRC roles... | __ / 5 | |
 | Draft governance committee charters... | __ / 5 | |
 | Define KPIs and KRIs for security... | __ / 5 | |

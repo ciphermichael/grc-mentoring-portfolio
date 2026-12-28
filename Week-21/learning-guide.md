@@ -25,7 +25,7 @@ Building an enterprise GRC programme from scratch is different in kind, not just
 When an assessor looks at your capstone, they are evaluating whether your GRC Strategy document looks like something a real CISO would present to a real board. The markers of enterprise-grade work:
 
 1. **Board language**: The strategy is written for non-technical executives. Business risk, not technical detail. Financial impact, not vulnerability counts.
-2. **Specific and measurable**: "Reduce our risk exposure" is not a strategic objective. "Achieve ISO 27001 certification by Q4 2025 and SOC 2 Type II readiness by Q2 2026" is.
+2. **Specific and measurable**: "Reduce our risk exposure" is not a strategic objective. "Achieve ISO 27001 certification by Q4 2027 and SOC 2 Type II readiness by Q2 2028" is.
 3. **Financially grounded**: All recommendations include estimated investment, resource requirements, and expected business benefit.
 4. **Regulatory aware**: The strategy explicitly addresses NovaTech's regulatory environment (FCA, UK GDPR, PCI-DSS) rather than treating compliance generically.
 5. **Internally consistent**: The governance structure supports the strategy; the operating model resources the governance; the roadmap delivers the strategy.
@@ -52,14 +52,14 @@ When an assessor looks at your capstone, they are evaluating whether your GRC St
 ### Security Governance Framework
 
 **What makes it enterprise-grade:**
-- Three Lines of Defense explicitly applied to NovaTech's org structure (name the specific NovaTech teams in each line)
+- Three Lines Model explicitly applied to NovaTech's org structure (name the specific NovaTech teams in each line)
 - Committee structure with real operating cadences: Board Risk Committee (quarterly), Security Steering Group (monthly), Security Operations Forum (bi-weekly)
 - Reporting lines that give the CISO appropriate authority and board access
 - RACI matrix covering 15+ specific GRC activities
 - Policy hierarchy architecture
 
 **Common weaknesses to avoid:**
-- Generic Three Lines of Defense without naming NovaTech-specific roles
+- Generic Three Lines Model without naming NovaTech-specific roles
 - Committee structure without operating rules (quorum, decision authority, agenda template)
 - RACI with multiple "Accountable" entries (only one per activity)
 - Governance framework that mirrors a GDPR blog post rather than NovaTech's actual context
@@ -75,7 +75,7 @@ When an assessor looks at your capstone, they are evaluating whether your GRC St
 ### Regulatory Obligations Register
 
 **What makes it enterprise-grade:**
-- Every specific regulation mapped: FCA PS21/3 (operational resilience), UK GDPR, PCI-DSS v4.0, Companies Act 2006 cyber provisions, DORA (if applicable)
+- Every specific regulation mapped: FCA PS21/3 (operational resilience), UK GDPR, PCI DSS v4.0.1, Companies Act 2006 directors' duties (ss.172/174), EU DORA only if NovaTech has EU-regulated entities (it is EU law)
 - For each obligation: Specific requirement, enforcement body, deadline, current compliance status, gap, owner
 - Not a general list of frameworks — specific regulatory requirements with specific deadlines
 
@@ -140,7 +140,7 @@ The Week 24 board presentation will require you to distill the entire capstone i
 - [OCEG GRC Capability Model](https://www.oceg.org/resources/grc-capability-model-red-book/) — The definitive enterprise GRC programme model
 - [FCA: Operational Resilience PS21/3](https://www.fca.org.uk/publications/policy-statements/ps21-3-operational-resilience-financial-sector) — NovaTech's primary regulatory context
 - [NCSC: Board Toolkit for Cyber Governance](https://www.ncsc.gov.uk/collection/board-toolkit) — What board-level GRC looks like
-- [PCI SSC: PCI-DSS v4.0 for Fintechs](https://www.pcisecuritystandards.org/) — NovaTech's payment compliance context
+- [PCI SSC: PCI DSS v4.0.1 for Fintechs](https://www.pcisecuritystandards.org/) — NovaTech's payment compliance context
 - [UK FCA: Cybersecurity Guidance](https://www.fca.org.uk/firms/cyber-security) — UK fintech regulatory expectations
 
 ### Books for Senior GRC Thinking
@@ -159,7 +159,7 @@ The Week 24 board presentation will require you to distill the entire capstone i
 1. GRC Strategy contains a genuine financial investment analysis (costs vs business benefit)
 2. Governance framework names specific NovaTech roles (not generic "CISO" — name the reporting line to CEO)
 3. Operating model includes build vs buy analysis for at least 3 GRC capabilities
-4. Regulatory obligations register includes specific FCA PS21/3, PCI-DSS v4.0, and UK GDPR requirements with specific deadlines
+4. Regulatory obligations register includes specific FCA PS21/3, PCI DSS v4.0.1, and UK GDPR requirements with specific deadlines
 5. 12-month roadmap is sequenced logically (governance before controls; controls before audit; audit before certification)
 6. All documents use consistent NovaTech branding (company name, scenario details)
 7. Documents are at board-presentation quality — formatted, version-controlled, professionally written

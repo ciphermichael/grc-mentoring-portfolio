@@ -27,6 +27,7 @@ The new CISO, James Okafor, has been brought in to build a complete security pol
 - Language must be understandable without security expertise
 - Policies must be aligned to ISO 27001 Annex A controls (RetailMax is beginning ISO 27001 planning)
 - All policies must be approved by the CEO and board before publication
+- RetailMax takes card payments in stores and online, so PCI DSS v4.0.1 applies: map each policy to the relevant PCI DSS requirements as well as ISO 27001 Annex A
 
 ---
 
@@ -74,7 +75,7 @@ Write all 10 policies using the Security Policy Template in `/Templates/`. Each 
 - 3 pages
 
 **POL-004: Password and Authentication Policy**
-- Minimum password length (12+ characters), complexity requirements, MFA requirements, password manager use, prohibited practices (sharing passwords, default passwords)
+- Minimum password length and composition aligned with NIST SP 800-63B-4 (2025: at least 15 characters where a password is the only factor, 8 with MFA; no composition rules; screen against breached-password lists) and PCI DSS v4.0.1 Req 8.3.6 (at least 12 characters with letters and numbers for cardholder-data-environment accounts); MFA requirements, password manager use, prohibited practices (sharing passwords, default passwords)
 - ISO ref: A.8.5
 - 2 pages
 
@@ -92,12 +93,12 @@ Write all 10 policies using the Security Policy Template in `/Templates/`. Each 
 
 **POL-007: Remote Working Policy**
 - Rules for working from non-office locations; VPN requirements; screen privacy; home Wi-Fi security; device lock; prohibition on working from public Wi-Fi without VPN
-- Applies to RetailMax's 200 office/remote employees (not store staff)
+- Applies to all staff who work away from RetailMax premises on company laptops (the brief lists 800 laptops — confirm the remote-working population with HR; store staff on tablets are in scope only if they take devices off-site)
 - ISO ref: A.6.7, A.8.1
 - 2 pages
 
 **POL-008: Patch Management Policy**
-- Defines patching cadence by severity (Critical: 24hr, High: 7 days, Medium: 30 days, Low: 90 days)
+- Defines patching cadence by severity (e.g. Critical: 24hr internal target, High: 7 days, Medium: 30 days, Low: 90 days). Check the external floors: Cyber Essentials (v3.3) requires critical and high-risk updates within 14 days; PCI DSS v4.0.1 Req 6.3.3 requires critical security patches within one month of release. Your internal targets may be stricter, never looser
 - Applies to all 800 laptops and 1,200 store tablets (this is the gap that enabled the breach)
 - Exception process for legacy systems
 - ISO ref: A.8.8
@@ -161,9 +162,9 @@ Complete one row per policy. Set all Next Review Dates to 12 months from today.
 
 ## Week-Specific Resources
 
-- [SANS Free Security Policy Templates](https://www.sans.org/information-security-policy/) — 27 free professional templates
+- [SANS Free Security Policy Templates](https://www.sans.org/information-security-policy/) — free professional policy templates
 - [ISO 27001:2022 Clause 5.2](https://www.iso.org/standard/27001) — Policy requirements
-- [NCSC: Policies and Procedures](https://www.ncsc.gov.uk/guidance/setting-up-two-factor-authentication) — UK guidance
+- [NCSC: Setting up two-factor authentication](https://www.ncsc.gov.uk/guidance/setting-up-two-factor-authentication) — UK guidance for POL-004
 - [ICO: Technical and Organisational Measures](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/encryption/) — Policy requirements under GDPR Art 32
 - [Advisera: Policy Writing Guide for ISO 27001](https://advisera.com/27001academy/blog/2015/03/16/how-to-write-iso-27001-policies-procedures-and-work-instructions/)
 - [CIS: Security Policy Best Practices](https://www.cisecurity.org/insights/white-papers/cis-controls-policy-cheat-sheet) — CIS policy guidance

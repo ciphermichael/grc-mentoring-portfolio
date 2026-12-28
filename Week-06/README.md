@@ -28,7 +28,7 @@
 
 - NIST CSF 2.0 vs 1.1: the new GOVERN function
 - 6 Functions: Govern, Identify, Protect, Detect, Respond, Recover
-- Maturity tiers 1–4
+- Implementation Tiers 1–4 (not a maturity model)
 - Current Profile vs Target Profile
 - Cross-framework mapping: NIST → ISO → CIS
 
@@ -50,7 +50,7 @@ Read the full scenario brief in [`assignment.md`](./assignment.md) before starti
 - [ ] Current vs Target Profile comparison
 - [ ] Spider/Radar chart visualization
 - [ ] Prioritized improvement roadmap
-- [ ] Executive maturity dashboard
+- [ ] Executive summary (2 pages, per assignment.md)
 
 > See [`assignment.md`](./assignment.md) for detailed instructions and templates to use.
 

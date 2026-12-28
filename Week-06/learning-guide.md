@@ -23,7 +23,7 @@ The framework is structured around **6 Core Functions**, 22 Categories, and appr
 
 **What makes CSF 2.0 different from 1.1:** The addition of GOVERN (GV) is the most significant change. It elevates governance, risk management strategy, supply chain risk, and roles/responsibilities to a first-class function — reflecting the industry recognition that good governance is the foundation of effective cybersecurity. Other changes include expanded supply chain risk guidance and clearer tier definitions.
 
-**CSF Tiers (1–4):** The framework uses 4 maturity tiers:
+**CSF Tiers (1–4):** The framework uses 4 Implementation Tiers. They describe how rigorous an organisation's cybersecurity risk governance and management practices are; NIST says they are not a maturity model, so label any tier-aligned scoring as a programme convention:
 - **Tier 1 — Partial**: Ad hoc, reactive. No formal risk management practices.
 - **Tier 2 — Risk Informed**: Risk management practices are approved but not organisation-wide.
 - **Tier 3 — Repeatable**: Formal, documented, consistent practices. Organisation-wide adoption.
@@ -34,7 +34,7 @@ The framework is structured around **6 Core Functions**, 22 Categories, and appr
 | Term | Definition | Example |
 |------|------------|---------|
 | **CSF Function** | The 6 high-level cybersecurity outcomes | GOVERN, IDENTIFY, PROTECT, DETECT, RESPOND, RECOVER |
-| **CSF Category** | Subdivisions within each function | ID.AM (Asset Management), PR.AC (Access Control) |
+| **CSF Category** | Subdivisions within each function | ID.AM (Asset Management), PR.AA (Identity Management, Authentication, and Access Control — CSF 1.1 called it PR.AC) |
 | **CSF Subcategory** | Specific outcomes within each category | ID.AM-01: Inventories of hardware maintained |
 | **CSF Profile** | The desired or current state of the framework | "Current Profile" = Tier 2 across most functions |
 | **CSF Tier** | Maturity level of implementation (1–4) | Tier 3 = Repeatable |
@@ -72,7 +72,7 @@ The framework is structured around **6 Core Functions**, 22 Categories, and appr
 
 ### Real Company Example
 
-Marcus Tan, GRC Lead at CloudFirst Inc. (a 300-person cloud services company), was asked by the new CISO to establish a cybersecurity baseline. CloudFirst had no prior formal assessment. Using NIST CSF 2.0, Marcus spent 3 weeks conducting interviews and reviewing documentation.
+An illustrative GRC Lead at CloudFirst Inc. (a 300-person cloud services company) was asked by the new CISO to establish a cybersecurity baseline. CloudFirst had no prior formal assessment. Using NIST CSF 2.0, the GRC Lead spent 3 weeks conducting interviews and reviewing documentation.
 
 His Current Profile showed:
 - GOVERN: Tier 1 (no formal risk management strategy, no documented roles)
@@ -84,7 +84,7 @@ His Current Profile showed:
 
 Target Profile (12 months): Tier 3 across all functions.
 
-The gap analysis identified 32 subcategories requiring improvement. Marcus prioritised by risk: GOVERN.RM (risk management strategy), DE.CM (monitoring and detection), and RS.MA (incident management) as the top priorities.
+The gap analysis identified 32 subcategories requiring improvement. They prioritised by risk: GOVERN.RM (risk management strategy), DE.CM (monitoring and detection), and RS.MA (incident management) as the top priorities.
 
 The resulting roadmap was approved by the board with a £220,000 investment in SIEM tooling, an IR programme, and a GRC platform.
 
@@ -178,12 +178,12 @@ The resulting roadmap was approved by the board with a £220,000 investment in S
 - [NIST CSF 2.0 Quick Start Guides](https://www.nist.gov/cyberframework/getting-started) — SMB, enterprise, and sector-specific guides
 - [NIST CSF 2.0 vs 1.1 Changes Summary](https://www.nist.gov/cyberframework/csf-20-faqs) — Official FAQ explaining what changed
 - [NIST SP 800-53 Rev 5](https://csrc.nist.gov/publications/detail/sp/800-53/rev-5/final) — Controls catalogue that CSF maps to
-- [CIS Controls v8 to NIST CSF Mapping](https://www.cisecurity.org/cybersecurity-tools) — Cross-framework mapping
+- [CIS Controls v8.1 to NIST CSF Mapping](https://www.cisecurity.org/cybersecurity-tools) — Cross-framework mapping
 
 ### Books
 
 - *NIST CSF 2.0 Implementation Guide* — Various practitioner guides available on Amazon
-- *Cybersecurity Framework — NIST SP 1271* — Official NIST small business guide
+- *NIST CSF 2.0 Quick-Start Guides (SP 1300 series, including the Small Business Quick-Start Guide)* — current official guides (SP 1271 was the CSF 1.1 getting-started guide)
 - *Managing Cybersecurity Risk* by David Sutton — Covers NIST CSF and risk management
 
 ### Online Courses

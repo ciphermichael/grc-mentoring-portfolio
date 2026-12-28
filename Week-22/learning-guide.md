@@ -41,7 +41,7 @@ By Week 7 you built 10 policies for RetailMax. NovaTech requires all 15 named po
 **Risk categories for NovaTech:**
 - **Technology/Cyber** (6–8 risks): Ransomware, DDoS on payment platform, AWS misconfiguration, API security breach, insider data theft, AI model poisoning, zero-day exploitation
 - **Third-Party/Supply Chain** (4–5 risks): Payment processor breach, AWS outage, critical SaaS vendor compromise, software supply chain attack
-- **Compliance/Regulatory** (4–5 risks): PCI-DSS non-compliance, FCA enforcement, ICO investigation, GDPR Art. 33 notification failure, PSD2 compliance gap
+- **Compliance/Regulatory** (4–5 risks): PCI-DSS non-compliance, FCA enforcement, ICO investigation, GDPR Art. 33 notification failure, Payment Services Regulations 2017 / strong customer authentication (SCA) compliance gap (the UK implemented PSD2 through the PSRs)
 - **Operational** (4 risks): Key person dependency (CISO), manual process errors in payment processing, fraud detection failure, customer data accuracy
 - **Strategic** (3 risks): Competitor breach damaging fintech industry trust, talent attrition in security team, Series D investor withdrawal
 - **Physical** (2 risks): London HQ fire/flood, device theft (laptop with unencrypted data)
@@ -88,7 +88,7 @@ Example:
 
 2. **Policies reused from Week 7 without NovaTech customisation**: The Week 7 policies were for RetailMax. NovaTech needs its own policies — different company, different regulatory context, different risk profile. Don't copy/paste.
 
-3. **FAIR analysis missing secondary losses**: The most significant losses for a fintech breach are regulatory fines (FCA up to 10% of annual turnover for some violations) and reputational damage. These must be included.
+3. **FAIR analysis missing secondary losses**: The most significant losses for a fintech breach are regulatory fines (the FCA's penalty framework in DEPP 6.5A starts from up to 20% of relevant revenue before adjustments — there is no simple "10% of turnover" cap) and reputational damage. These must be included.
 
 4. **Policy library missing fintech-specific requirements**: NovaTech processes payments — policies must reference cardholder data, PCI-DSS requirements, and payment security specifically.
 
@@ -110,7 +110,7 @@ Example:
 - [FCA Enforcement Actions](https://www.fca.org.uk/news/news-stories/enforcement-action-financial-services) — Use for FAIR secondary loss calibration
 - [ICO Penalty Register](https://ico.org.uk/action-weve-taken/enforcement/) — GDPR fine amounts for calibration
 - [Verizon DBIR — Financial Sector](https://www.verizon.com/business/resources/reports/dbir/) — Threat frequency calibration
-- [PCI-DSS v4.0 Requirements](https://www.pcisecuritystandards.org/document_library/) — Policy alignment requirements
+- [PCI DSS v4.0.1 Requirements](https://www.pcisecuritystandards.org/document_library/) — Policy alignment requirements
 - [FAIR Institute Blog](https://www.fairinstitute.org/blog) — FAIR analysis examples for financial sector
 
 ---

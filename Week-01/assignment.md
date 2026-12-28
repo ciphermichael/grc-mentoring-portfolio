@@ -64,7 +64,7 @@ The CEO has brought you in as their first GRC Analyst. Your immediate mandate is
 1. Open a new document with a professional cover page: TechStart Inc. GRC Landscape Analysis | Date | Prepared by: [Your Name] | Version: 1.0 | Classification: Confidential
 2. Write an Executive Summary (max 1 page): What is TechStart's current compliance risk? What are the top 3 recommendations? What happens if they don't act?
 3. Write a Business Context section: Describe TechStart's business model, data types processed, geographic scope, and growth trajectory (200 employees, £18M Series B, enterprise sales pursuit).
-4. Write a Regulatory Obligations section: List every mandatory requirement that applies to TechStart as a UK SaaS company. Include: UK GDPR (processing EU user personal data), the ICO registration requirement, and any FCA-adjacent requirements if they touch financial services customer data.
+4. Write a Regulatory Obligations section: List every mandatory requirement that applies to TechStart as a UK SaaS company. Include: UK GDPR (for TechStart's UK processing), EU GDPR via Article 3(2) if it offers services to EU users (with an EU representative under Article 27 if it has no EU establishment), restricted-transfer rules for any data hosted outside the UK, the ICO data protection fee (Data Protection (Charges and Information) Regulations 2018), and any FCA-adjacent requirements if they touch financial services customer data.
 5. Write a Framework Analysis section: Describe each of the 4 key frameworks (ISO 27001, NIST CSF 2.0, SOC 2, GDPR) in 1–2 paragraphs each. Explain: What is it? Who demands it? What does it require? Is it mandatory or voluntary for TechStart?
 6. Write a Current State Assessment section: Based on the scenario, document TechStart's current security posture honestly. What exists? What is missing? Use a traffic light (RAG) table.
 7. Write a Recommended Priority section: Based on TechStart's enterprise sales goal, what should they pursue first? Justify your recommendation. (Hint: SOC 2 or ISO 27001 is the likely answer — explain which and why.)
@@ -88,7 +88,7 @@ The CEO has brought you in as their first GRC Analyst. Your immediate mandate is
 
 **Example Content — Executive Summary:**
 
-> TechStart Inc. operates in a compliance environment with both mandatory obligations (UK GDPR, ICO registration) and market-driven requirements (ISO 27001 or SOC 2 demanded by enterprise customers). The current security programme is informal — no risk register, no vendor management, one outdated policy. This creates immediate risk: the enterprise sales pipeline is directly blocked by the absence of a compliance credential, and a data breach under current conditions would expose TechStart to ICO enforcement action. **Immediate priority:** Begin ISO 27001 implementation and appoint a CISO or Senior GRC Analyst within 30 days.
+> TechStart Inc. operates in a compliance environment with both mandatory obligations (UK GDPR, the ICO data protection fee) and market-driven requirements (ISO 27001 or SOC 2 demanded by enterprise customers). The current security programme is informal — no risk register, no vendor management, one outdated policy. This creates immediate risk: the enterprise sales pipeline is directly blocked by the absence of a compliance credential, and a data breach under current conditions would expose TechStart to ICO enforcement action. **Immediate priority:** Begin ISO 27001 implementation and appoint a CISO or Senior GRC Analyst within 30 days.
 
 ---
 
@@ -137,8 +137,8 @@ The CEO has brought you in as their first GRC Analyst. Your immediate mandate is
 1. Define the immediate hire: What role does TechStart need most urgently? (CISO? GRC Manager? Privacy Officer?)
 2. Build a 12-month hiring roadmap: What roles are needed by Q1, Q2, Q3, Q4?
 3. Define reporting lines: Who does the CISO report to? Who does the GRC team report to?
-4. Draw a simple org chart (text-based is acceptable): Show CISO → GRC Analyst → Compliance Analyst → DPO (Data Protection Officer)
-5. Define the three lines of defense for TechStart at its current size.
+4. Draw a simple org chart (text-based is acceptable): Show CISO → GRC Analyst → Compliance Analyst, and the DPO (Data Protection Officer) if one is appointed — note that a DPO must report to the highest management level (UK GDPR Art. 38(3)), not through the CISO
+5. Define the three lines (IIA Three Lines Model) for TechStart at its current size.
 6. Write a RACI for the top 5 GRC activities at TechStart (risk assessment, policy development, GDPR compliance, vendor risk, internal audit).
 
 ---
@@ -182,7 +182,7 @@ The CEO has brought you in as their first GRC Analyst. Your immediate mandate is
 | **NIST CSF 2.0** | Included in landscape analysis; useful reference for US customers |
 | **SOC 2 (AICPA)** | Described as alternative/complementary to ISO 27001 for enterprise SaaS |
 | **GDPR / UK GDPR** | Identified as mandatory for TechStart; GDPR compliance recommended as parallel track |
-| **PCI-DSS v4.0** | Assessed and determined not applicable (TechStart doesn't process payment cards) |
+| **PCI DSS v4.0.1** | Assessed and determined not applicable (TechStart doesn't process payment cards) |
 
 ---
 
@@ -193,7 +193,7 @@ The CEO has brought you in as their first GRC Analyst. Your immediate mandate is
 - [AICPA SOC 2 Overview](https://us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome) — Official SOC 2 description
 - [ICO: What is UK GDPR?](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/what-is-uk-gdpr/) — UK regulator guidance
 - [ICO Registration Check](https://ico.org.uk/for-organisations/register/) — Does TechStart need to register with the ICO?
-- [CIS Controls v8 Overview](https://www.cisecurity.org/controls/v8) — Alternative foundational framework
+- [CIS Controls v8.1 Overview](https://www.cisecurity.org/controls/v8) — Alternative foundational framework
 - [NCSC Cyber Essentials](https://www.ncsc.gov.uk/cyberessentials/overview) — UK baseline; consider for TechStart
 - [Vanta Blog: ISO 27001 vs SOC 2](https://www.vanta.com/resources/iso-27001-vs-soc-2) — Practical comparison for SaaS companies
 - [UpGuard: GRC Explained](https://www.upguard.com/blog/grc) — Good overview of GRC for beginners

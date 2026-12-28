@@ -107,7 +107,7 @@ This Control Testing Workbook documents the results of quarterly internal contro
 | Field | Detail |
 |-------|--------|
 | **Control ID** | CT-002 |
-| **Framework Reference** | ISO 27001 A.6.5 / SOC 2 CC6.5 |
+| **Framework Reference** | ISO 27001 A.5.18 / SOC 2 CC6.2 |
 | **Control Name** | Terminated Employee Access Deprovisioning |
 | **Control Assertion** | Access to all systems is disabled within 24 hours of employee termination notification |
 | **Control Owner** | Head of IT |
@@ -141,7 +141,7 @@ This Control Testing Workbook documents the results of quarterly internal contro
 | **Control ID** | CT-003 |
 | **Framework Reference** | ISO 27001 A.8.5 / SOC 2 CC6.1 |
 | **Control Name** | Multi-Factor Authentication — Microsoft 365 |
-| **Control Assertion** | MFA is enforced for all Microsoft 365 user accounts via Azure AD Conditional Access |
+| **Control Assertion** | MFA is enforced for all Microsoft 365 user accounts via Microsoft Entra ID Conditional Access |
 | **Control Owner** | Head of IT |
 | **Population** | 247 M365 user accounts |
 | **Sample Size** | 40 accounts |
@@ -150,7 +150,7 @@ This Control Testing Workbook documents the results of quarterly internal contro
 **Evidence Examined:**
 | Evidence ID | Evidence Description | Date |
 |-------------|---------------------|------|
-| EV-008 | Azure AD Conditional Access policy — "Require MFA for all users" export | 15-Jan-2025 |
+| EV-008 | Microsoft Entra ID Conditional Access policy — "Require MFA for all users" export | 15-Jan-2025 |
 | EV-009 | MFA registration status report for all 247 accounts | 15-Jan-2025 |
 
 **Test Results:**
@@ -242,7 +242,7 @@ This Control Testing Workbook documents the results of quarterly internal contro
 | Field | Detail |
 |-------|--------|
 | **Control ID** | CT-006 |
-| **Framework Reference** | ISO 27001 A.8.8 / SOC 2 CC7.1 |
+| **Framework Reference** | ISO 27001 A.8.8 / SOC 2 CC7.1 (vulnerability identification) |
 | **Control Name** | Critical Vulnerability Remediation SLA |
 | **Control Assertion** | Critical vulnerabilities (CVSS ≥ 9.0) are patched within 48 hours of identification |
 | **Control Owner** | Head of IT |
@@ -258,18 +258,18 @@ This Control Testing Workbook documents the results of quarterly internal contro
 | EV-018 | Vulnerability remediation tracker (JIRA) | Q1 2025 |
 
 **Test Results:**
-| CVE ID | Identified Date | Patch Applied Date | Days to Patch | SLA Met? |
+| Vulnerability ID (illustrative — use the real CVE IDs from your scanner) | Identified Date | Patch Applied Date | Days to Patch | SLA Met? |
 |--------|----------------|-------------------|---------------|---------|
-| CVE-2025-0001 | Jan 8 | Jan 9 | 1 day | Yes |
-| CVE-2025-0002 | Jan 22 | Jan 23 | 1 day | Yes |
-| CVE-2025-0003 | Feb 5 | Feb 7 | 2 days | Yes |
-| CVE-2025-0004 | Feb 14 | Feb 21 | 7 days | **No — exceeded 48hr SLA** |
-| CVE-2025-0005 | Mar 1 | Mar 2 | 1 day | Yes |
-| CVE-2025-0006 | Mar 10 | Mar 11 | 1 day | Yes |
-| CVE-2025-0007 | Mar 18 | Mar 18 | 0 days | Yes |
-| CVE-2025-0008 | Mar 25 | Mar 27 | 2 days | Yes |
+| VULN-EX-001 | Jan 8 | Jan 9 | 1 day | Yes |
+| VULN-EX-002 | Jan 22 | Jan 23 | 1 day | Yes |
+| VULN-EX-003 | Feb 5 | Feb 7 | 2 days | Yes |
+| VULN-EX-004 | Feb 14 | Feb 21 | 7 days | **No — exceeded 48hr SLA** |
+| VULN-EX-005 | Mar 1 | Mar 2 | 1 day | Yes |
+| VULN-EX-006 | Mar 10 | Mar 11 | 1 day | Yes |
+| VULN-EX-007 | Mar 18 | Mar 18 | 0 days | Yes |
+| VULN-EX-008 | Mar 25 | Mar 27 | 2 days | Yes |
 
-**Exception Rate:** 1 of 8 (12.5%) — CVE-2025-0004 patched in 7 days (legacy server required extended testing)
+**Exception Rate:** 1 of 8 (12.5%) — VULN-EX-004 patched in 7 days (legacy server required extended testing)
 
 **Assessment:** **Minor Deficiency** — 1 exception with documented justification (legacy server compatibility testing). Recommend updating SLA to include exception process for legacy systems with compensating controls documented.
 

@@ -27,7 +27,7 @@ InsureCo processes personal data for approximately 2 million policyholders (fina
 - ISO 27001 surveillance audit is in 5 months; SOC 2 observation period ends in 3 months
 - Budget for next year: £850,000 (reduced 20% from current year) — efficiency is mandatory
 
-**The CFO, Jennifer Park, has asked you to produce:** "A plan to run ISO 27001, SOC 2, and GDPR as one integrated programme — reducing team overhead by 30% while maintaining compliance quality."
+**The CFO has asked you to produce:** "A plan to run ISO 27001, SOC 2, and GDPR as one integrated programme — reducing team overhead by 30% while maintaining compliance quality." (Define "overhead" as hours spent on duplicated compliance work, not headcount: the DPO role is required — UK GDPR Art. 37(1)(c) for large-scale special category processing such as health data in insurance — and cannot be cut.)
 
 ---
 
@@ -48,9 +48,9 @@ InsureCo processes personal data for approximately 2 million policyholders (fina
 5. **Success Criteria**: How do we know the programme is working?
    - ISO 27001 surveillance audit passed with 0 major non-conformances
    - SOC 2 Type II report issued with clean opinion
-   - GDPR compliance maintained (0 ICO enforcement actions)
-   - Team overhead reduced by 30% vs prior year (quantified)
-   - GRC platform implemented within 90 days
+   - GDPR compliance maintained (measure things the team controls — e.g. SARs answered on time, DPIAs current, breaches reported within 72 hours — rather than "0 ICO enforcement actions")
+   - Team overhead (hours of duplicated compliance work) reduced by 30% vs prior year (quantified)
+   - GRC platform selected within 90 days and phased in (enterprise platforms such as ServiceNow typically take 6–12 months to implement fully)
 6. **Timeline**: 12-month programme plan milestones
 7. **Risks**: Top 5 programme risks with mitigations
 
@@ -74,7 +74,7 @@ InsureCo processes personal data for approximately 2 million policyholders (fina
 - Evidence collection deadlines (monthly)
 - Auditor evidence submission (Month 4)
 - SOC 2 report issuance (Month 5)
-- New observation period start (Month 5)
+- New review period start (Month 4 — the day after the previous period ends, so there is no gap in coverage; use a management-issued bridge letter for the time between report periods)
 
 **GDPR activities:**
 - Annual RoPA review (Month 2)
@@ -112,12 +112,12 @@ For each activity: Framework | Activity | Owner | Duration | Dependencies | Outp
 - Implementation Status (Implemented / Partial / Gap)
 
 **Complete for at minimum 30 controls, ensuring comprehensive coverage of:**
-- Access control (maps to ISO A.5.15–5.22 + SOC 2 CC6 + GDPR Art. 32)
+- Access control (maps to ISO A.5.15–5.18 + A.8.2/8.3/8.5 + SOC 2 CC6 + GDPR Art. 32)
 - Logging and monitoring (maps to ISO A.8.15 + SOC 2 CC7 + GDPR Art. 32)
-- Incident response (maps to ISO A.5.24–5.28 + SOC 2 CC7.4 + GDPR Art. 33)
-- Vendor management (maps to ISO A.5.19–5.22 + SOC 2 CC9 + GDPR Art. 28)
-- Cryptography (maps to ISO A.8.24 + SOC 2 CC6.7 + GDPR Art. 32)
-- Awareness training (maps to ISO A.6.3 + SOC 2 CC2.2 + GDPR Art. 32 implicitly)
+- Incident response (maps to ISO A.5.24–5.28 + SOC 2 CC7.3–CC7.5 + GDPR Arts. 33 and 34)
+- Vendor management (maps to ISO A.5.19–5.22 + SOC 2 CC9.2 + GDPR Art. 28)
+- Cryptography (maps to ISO A.8.24 + SOC 2 CC6.1 and CC6.7 + GDPR Art. 32)
+- Awareness training (maps to ISO A.6.3 + SOC 2 CC1.4 and CC2.2 + GDPR Art. 32 implicitly)
 
 **Summary tab:** Total controls | % satisfying all 3 frameworks | % satisfying 2 frameworks | unique single-framework controls | efficiency ratio
 

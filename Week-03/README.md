@@ -17,7 +17,7 @@
 ## 📚 Learning Objectives
 
 - [ ] Design a cybersecurity governance structure
-- [ ] Apply the Three Lines of Defense model
+- [ ] Apply the Three Lines Model
 - [ ] Create a RACI matrix for GRC roles
 - [ ] Draft governance committee charters
 - [ ] Define KPIs and KRIs for security
@@ -26,7 +26,7 @@
 
 ## 📖 Topics Covered This Week
 
-- Three Lines of Defense model
+- Three Lines Model
 - Board and executive cybersecurity responsibilities
 - RACI matrix design
 - Security committee structure and charters
@@ -47,11 +47,11 @@ Read the full scenario brief in [`assignment.md`](./assignment.md) before starti
 
 ## 📋 Assignment Deliverables
 
-- [ ] Security Governance Framework document (10+ pages)
+- [ ] Security Governance Framework document (5–8 pages, per assignment.md)
 - [ ] RACI Matrix for all security roles
-- [ ] Committee charters (Risk + Security Steering)
+- [ ] Committee charters (three: Board Risk and Audit Committee, Cyber Risk Steering Committee, Security Operations Forum — per assignment.md)
 - [ ] KPI/KRI dashboard template
-- [ ] Three Lines of Defense diagram
+- [ ] Three Lines Model diagram
 
 > See [`assignment.md`](./assignment.md) for detailed instructions and templates to use.
 
@@ -74,7 +74,7 @@ Week-03/
 
 ## 🎤 Interview Questions This Week Prepares
 
-1. *"Describe the Three Lines of Defense model"*
+1. *"Describe the Three Lines Model"*
 2. *"What does a CISO do vs a CRO?"*
 3. *"How do you structure a security governance committee?"*
 4. *"What KPIs would you track for a security program?"*

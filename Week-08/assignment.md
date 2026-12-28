@@ -18,8 +18,8 @@
 
 DataBridge is currently onboarding three new critical vendors:
 1. **CloudMatrix Analytics** — A US-based AI analytics platform that will process DataBridge's client data to generate ML insights. High risk: processes personal data; data leaves the UK to US servers.
-2. **SecureVault Ltd.** — A UK cloud backup provider that will store encrypted backups of DataBridge's production data. Medium-high risk: stores sensitive data but doesn't process or access it.
-3. **TalentSphere HR** — A SaaS HR platform managing DataBridge's 400 employee records including salary, performance reviews, and personal data. Medium risk: employee data only.
+2. **SecureVault Ltd.** — A UK cloud backup provider that will store encrypted backups of DataBridge's production data. Medium-high risk: stores sensitive data without routine access to it (storage is still processing under UK GDPR Art. 4(2), so SecureVault is a sub-processor).
+3. **TalentSphere HR** — A SaaS HR platform managing DataBridge's 400 employee records including salary, performance reviews, and personal data. Medium risk: employee data only. (For staff data DataBridge is the controller, so TalentSphere is DataBridge's processor, not a sub-processor.)
 
 Additionally, an existing vendor — **TechSupport Pro** — provides 24/7 remote desktop support to DataBridge's clients. This vendor has not been assessed in 3 years despite having access to client environments.
 
@@ -33,11 +33,11 @@ The Head of Legal has flagged that DataBridge's GDPR obligations as a data proce
 - [ ] Read `learning-guide.md` for Week 8 — vendor risk framework and GDPR Art. 28
 - [ ] Read ISO 27001 controls A.5.19, A.5.20, A.5.21, A.5.22 (Supplier relationships)
 - [ ] Review the Vendor Risk Assessment Questionnaire Template in `/Templates/`
-- [ ] Read GDPR Article 28 at gdpr-info.eu — Data Processor obligations
+- [ ] Read UK GDPR Article 28 at legislation.gov.uk (gdpr-info.eu carries the EU text) — Data Processor obligations
 
 ### Questions to Answer Before Starting
 1. Under GDPR Art. 28, what contractual obligations must DataBridge place on sub-processors?
-2. How would you tier CloudMatrix Analytics (US AI platform processing EU personal data) vs TalentSphere HR (employee SaaS)?
+2. How would you tier CloudMatrix Analytics (US AI platform receiving UK personal data — a UK GDPR restricted transfer) vs TalentSphere HR (employee SaaS)?
 3. What is a "right to audit" clause and why does DataBridge need it in its vendor contracts?
 4. TechSupport Pro has remote access to DataBridge client environments. What makes this vendor particularly high-risk?
 5. What ISO 27001 controls specifically address supplier and third-party risk?
@@ -91,8 +91,8 @@ The Head of Legal has flagged that DataBridge's GDPR obligations as a data proce
 4. Make a recommendation: Approve to onboard / Approve with conditions / Do not approve
 
 **Specific scenarios to incorporate:**
-- **CloudMatrix Analytics**: Their VRAQ reveals they are SOC 2 Type II certified but have no specific controls for UK data residency. They process data in US-East-1 only. GDPR international transfer risk (no SCCs in contract yet). Score: High overall.
-- **SecureVault Ltd.**: ISO 27001 certified; good security posture; gap found in their incident notification SLA (they commit to 72 hours but GDPR requires they notify DataBridge promptly enough for DataBridge to meet their own 72hr ICO obligation). Score: Medium.
+- **CloudMatrix Analytics**: Their VRAQ reveals they are SOC 2 Type II attested but have no specific controls for UK data residency. They process data in US-East-1 only. UK GDPR restricted transfer with no transfer mechanism in the contract yet (check whether CloudMatrix is certified under the UK Extension to the EU–US Data Privacy Framework — the UK–US data bridge — or put an IDTA or UK Addendum in place with a transfer risk assessment). Score: High overall.
+- **SecureVault Ltd.**: ISO 27001 certified; good security posture; gap found in their incident notification SLA (they commit to 72 hours, but under Art. 33(2) a processor must notify without undue delay; DataBridge must in turn tell its controller clients without undue delay, and it is the controller who has 72 hours to notify the ICO under Art. 33(1)). Score: Medium.
 - **TalentSphere HR**: No ISO 27001 or SOC 2; they provide a security questionnaire self-assessment only; encryption at rest unconfirmed; penetration test last conducted 18 months ago. Score: High with conditions.
 
 ---
@@ -135,19 +135,20 @@ The Head of Legal has flagged that DataBridge's GDPR obligations as a data proce
 | Framework | How Applied |
 |-----------|------------|
 | **ISO 27001:2022 A.5.19–5.22** | Supplier relationship controls |
-| **SOC 2 CC9** | Vendor and supply chain risk criteria |
+| **SOC 2 CC9.2** | Vendor and business partner risk (CC9.1 covers business disruption risk mitigation) |
 | **GDPR Article 28** | Data Processor obligations and DPA requirements |
 
 ---
 
 ## Week-Specific Resources
 
-- [GDPR Article 28 Full Text — gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/) — Data processor obligations
+- [UK GDPR Article 28 — legislation.gov.uk](https://www.legislation.gov.uk/eur/2016/679/article/28) — Data processor obligations (UK text)
+- [EU GDPR Article 28 — gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/) — EU text, for comparison
 - [ICO: Using Processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/accountability-framework/using-processors/) — UK GDPR guidance on sub-processors
 - [ISO 27001:2022 A.5.19–5.22 Overview](https://www.iso.org/standard/27001) — Supplier security controls
 - [NCSC: Supply Chain Security](https://www.ncsc.gov.uk/collection/supply-chain-security) — UK supply chain guidance
 - [CISA: Supply Chain Risk Management](https://www.cisa.gov/supply-chain-risk-management) — US guidance relevant to US vendor (CloudMatrix)
-- [SolarWinds Incident Post-Mortem](https://www.ncsc.gov.uk/news/joint-advisory-on-sunburst-malware) — Why vendor risk matters in practice
+- [NCSC: Dealing with the SolarWinds Orion compromise](https://www.ncsc.gov.uk/guidance/dealing-with-the-solarwinds-orion-compromise) — Why vendor risk matters in practice (the older SunBurst advisory link no longer resolves)
 
 ---
 

@@ -88,7 +88,7 @@ The IR Lead ensures the following are maintained and tested:
 - [ ] Tabletop exercise conducted (at minimum annual; P1 scenario)
 - [ ] External IR firm retainer agreement in place
 - [ ] Cyber liability insurance policy reviewed and current
-- [ ] Regulatory notification contacts documented: ICO [contact] | FCA [contact] | PCI DSS [PFI contact]
+- [ ] Regulatory notification contacts documented: ICO [contact] | sector regulators that apply to us (e.g. FCA, MHRA, NHS DSP Toolkit) [contact] | acquirer / card brands if we handle card data [contact] | controllers we process data for [contact]
 - [ ] Pre-approved communication templates drafted: ICO notification | Customer notification | Press statement holding notice
 
 ### Phase 2 — Detection and Identification
@@ -100,7 +100,7 @@ The IR Lead ensures the following are maintained and tested:
 2. If incident: classify severity (P1/P2/P3/P4) using definitions above
 3. Notify IR Lead immediately for P1/P2 incidents
 4. Begin incident log (timestamp all actions from this point)
-5. If personal data may be involved: notify DPO immediately — GDPR 72-hour clock may start from this point
+5. If personal data may be involved: notify DPO immediately. The 72-hour clock runs from when the organisation became aware of a personal data breach (including encryption that makes personal data unavailable), not from when the DPO is told. If we act as a **processor** for the data, notify the controller without undue delay (Art. 33(2)) instead of the ICO
 
 **GDPR Breach Assessment — Initial Decision:**
 
@@ -122,7 +122,7 @@ Is there HIGH risk to individuals' rights and freedoms?
 
 ### Phase 3 — Containment
 
-**Critical rule:** Before any containment action, **preserve forensic evidence** — memory dump, disk image, network logs, system logs. Failure to preserve evidence before containment can destroy the ability to prosecute or recover.
+**Critical rule:** Contain by network isolation without powering off, then **preserve forensic evidence** — memory dump, disk image, network logs, system logs — **before any eradication, wipe or rebuild**. Destroying evidence can remove the ability to investigate, claim on insurance or prosecute.
 
 **Forensic preservation checklist (P1/P2):**
 - [ ] Memory capture of affected systems (before reboot)
@@ -242,11 +242,12 @@ All evidence collected during incident response must be:
 | Audience | When | Who | Approval Required |
 |---------|------|-----|-----------------|
 | ICO | Within 72 hours (if GDPR breach) | DPO | Head of Legal |
-| FCA | Per FCA operational resilience requirements | CISO + Head of Legal | CEO |
+| FCA (FCA-regulated firms only) | Per FCA Principle 11 / SUP 15 notification rules and operational resilience requirements | CISO + Head of Legal | CEO |
+| Controller (when we act as processor) | Without undue delay (UK GDPR Art. 33(2)) | DPO | Head of Legal |
 | Individuals affected | If high risk (GDPR Art. 34) | DPO / Communications | CEO + Head of Legal |
 | Customers (non-GDPR) | When service affected | Communications Lead | CEO |
 | Press | Only when media contact made | Communications Lead | CEO |
-| PCI DSS (PFI) | If cardholder data potentially compromised | Head of Legal | CEO |
+| Acquirer / card brands (card-handling firms only) | If cardholder data potentially compromised — per acquirer contract and card-brand rules (a PCI Forensic Investigator may be required) | Head of Legal | CEO |
 
 **Rule:** No external communications are made without approval from the CEO (or designated substitute) except where regulatory obligation creates a deadline (ICO 72 hours).
 

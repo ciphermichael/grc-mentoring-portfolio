@@ -24,10 +24,10 @@ This Business Impact Analysis (BIA) identifies critical business processes, asse
 | Metric | Definition | Example |
 |--------|------------|---------|
 | **RTO** | Recovery Time Objective — the maximum acceptable time to restore a process or system following disruption | Order Management: RTO = 2 hours |
-| **RPO** | Recovery Point Objective — the maximum acceptable amount of data loss measured in time | Database: RPO = 15 minutes (last backup to failure) |
-| **MTD** | Maximum Tolerable Downtime — the maximum period the organisation can survive without the process before business failure | Payment processing: MTD = 4 hours |
+| **RPO** | Recovery Point Objective — the target for maximum acceptable data loss measured in time | Database: RPO = 15 minutes (backups or replication must be at least this frequent) |
+| **MTD** | Maximum Tolerable Downtime (ISO 22301: MTPD) — the time after which the impact of not resuming the process becomes unacceptable | Payment processing: MTD = 4 hours |
 | **MBCO** | Minimum Business Continuity Objective — the minimum level of service required during disruption | Process 30% of orders manually during outage |
-| **RTO < MTD** | Recovery must always be achievable before the business fails — **RTO must always be less than MTD** | If MTD = 4hr, RTO must be ≤ 3hr |
+| **RTO < MTD** | Recovery must be achievable before the impact becomes unacceptable — **RTO must always be less than MTD** | If MTD = 4hr, set RTO below 4hr with a margin your organisation chooses for validation (e.g. 2–3hr); no standard fixes the margin |
 
 ---
 

@@ -2,7 +2,7 @@
 
 ## What You Will Learn This Week
 
-Internal audit is the third line of defence in every governance framework — and it is one of the most valued GRC skills in the job market. This week you will learn the complete audit lifecycle, from planning through fieldwork through reporting. You will conduct a realistic access control audit using professional audit methodology (ISO 19011). Understanding how to design audit programmes, write audit plans, collect evidence, and draft findings is a skill that opens doors to GRC Analyst, IS Auditor, and Compliance Analyst roles.
+Internal audit is the third line in the IIA's Three Lines Model — and it is one of the most valued GRC skills in the job market. This week you will learn the complete audit lifecycle, from planning through fieldwork through reporting. You will conduct a realistic access control audit using professional audit methodology (ISO 19011). Understanding how to design audit programmes, write audit plans, collect evidence, and draft findings is a skill that opens doors to GRC Analyst, IS Auditor, and Compliance Analyst roles.
 
 ---
 
@@ -18,7 +18,7 @@ The purpose of an internal audit is to:
 - Drive continuous improvement in the security programme
 - Meet regulatory and standard requirements (ISO 27001 Clause 9.2 mandates internal audits at planned intervals)
 
-**ISO 19011:2018** — Guidelines for Auditing Management Systems — is the international standard that defines audit principles, audit programme management, and the audit process. It applies to all management system audits including ISO 27001 ISMS audits.
+**ISO 19011** — Guidelines for Auditing Management Systems (2018 edition, superseded by ISO 19011:2026 in May 2026) — is the international standard that defines audit principles, audit programme management, and the audit process. It applies to all management system audits including ISO 27001 ISMS audits.
 
 **ISO 19011 Audit Principles:**
 1. Integrity — the foundation of professionalism
@@ -34,9 +34,9 @@ The purpose of an internal audit is to:
 | Term | Definition | Example |
 |------|------------|---------|
 | **Audit Charter** | Document defining the purpose, authority, and responsibility of the audit function | Board-approved; defines auditor independence |
-| **Audit Programme** | Annual plan of all audits to be conducted | 6 audits planned for 2025 covering different domains |
-| **Audit Plan** | Detailed plan for a specific audit | "Access Control Audit — MegaRetail — March 2025" |
-| **Audit Scope** | What the audit covers | ISO 27001 A.5.15–5.22; user access management |
+| **Audit Programme** | Annual plan of all audits to be conducted | 6 audits planned for 2027 covering different domains |
+| **Audit Plan** | Detailed plan for a specific audit | "Access Control Audit — MegaRetail — March 2027" |
+| **Audit Scope** | What the audit covers | ISO 27001 A.5.15–5.18; user access management |
 | **Audit Criteria** | Standards against which to audit | ISO 27001:2022 Annex A controls |
 | **Fieldwork** | The actual evidence-gathering phase | Interviews, document review, technical testing |
 | **Audit Finding** | A conclusion supported by evidence | "14% of user accounts not deprovisioned within SLA" |
@@ -86,10 +86,10 @@ The purpose of an internal audit is to:
 
 ### Real Company Example
 
-The Head of Internal Audit at MegaRetail Ltd., David Chen, conducts a planned access control audit. MegaRetail has 2,000 employees across 85 stores and an HQ. They use Active Directory for user account management and a proprietary retail POS system.
+*(Illustrative example; the assignment brief's facts take precedence.)* The Head of Internal Audit at MegaRetail Ltd. conducts a planned access control audit. MegaRetail has 2,000 employees across 85 stores and an HQ. They use Active Directory for user account management and a proprietary retail POS system.
 
-David selects 30 user accounts as his sample for testing (statistical sampling: 10 from HQ, 10 from store managers, 10 from IT staff). He tests:
-1. Are terminated users deprovisioned within 24 hours? (ISO 27001 A.5.18, A.6.5)
+The auditor selects 30 user accounts for testing (judgemental, stratified sampling: 10 from HQ, 10 from store managers, 10 from IT staff — not statistical sampling, so results can't be projected with a confidence level). They test:
+1. Are terminated users deprovisioned within 24 hours? (ISO 27001 A.5.18)
 2. Are access rights reviewed quarterly? (ISO 27001 A.5.18)
 3. Do privileged accounts have separate admin accounts from regular accounts? (A.8.2)
 4. Is MFA enforced for all remote access? (A.8.5)
@@ -170,8 +170,8 @@ The ISO 19011 audit process defines:
 ### Must-Read Documentation (Free)
 
 - [ISO 27001:2022 Clause 9.2](https://www.iso.org/standard/27001) — Internal audit requirements
-- [ISO 19011:2018 Guidelines](https://www.iso.org/standard/70017.html) — Audit management standard overview
-- [IIA: International Standards for the Professional Practice of Internal Auditing](https://www.theiia.org/en/standards/) — Free access to IIA standards
+- [ISO 19011 Guidelines (2018 edition page)](https://www.iso.org/standard/70017.html) — Audit management standard overview; check iso.org for the 2026 edition
+- [IIA: Global Internal Audit Standards](https://www.theiia.org/en/standards/) — Effective 9 January 2025 (replaced the 2017 International Standards)
 - [ISACA IS Audit and Assurance Standards](https://www.isaca.org/resources/isaca-journal/issues/2016/volume-1/is-audit-and-assurance-standards-and-guidelines) — IS audit standards
 - [NCSC: Internal Audit of Cyber Risk](https://www.ncsc.gov.uk/guidance/board-toolkit) — Practical guidance
 - [CISA Review Manual Chapter 1 — IS Audit Process](https://www.isaca.org/credentialing/cisa) — Foundational IS audit process
@@ -236,4 +236,4 @@ The ISO 19011 audit process defines:
 - Independence and objectivity
 - Risk-based sampling
 - Corrective action tracking
-- Three Lines of Defense (Third Line = Internal Audit)
+- Three Lines Model (Third Line = Internal Audit)

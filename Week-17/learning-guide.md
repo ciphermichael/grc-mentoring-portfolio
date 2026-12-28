@@ -77,7 +77,7 @@ This produces a risk expressed as: "We expect X% probability of this loss event 
 
 9. **Calculate Annualised Expected Loss** — LEF × PLM = 1.2 events/year × £18M = £21.6M annualised expected loss.
 
-10. **Evaluate control investment ROI** — GlobalBank is considering a £2M PAM implementation. Analysis shows PAM reduces vulnerability from 10% to 3%. New LEF = 0.36. New ALE = 0.36 × £18M = £6.5M. Risk reduction: £15.1M. ROI: £15.1M reduction for £2M investment = 7.5:1 ROI. The investment is clearly justified.
+10. **Evaluate control investment ROI** — GlobalBank is considering a £2M PAM implementation. Analysis shows PAM reduces vulnerability from 10% to 3%. New LEF = 0.36. New ALE = 0.36 × £18M = £6.5M. Risk reduction: £15.1M. That is a £15.1M per year reduction for a £2M one-off cost (plus running costs) — compare like with like (annual benefit vs annualised cost, or NPV) rather than quoting a 7.5:1 "ROI". Also sense-check the inputs: an LEF of 1.2 implies about a 70% chance of at least one such event a year. *(Illustrative figures; the assignment brief's figures differ.)*
 
 ### What This Looks Like Day-to-Day at Enterprise Level
 
@@ -139,7 +139,7 @@ ISO 27005 supports both qualitative and quantitative approaches. FAIR is the mos
 ## Section 5: Professional Tips From Experienced GRC Analysts
 
 - **Use the FAIR framework from Open FAIR (opengroup.org)** — the FAIR model is documented as an open standard; the FAIR Institute (fairinstitute.org) has excellent free resources.
-- **Use RiskLens for FAIR analysis** — it's the leading FAIR-based software; request a demo to understand the methodology.
+- **Look at FAIR tooling** — commercial FAIR platforms (e.g. Safe Security, which acquired RiskLens in 2023) and open-source or spreadsheet Monte Carlo models; the methodology matters more than the tool.
 - **Reference Verizon DBIR for threat frequency calibration** — the annual DBIR provides industry-specific breach frequency data that calibrates FAIR's TEF estimates.
 - **FAIR is not a replacement for qualitative risk management** — use qualitative for breadth (full risk register), FAIR for depth (top risks with investment decisions).
 - **The CISO board report should include at least 2 FAIR-quantified risks** — it demonstrates programme maturity and enables board-level financial decision-making.
@@ -167,7 +167,7 @@ ISO 27005 supports both qualitative and quantitative approaches. FAIR is the mos
 
 - [FAIR Institute: FAIR Training](https://www.fairinstitute.org/academy) — Official FAIR training
 - [CRISC Exam Preparation — ISACA](https://www.isaca.org/credentialing/crisc) — Enterprise risk management at professional level
-- [RiskLens: FAIR Analysis Demo](https://www.risklens.com/) — Product demos with FAIR methodology explanation
+- [FAIR Institute](https://www.fairinstitute.org/) — FAIR methodology resources (RiskLens is now part of Safe Security)
 
 ---
 

@@ -65,12 +65,12 @@ CloudSafe is both a data controller (employee data) and a data processor (client
 
 4. For each risk, document current controls honestly. If none exist, write "No controls identified."
 
-5. Calculate residual risk after considering current controls. Residual score should be lower than inherent score only when effective controls exist.
+5. Calculate residual risk after considering current controls. Residual score should be lower than inherent score only when effective controls exist. (In the example row below, S3 versioning doesn't lower likelihood: an attacker with admin credentials can delete versions, so residual stays at 20 until Object Lock, least privilege and EDR are in place.)
 
 6. Assign named role owners: Head of IT (technology risks), Head of Legal (compliance risks), CEO (strategic risks).
 
 **Example Row:**
-| CSR-001 | Ransomware encryption of AWS S3 production storage | Technology | Financially motivated ransomware group encrypts client file storage via compromised developer credentials | External attacker | No PAM; developer AWS admin access not restricted | AWS S3 platform; client data | Head of IT | 4 | 5 | 20 (Critical) | AWS versioning enabled; no EDR; no network segmentation | 3 | 5 | 15 (High) | Mitigate: Deploy EDR on all endpoints; implement AWS IAM least privilege; enable S3 Object Lock | Head of IT | Q1 | Open |
+| CSR-001 | Ransomware encryption of AWS S3 production storage | Technology | Financially motivated ransomware group encrypts client file storage via compromised developer credentials | External attacker | No PAM; developer AWS admin access not restricted | AWS S3 platform; client data | Head of IT | 4 | 5 | 20 (Critical) | AWS versioning enabled; no EDR; no network segmentation | 4 | 5 | 20 (Critical) | Mitigate: Deploy EDR on all endpoints; implement AWS IAM least privilege; enable S3 Object Lock | Head of IT | Q1 | Open |
 
 **Quality Bar:** Risks are specific to CloudSafe (not generic); likelihood/impact scores are calibrated (not all 4s and 5s); current controls honestly assessed; treatment actions name specific tools/technologies.
 

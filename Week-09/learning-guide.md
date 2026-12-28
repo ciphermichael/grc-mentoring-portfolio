@@ -24,8 +24,8 @@ SOC 2 (System and Organization Controls 2) is an **auditing standard** published
 Most SaaS companies include Security (mandatory) + Availability. Companies handling sensitive data add Confidentiality. Healthcare or financial companies may add Processing Integrity or Privacy.
 
 **Type I vs Type II:**
-- **SOC 2 Type I**: Point-in-time report. The auditor assesses whether controls are *designed* suitably as of a specific date. Typically takes 2–4 months to achieve from a standing start. Useful as an initial milestone but not sufficient for most enterprise requirements.
-- **SOC 2 Type II**: Period-of-time report. The auditor assesses whether controls *operated effectively* over an observation period (typically 6–12 months). This is the gold standard and what most enterprise procurement teams require.
+- **SOC 2 Type I**: Point-in-time report. The auditor assesses whether controls are *designed* suitably as of a specific date. Typically takes 2–4 months to achieve from a standing start. Useful as an optional initial milestone (many companies go straight to Type II) but not sufficient for most enterprise requirements.
+- **SOC 2 Type II**: Period-of-time report. The auditor assesses whether controls *operated effectively* over a review period. The AICPA sets no minimum; first reports often cover 3–6 months and many customers expect 6–12. This is the gold standard and what most enterprise procurement teams require.
 
 ### Key Terminology
 
@@ -39,9 +39,9 @@ Most SaaS companies include Security (mandatory) + Availability. Companies handl
 | **CPA Firm** | The accounting firm conducting the audit | Schellman, Deloitte, A-LIGN |
 | **Control Exception** | Finding where a control didn't operate as intended | "In 3 of 25 instances, access reviews were not completed" |
 | **Scope** | Which systems/services are included | "The XYZ SaaS platform hosted on AWS us-east-1" |
-| **Sub-service Organisation** | A vendor your organisation relies on | AWS is a sub-service organisation for most SaaS companies |
-| **User Entity Controls** | Controls that must be performed by the customer | Customer must manage their own user access |
-| **Complementary Controls** | Controls at the sub-service organisation level | AWS SOC 2 report covers infrastructure-layer controls |
+| **Subservice Organisation** | A vendor whose controls are needed, together with yours, to meet the service commitments (not every vendor) | AWS hosting your platform is usually a subservice organisation; a payment processor like Stripe is usually managed as a vendor under CC9.2 |
+| **CUECs (Complementary User Entity Controls)** | Controls your customers must operate for the criteria to be met | Customer must manage their own user access |
+| **CSOCs (Complementary Subservice Organisation Controls)** | Controls you assume the subservice organisation operates (carved-out method) | AWS physical data-centre security, evidenced by AWS's own SOC 2 report |
 
 ---
 
@@ -57,13 +57,13 @@ Most SaaS companies include Security (mandatory) + Availability. Companies handl
 
 4. **Gap assessment** — Assess current controls against the Common Criteria. Identify gaps. This is typically conducted by an internal GRC team or a readiness consultant.
 
-5. **Remediate gaps** — Implement missing controls before the Type I observation period. For Type II, controls must operate during the observation period.
+5. **Remediate gaps** — Implement missing controls before the Type I as-of date (a Type I has no observation period). For Type II, controls must operate throughout the review period.
 
 6. **Evidence collection** — Collect documentation of control implementation: access review records, log review evidence, policy approvals, change management approvals, vendor assessment records.
 
 7. **Type I audit** — Auditor reviews documentation and tests design. Typically 2–4 weeks on-site or remote.
 
-8. **Type II observation period** — Controls operate under auditor observation for 6–12 months. Auditor selects samples throughout the period.
+8. **Type II review period** — Controls operate as normal over the period (no AICPA minimum; commonly 3–12 months). The auditor tests samples drawn from across the period, usually after it ends, not by watching live.
 
 9. **Type II report** — Auditor issues the report. Any control exceptions (instances where a control didn't operate as designed) are documented. Too many exceptions result in a qualified opinion.
 
@@ -85,27 +85,27 @@ How security information is communicated internally and externally — policies 
 Formal risk assessment process — identification of objectives, risks that threaten objectives, risk analysis, fraud risk consideration.
 
 **CC4 — Monitoring**
-Monitoring activities — separate evaluations, ongoing monitoring, internal audit, remediation of deficiencies.
+Monitoring of controls — ongoing and separate evaluations, internal audit, and communicating and remediating deficiencies. (Security log alerting sits in CC7.2, not CC4.)
 
 **CC5 — Control Activities**
-Control activities — policies and procedures to achieve security objectives, including technology controls.
+Control activities — selecting and developing control activities and general IT controls, and deploying them through policies and procedures. (Access control itself is CC6.)
 
 **CC6 — Logical and Physical Access Controls** (Most heavily tested)
 - CC6.1: Logical access security measures to prevent unauthorised access
-- CC6.2: Authentication — new user provisioning, MFA
-- CC6.3: Role-based access — least privilege
+- CC6.2: Registration and authorisation of new users before credentials are issued; removal when access is no longer needed (MFA is evidenced under CC6.1)
+- CC6.3: Role-based access — least privilege; changes and removal of access (including leavers)
 - CC6.4: Physical access controls
-- CC6.5: Logical access removal upon termination
+- CC6.5: Protections over data and software are discontinued only after it can no longer be recovered (asset disposal)
 - CC6.6: Network segmentation, boundary protection
 - CC6.7: Transmission controls — encryption in transit
 - CC6.8: Malicious software protection
 
 **CC7 — System Operations**
-- CC7.1: Threat and vulnerability detection
-- CC7.2: Anomaly detection and monitoring
-- CC7.3: Threat and vulnerability evaluation and response
-- CC7.4: Security incident response
-- CC7.5: Security incidents causing disclosure
+- CC7.1: Detection and monitoring of configuration changes and newly discovered vulnerabilities
+- CC7.2: Monitoring system components for anomalies indicative of malicious acts, errors or natural disasters (security alerting)
+- CC7.3: Evaluating security events to determine whether they are incidents
+- CC7.4: Responding to identified security incidents
+- CC7.5: Recovering from identified security incidents
 
 **CC8 — Change Management**
 Authorisation and testing of changes to infrastructure, data, software, and procedures.
@@ -146,8 +146,8 @@ Vendor/third-party risk identification and management; business disruption risk 
 
 ### Must-Read Documentation (Free)
 
-- [AICPA SOC 2 Overview](https://us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome) — Official TSC description
-- [AICPA Trust Services Criteria 2017](https://www.aicpa.org/resources/download/2017-trust-services-criteria-with-2022-points-of-focus-updates) — Full criteria document (free PDF)
+- [AICPA & CIMA: SOC 2 overview](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2) — Official SOC 2 description (the older us.aicpa.org link redirects)
+- [AICPA 2017 Trust Services Criteria (with revised points of focus, 2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) — Full criteria document. Watch for the proposed TSC update (exposure draft, October 2026)
 - [AWS SOC 2 Compliance](https://aws.amazon.com/compliance/soc-faqs/) — How AWS handles SOC 2
 - [Vanta: SOC 2 Academy](https://www.vanta.com/resources/soc-2) — Excellent free guides
 - [Secureframe: SOC 2 Guide](https://secureframe.com/hub/soc-2/what-is-soc-2) — Practical implementation guidance

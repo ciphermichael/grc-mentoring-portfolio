@@ -17,12 +17,12 @@
 - [ ] Mentor tagged for review
 
 ### Deliverables Checklist
-- [ ] BIA report (10 critical processes)
-- [ ] Process criticality matrix
-- [ ] RTO/RPO summary table
-- [ ] System dependency map
-- [ ] BIA executive summary
-- [ ] Business continuity framework overview
+- [ ] BIA methodology document
+- [ ] BIA data collection questionnaire
+- [ ] Completed BIA for the 8 business processes in the brief
+- [ ] RTO / RPO / MTD / MBCO summary table (with dependency-aware recovery sequence)
+- [ ] Business continuity strategy options
+- [ ] BIA executive summary (2 pages)
 
 ---
 
