@@ -27,8 +27,8 @@ The BIA is the input to the business continuity strategy. Without a BIA, busines
 | Term | Full Name | Definition | Example |
 |------|-----------|------------|---------|
 | **RTO** | Recovery Time Objective | Maximum acceptable time to restore a process | "Payment processing: RTO = 2 hours" |
-| **RPO** | Recovery Point Objective | Maximum acceptable data loss (time between backup and failure) | "Database: RPO = 15 minutes" |
-| **MTD** | Maximum Tolerable Downtime | Maximum time the organisation can survive without the process before business failure | "Payroll processing: MTD = 5 days" |
+| **RPO** | Recovery Point Objective | Target for maximum tolerable data loss, measured in time (the point to which data must be restorable). The actual gap between the last usable backup and the failure is your current RPO capability, which must meet the target | "Database: RPO = 15 minutes" |
+| **MTD** | Maximum Tolerable Downtime (ISO 22301: maximum tolerable period of disruption, MTPD) | Time after which the impact of not resuming the activity becomes unacceptable to the organisation (not necessarily business failure) | "Payroll processing: MTD = 5 days" |
 | **MBCO** | Minimum Business Continuity Objective | Minimum level of service needed to satisfy business obligations during disruption | "Process 50% of orders with manual workaround" |
 | **BIA** | Business Impact Analysis | The assessment process itself | Conducted annually or when significant changes occur |
 | **Critical Process** | A process whose failure has severe impact | Payment processing, customer authentication |
@@ -51,7 +51,7 @@ The BIA is the input to the business continuity strategy. Without a BIA, busines
 
 4. **Assess impacts over time** — For each process, assess the impact at defined time intervals: 0–4 hours, 4–8 hours, 8–24 hours, 24–48 hours, 48–72 hours, 72–168 hours (1 week). Impact categories: Financial (£ loss per hour), Operational (degraded service levels), Reputational (customer complaints, NPS), Regulatory (SLA breaches, regulatory reporting failures), Legal (contractual penalties).
 
-5. **Determine MTD** — The point at which the accumulated impact becomes "mission-threatening" or "business failure" level.
+5. **Determine MTD** — The point at which the accumulated impact becomes unacceptable, judged against the impact criteria top management has agreed.
 
 6. **Determine RTO** — The RTO must always be less than the MTD. If the business can't survive more than 4 hours without payment processing, the RTO for payment processing must be less than 4 hours.
 
@@ -59,7 +59,7 @@ The BIA is the input to the business continuity strategy. Without a BIA, busines
 
 8. **Determine MBCO** — What minimum service level must be maintained? Some processes can operate in a degraded mode (manual workaround, reduced throughput) while full recovery occurs.
 
-9. **Rank processes by criticality** — Produce a priority ranking for recovery. The process with the lowest RTO is recovered first.
+9. **Rank processes by criticality** — Produce a priority ranking for recovery. Start from the lowest RTOs, then adjust for dependencies: shared infrastructure (identity, network, core platforms) that other processes need must be restored first or in parallel.
 
 10. **Document findings** — Produce a formal BIA report with methodology, findings, process priority ranking, and recovery target recommendations.
 
@@ -70,8 +70,9 @@ The BIA is the input to the business continuity strategy. Without a BIA, busines
 ### ISO 22301:2019 — Business Continuity Management Systems
 
 **Clause 8.2 — Business Impact Analysis and Risk Assessment:**
-- 8.2.1: Business impact analysis — determine and document critical processes, their dependencies, recovery requirements (RTO, RPO, MBCO), and required resources
-- 8.2.2: Risk assessment — identify threats to critical processes; assess likelihood and impact
+- 8.2.1: General — establish, implement and maintain a systematic process for BIA and risk assessment
+- 8.2.2: Business impact analysis — determine and document prioritised activities, their dependencies, recovery requirements (time frames, minimum levels) and required resources
+- 8.2.3: Risk assessment — identify, analyse and evaluate risks of disruption to prioritised activities
 
 **Key ISO 22301 concepts:**
 - The BIA informs the **Business Continuity Strategy** (how to achieve RTOs and RPOs)
@@ -86,7 +87,7 @@ The BIA is the input to the business continuity strategy. Without a BIA, busines
 | **Financial** | Revenue loss per hour, cost of manual workaround, regulatory fine if SLA breached |
 | **Operational** | % of service degraded, number of customer transactions affected per hour |
 | **Reputational** | Social media mentions, press coverage risk, Net Promoter Score impact |
-| **Regulatory** | SLA compliance breach (FCA, Ofcom), reporting obligation missed |
+| **Regulatory** | Breach of a licence or regulatory condition (e.g. MHRA Good Distribution Practice for pharmaceutical logistics), regulatory reporting obligation missed. Customer SLA penalties belong under Contractual, not Regulatory |
 | **Legal** | Contractual penalty per hour (SLA), litigation risk |
 | **Health & Safety** | Risk to life (relevant for manufacturing, healthcare, infrastructure) |
 
@@ -124,14 +125,15 @@ The BIA is the input to the business continuity strategy. Without a BIA, busines
 
 ## Section 6: Recommended Learning Resources
 
-### Must-Read Documentation (Free)
+### Must-Read Documentation
 
 - [ISO 22301:2019 Overview](https://www.iso.org/standard/75106.html) — BCMS standard overview
-- [BCI: Good Practice Guidelines](https://www.thebci.org/knowledge/good-practice-guidelines.html) — Free BCI BIA guidance
+- [BCI: Good Practice Guidelines](https://www.thebci.org/certification-training/good-practice-guidelines-2018.html) — BCI BIA guidance (full GPG is a paid / member resource)
 - [NCSC: Incident Management and Business Continuity](https://www.ncsc.gov.uk/guidance/incident-management) — UK government BC guidance
-- [CISA: Business Continuity Planning](https://www.cisa.gov/business-continuity-planning) — US guidance with BIA methodology
+- [MHRA: Good manufacturing practice and good distribution practice](https://www.gov.uk/good-manufacturing-practice-and-good-distribution-practice) — UK GDP rules behind the pharmaceutical temperature-monitoring requirement (the former CISA link no longer resolves)
 - [BSI: Business Continuity Management](https://www.bsigroup.com/en-GB/ISO-22301-Business-Continuity/) — ISO 22301 resources
-- [ISO 22317: BIA Guidelines](https://www.iso.org/standard/50066.html) — Specific BIA standard
+- [ISO/TS 22317:2021 — BIA Guidelines](https://www.iso.org/standard/79000.html) — Specific BIA standard (the old link pointed to the 2015 edition)
+- [ISO 22301:2019 — BCMS requirements](https://www.iso.org/standard/75106.html) — Amended 2024 (climate action) and currently under revision
 
 ### Books
 

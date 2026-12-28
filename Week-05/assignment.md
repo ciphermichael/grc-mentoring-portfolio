@@ -45,7 +45,7 @@ Their largest prospective client — Henderson Financial Group, a FTSE 250 inves
 
 - [ ] Read the full `learning-guide.md` for Week 5 — especially Section 3 (full Clause and Annex A breakdown)
 - [ ] Download or bookmark ISO 27001:2022 free overview from iso.org
-- [ ] Review ISO 27002:2022 control descriptions for the 4 domains
+- [ ] Review ISO 27002:2022 control descriptions for the 4 themes
 - [ ] Read BSI's guide to ISO 27001 certification stages
 - [ ] Review the Sample ISO 27001 Gap Assessment in `/Example-Evidence/`
 
@@ -55,7 +55,7 @@ Their largest prospective client — Henderson Financial Group, a FTSE 250 inves
 2. What is the difference between ISO 27001 (requirements) and ISO 27002 (guidance)?
 3. Xown uses AWS as their cloud provider. Under the AWS Shared Responsibility Model, which ISO 27001 controls does AWS satisfy on Xown's behalf, and which remain Xown's responsibility?
 4. What does UKAS accreditation mean for a certification body, and why does it matter?
-5. The Stage 1 audit is 4 months away. Which ISO 27001 mandatory documents must exist before Stage 1?
+5. The Stage 1 audit is planned for Month 11 of the roadmap. Which ISO 27001 mandatory documents must exist before Stage 1?
 
 ---
 
@@ -90,7 +90,7 @@ Their largest prospective client — Henderson Financial Group, a FTSE 250 inves
    - Shareholders
    - BSI (certification body)
 
-6. Write the Legal and Regulatory Requirements section: UK GDPR, UK GDPR (controller obligations for employee data + processor obligations for client data), Companies Act, PCI-DSS assessment (not applicable — confirm why).
+6. Write the Legal and Regulatory Requirements section: UK GDPR (controller obligations for employee data + processor obligations for client data), Companies Act, PCI-DSS assessment (not applicable — confirm why).
 
 7. Add a sign-off block: Approved by CEO, CISO, Head of Legal.
 
@@ -112,13 +112,13 @@ Their largest prospective client — Henderson Financial Group, a FTSE 250 inves
 
 1. Create a spreadsheet with columns: Control Reference | Control Name | Applicable (Yes/No) | Inclusion/Exclusion Justification | Implementation Status (Not Implemented/Partially Implemented/Fully Implemented) | Evidence Reference | ISO 27002 Guidance Reference
 
-2. Complete all 93 controls across 4 domains:
+2. Complete all 93 controls across 4 themes:
    - **A.5 Organizational Controls** (37 controls): A.5.1 through A.5.37
    - **A.6 People Controls** (8 controls): A.6.1 through A.6.8
    - **A.7 Physical Controls** (14 controls): A.7.1 through A.7.14
    - **A.8 Technological Controls** (34 controls): A.8.1 through A.8.34
 
-3. For each control, determine applicability based on Xown's scope. Most controls will be Applicable. Some legitimate exclusions for Xown: A.7.5 (Protecting against physical and environmental threats — only applicable to Birmingham office, not AWS managed facilities) may be partially applicable.
+3. For each control, determine applicability based on Xown's scope. Most controls will be Applicable. Applicability in the SoA is Yes or No: there is no 'partially applicable'. Where a control applies to the Birmingham office but AWS covers the data centres (for example A.7.5 Protecting against physical and environmental threats), mark it Applicable and record in the justification that data-centre aspects are met by AWS, evidenced by AWS's attestations.
 
 4. Assess implementation status honestly based on the scenario's current state. Do not overstate implementation.
 
@@ -151,7 +151,7 @@ Their largest prospective client — Henderson Financial Group, a FTSE 250 inves
    - A.8.2 (Privileged access rights): Score 1 — developers have unconstrained production access
    - A.8.8 (Management of technical vulnerabilities): Score 2 — informal patching exists
    - A.8.16 (Monitoring activities): Score 2 — CloudTrail enabled but logs not reviewed
-   - A.9.3 (Management review — Clause): Score 0 — no formal management review has occurred
+   - Clause 9.3 (Management review): Score 0 — no formal management review has occurred
 
 4. Produce a summary dashboard: Average maturity score per domain, total gaps by priority, overall programme maturity.
 
@@ -192,7 +192,7 @@ Their largest prospective client — Henderson Financial Group, a FTSE 250 inves
    - **Month 7–8 (Controls Implementation — Part 2)**: Monitoring and SIEM setup, vendor management programme, incident response plan
    - **Month 9 (Internal Audit)**: ISO 27001 internal audit, non-conformance remediation
    - **Month 10 (Management Review + Pre-Audit)**: Clause 9.3 management review, external gap assessment by BSI pre-audit team
-   - **Month 11 (Stage 1 Audit)**: BSI Stage 1 documentation review; resolve any Stage 1 findings
+   - **Month 11 (Stage 1 Audit)**: BSI Stage 1 documentation and readiness review; resolve any Stage 1 findings
    - **Month 12 (Stage 2 Audit)**: BSI Stage 2 implementation audit; certificate issued
 
 2. For each phase, list: Key activities | Deliverables | Responsible owner | Dependencies | Milestone/go-no-go criteria

@@ -10,7 +10,7 @@
 ## 🎯 Week Overview
 
 **Scenario:** StartupStack  
-**Context:** A 50-person SaaS startup pursuing SOC 2 Type II certification
+**Context:** A 50-person SaaS startup pursuing SOC 2 Type II attestation
 
 ---
 
@@ -39,7 +39,7 @@
 
 **Client:** StartupStack  
 **Your Role:** GRC Analyst / Consultant  
-**Situation:** A 50-person SaaS startup pursuing SOC 2 Type II certification
+**Situation:** A 50-person SaaS startup pursuing SOC 2 Type II attestation
 
 Read the full scenario brief in [`assignment.md`](./assignment.md) before starting your work.
 

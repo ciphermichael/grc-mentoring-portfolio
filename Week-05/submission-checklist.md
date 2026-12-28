@@ -21,7 +21,7 @@
 - [ ] Statement of Applicability (all 93 controls)
 - [ ] Gap Assessment with maturity scoring (0–5)
 - [ ] Top 10 critical gaps with recommendations
-- [ ] ISO 27001 Implementation Roadmap (8-week plan)
+- [ ] ISO 27001 Implementation Roadmap (12-month plan)
 
 ---
 
@@ -46,5 +46,5 @@ Rate yourself on each objective (1–5):
 | Understand ISO 27001:2022 structure: Clauses 4–10 and Annex ... | __ / 5 | |
 | Conduct a Statement of Applicability (SoA)... | __ / 5 | |
 | Define ISMS scope... | __ / 5 | |
-| Map all 93 controls across 4 domains... | __ / 5 | |
+| Map all 93 controls across 4 themes... | __ / 5 | |
 | Plan an ISO 27001 implementation... | __ / 5 | |

@@ -20,7 +20,7 @@ This folder contains NovaTech Corp's executive reporting deliverables produced i
 | 1–4 | Opening | Title, Agenda, Executive Summary, Programme Timeline |
 | 5–7 | Security Posture | Maturity radar, KPI dashboard, overall improvement narrative |
 | 8–11 | Risk | Enterprise heatmap, Top 5 risks with FAIR ALE, Ransomware deep dive, ROI |
-| 12–15 | Compliance | ISO 27001 journey, FCA findings closed, PCI-DSS status, GDPR |
+| 12–15 | Compliance | ISO 27001 journey, FCA findings (evidence submitted / FCA acceptance), PCI DSS status (ROC/AOC), GDPR |
 | 16–17 | Programme Results | Audit programme, vendor risk |
 | 18–20 | Investment and Forward Plan | ROI achieved, Year 2 roadmap, Board resolutions |
 
@@ -47,7 +47,7 @@ This folder contains NovaTech Corp's executive reporting deliverables produced i
 ## Key Board Questions to Prepare For
 
 1. "Why are we still Amber on the ISO 27001 certification timeline?"
-2. "The £77M ransomware exposure — has this reduced with our investment?"
+2. "The ransomware exposure — has this reduced with our investment?" (Correct the Week 22 £77M baseline openly before answering.)
 3. "We invested £650,000 — what did we get for it?"
 4. "DataInsights Analytics — is this issue resolved?"
 5. "Why should we invest another £420,000 in Year 2?"

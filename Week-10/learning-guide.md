@@ -10,7 +10,7 @@ GDPR is one of the most consequential privacy regulations globally, with fines r
 
 ### What Is GDPR?
 
-The General Data Protection Regulation (GDPR) entered into force on 25 May 2018 across the EU. Post-Brexit, the UK implemented the **UK GDPR** (largely mirroring EU GDPR) through the Data Protection Act 2018. Both apply to organisations that:
+The General Data Protection Regulation (GDPR) has applied across the EU since 25 May 2018 (it entered into force in 2016). After Brexit the EU text was retained in UK law as the **UK GDPR**, read alongside the Data Protection Act 2018 and amended by the Data (Use and Access) Act 2025. Both apply to organisations that:
 - Are established in the UK/EU, or
 - Process personal data of individuals in the UK/EU (regardless of where the organisation is based)
 
@@ -37,10 +37,10 @@ The General Data Protection Regulation (GDPR) entered into force on 25 May 2018 
 | **Lawful Basis** | One of 6 legal grounds permitting processing | Consent, contract, legal obligation |
 | **RoPA** | Record of Processing Activities (Art. 30) | Mandatory documentation of all processing |
 | **DPIA** | Data Protection Impact Assessment (Art. 35) | Required for high-risk processing |
-| **SAR** | Subject Access Request (Art. 15) — 30-day deadline | Customer requesting their data |
-| **ICO** | Information Commissioner's Office — UK GDPR regulator | Enforces fines, investigates complaints |
+| **SAR** | Subject Access Request (Art. 15) — one month (Art. 12(3)), extendable by two months | Customer requesting their data |
+| **ICO** | UK GDPR regulator — the Information Commission replaced the Information Commissioner on 30 September 2026 and is still known as the ICO | Enforces fines, investigates complaints |
 | **DPO** | Data Protection Officer — required in some cases | Mandatory for public bodies and some processors |
-| **SCC** | Standard Contractual Clauses — international transfer mechanism | Used to transfer data to US companies |
+| **SCC / IDTA / UK Addendum** | EU Standard Contractual Clauses; for UK restricted transfers use the UK IDTA or the UK Addendum to the EU SCCs | Used to transfer data to US companies not on the UK–US data bridge |
 | **Art. 33** | GDPR breach notification to supervisory authority | 72-hour ICO notification |
 | **Art. 34** | Notification to individuals if high risk | "We had a breach; your data may be affected" |
 
@@ -52,15 +52,15 @@ The General Data Protection Regulation (GDPR) entered into force on 25 May 2018 
 
 1. **Data mapping** — Before you can comply with GDPR, you need to know what personal data you process. Conduct a data mapping exercise: interview each department, identify all data flows (collection, processing, storage, sharing, deletion), and document in a data flow diagram.
 
-2. **Build the Record of Processing Activities (RoPA)** — GDPR Article 30 requires organisations with 250+ employees (or processing high-risk/large-scale data) to maintain a RoPA. For each processing activity: purpose, data categories, data subjects, recipients, retention period, security measures, international transfers.
+2. **Build the Record of Processing Activities (RoPA)** — GDPR Article 30 requires a RoPA. The exemption for organisations with fewer than 250 employees does not apply where processing is likely to result in a risk to individuals, is not occasional, or includes special category or criminal offence data — so HealthTrack needs one whatever its headcount. For each processing activity: purpose, data categories, data subjects, recipients, retention period, security measures, international transfers.
 
 3. **Identify and document lawful bases** — For each processing activity in the RoPA, identify the lawful basis. For employee data: Contract (employment contract). For marketing emails: Consent. For fraud prevention: Legitimate interests. Legitimate interests requires a balancing test.
 
 4. **Conduct DPIAs for high-risk processing** — GDPR Article 35 requires a DPIA before starting high-risk processing. Triggers include: large-scale processing of special category data, systematic profiling, systematic monitoring of public areas. The DPIA assesses necessity, proportionality, risks, and mitigating measures.
 
-5. **Implement individual rights procedures** — Organisations must have documented procedures for: Subject Access Requests (30-day deadline), Right to Erasure, Right to Restriction, Right to Portability. Without documented procedures, staff don't know what to do when a SAR arrives.
+5. **Implement individual rights procedures** — Organisations must have documented procedures for: Subject Access Requests (one month, extendable by two), Right to Erasure, Right to Restriction, Right to Portability. Without documented procedures, staff don't know what to do when a SAR arrives.
 
-6. **Manage international transfers** — UK GDPR restricts transfers of personal data to countries without a UK adequacy decision. For transfers to the US or most other countries, you need a transfer mechanism: Standard Contractual Clauses (SCCs), Binding Corporate Rules (BCRs), or the UK International Data Transfer Agreement (IDTA).
+6. **Manage international transfers** — UK GDPR restricts transfers of personal data to countries without a UK adequacy decision. For transfers to the US or most other countries, you need adequacy (for the US, only organisations certified to the UK Extension of the Data Privacy Framework — the UK–US data bridge) or an appropriate safeguard: the UK International Data Transfer Agreement (IDTA), the UK Addendum to the EU Standard Contractual Clauses, or Binding Corporate Rules (BCRs), each with a transfer risk assessment.
 
 7. **Build data breach response procedures** — GDPR Article 33 requires notification to the ICO within 72 hours of discovering a breach (if it poses a risk to individuals). Article 34 requires notification to individuals if the breach is high risk to them.
 
@@ -70,9 +70,9 @@ The General Data Protection Regulation (GDPR) entered into force on 25 May 2018 
 
 A UK fintech startup, PayNow Ltd., was referred to the ICO after a customer complained their account data was still visible 2 years after account deletion. The ICO investigation revealed: no data retention policy, no RoPA for customer data, no process for enforcing account deletion in backup systems.
 
-Their newly appointed DPO, Marcus Brown, led a 90-day remediation programme. He started with a full data mapping exercise across all 8 business systems. He built a RoPA with 12 processing activities. He wrote a Data Retention Policy with specific retention periods: 7 years for financial records (legal obligation), 2 years for marketing data, 30 days for deleted accounts (customer data then purged from live systems and removed from backups within 90 days of next backup cycle).
+Their newly appointed DPO led a 90-day remediation programme. The DPO started with a full data mapping exercise across all 8 business systems. They built a RoPA with 12 processing activities. They wrote a Data Retention Policy with specific retention periods: 7 years for financial records (legal obligation), 2 years for marketing data, 30 days for deleted accounts (customer data then purged from live systems and removed from backups within 90 days of next backup cycle).
 
-He also implemented a SAR response procedure with a named SAR coordinator, a 30-day tracker, and a template response. The ICO closed the investigation with a reprimand (no fine) after seeing evidence of the remediation programme — demonstrating that a documented, implemented compliance programme can influence regulatory outcomes.
+The DPO also implemented a SAR response procedure with a named SAR coordinator, a one-month tracker, and a template response. The ICO closed the investigation with a reprimand (no fine) after seeing evidence of the remediation programme — demonstrating that a documented, implemented compliance programme can influence regulatory outcomes.
 
 ---
 
@@ -94,7 +94,7 @@ He also implemented a SAR response procedure with a named SAR coordinator, a 30-
 
 **Article 13/14** — Right to Information: transparency requirements; what must be in a privacy notice
 
-**Article 15** — Right of Access: 30-day SAR response; what must be included in the response
+**Article 15** — Right of Access: SAR response within one month (Art. 12(3)); reasonable and proportionate searches (Art. 15(1A)); what must be included in the response
 
 **Article 17** — Right to Erasure ("Right to be Forgotten"): conditions for erasure; exceptions
 
@@ -112,9 +112,9 @@ He also implemented a SAR response procedure with a named SAR coordinator, a 30-
 
 **Article 35** — Data Protection Impact Assessment: when mandatory; required content; DPO consultation
 
-**Articles 44–49** — International Transfers: adequacy decisions, SCCs, binding corporate rules, derogations
+**Articles 44–49** — International Transfers: adequacy (UK: adequacy regulations), appropriate safeguards (UK: IDTA, UK Addendum, BCRs), derogations
 
-**Articles 83–84** — Fines: Upper tier (Art. 83(5)): 4% global annual turnover or €20M. Lower tier (Art. 83(4)): 2% or €10M.
+**Articles 83–84** — Fines: EU GDPR upper tier (Art. 83(5)): €20M or 4% of global annual turnover, whichever is higher; lower tier (Art. 83(4)): €10M or 2%. UK GDPR: £17.5M or 4%, and £8.7M or 2%.
 
 ---
 
@@ -126,11 +126,11 @@ He also implemented a SAR response procedure with a named SAR coordinator, a 30-
 
 3. **Confusing the 72-hour ICO notification with the notification to individuals.** Art. 33 = notify ICO within 72 hours (if risk to individuals). Art. 34 = notify individuals without undue delay if *high risk*. These are two separate obligations with different triggers.
 
-4. **Failing to maintain SAR deadline tracking.** The 30-day SAR clock starts from receipt, regardless of whether the organisation acknowledges it promptly. Without a tracking system, deadlines are missed.
+4. **Failing to maintain SAR deadline tracking.** The one-month SAR clock starts from receipt (or from receipt of ID or the fee, where needed; the clock can be paused while you seek clarification, Art. 12A), regardless of whether the organisation acknowledges it promptly. Without a tracking system, deadlines are missed.
 
 5. **Over-relying on consent.** Consent is the weakest lawful basis — it can be withdrawn at any time, voiding future processing. Where another lawful basis (contract, legitimate interests) applies, it's often more appropriate.
 
-6. **Not understanding the UK-specific requirements.** Post-Brexit, UK GDPR has diverged from EU GDPR in some areas (international transfer mechanisms, the UK IDTA replacing EU SCCs). Don't assume EU and UK requirements are identical.
+6. **Not understanding the UK-specific requirements.** Post-Brexit, UK GDPR has diverged from EU GDPR in some areas (international transfer mechanisms: the UK IDTA or UK Addendum instead of the EU SCCs; the Data (Use and Access) Act 2025 changes). Don't assume EU and UK requirements are identical.
 
 7. **Using GDPR as a compliance exercise rather than a culture change.** True data protection requires privacy by design — embedding privacy considerations into product development, not just adding a cookie banner.
 
@@ -140,9 +140,9 @@ He also implemented a SAR response procedure with a named SAR coordinator, a 30-
 
 - **Know your lawful bases by heart** — the 6 bases under Art. 6 and the conditions under Art. 9(2) are essential knowledge for any GRC professional.
 - **The ICO publishes all enforcement actions** — read them. They show you exactly what triggers investigations and fines.
-- **Build a SAR response procedure before you need it** — the worst time to design a process is when you have an active 30-day deadline.
+- **Build a SAR response procedure before you need it** — the worst time to design a process is when you have an active one-month deadline.
 - **The RoPA is your GDPR baseline document** — keep it current; it's the first thing the ICO will request in an investigation.
-- **International transfers are a high-risk area** — Standard Contractual Clauses (SCCs) require a Transfer Impact Assessment (TIA) for high-risk destinations.
+- **International transfers are a high-risk area** — the IDTA or UK Addendum requires a transfer risk assessment (from 5 February 2026 the test is that protection is not materially lower than in the UK).
 - **DPO independence is critical** — the DPO (where required) must be able to operate independently. A DPO who is also the Head of Marketing has a conflict of interest.
 - **Article 32 bridges GDPR and ISO 27001** — use ISO 27001 implementation as evidence of GDPR Art. 32 compliance ("appropriate technical and organisational measures").
 
@@ -188,7 +188,7 @@ He also implemented a SAR response procedure with a named SAR coordinator, a 30-
 - 15 min: Lawful bases — quiz the student: "HealthTrack collects blood glucose readings. What's the lawful basis under Art. 6? Art. 9?"
 - 20 min: DPIA walkthrough — step through a DPIA for the HealthMetrics partnership together
 - 20 min: Breach notification drill — simulate: "HealthTrack discovers a breach today at 9am. Walk me through the next 72 hours."
-- 15 min: International transfers — explain SCCs and Transfer Impact Assessment for the US transfer
+- 15 min: International transfers — explain the UK–US data bridge, the IDTA / UK Addendum and the transfer risk assessment for the US transfer
 
 ### Session B Focus (60 min)
 
@@ -223,8 +223,8 @@ He also implemented a SAR response procedure with a named SAR coordinator, a 30-
 - Record of Processing Activities (RoPA) — Art. 30
 - Data Protection Impact Assessment (DPIA) — Art. 35
 - 72-hour breach notification — Art. 33
-- Subject Access Request (SAR) — 30-day deadline — Art. 15
-- Standard Contractual Clauses (SCCs)
+- Subject Access Request (SAR) — one-month deadline — Arts. 12(3) and 15
+- IDTA, UK Addendum and EU Standard Contractual Clauses (SCCs)
 - ICO — Information Commissioner's Office
 - Data Controller vs Data Processor
 - Privacy by Design — Art. 25

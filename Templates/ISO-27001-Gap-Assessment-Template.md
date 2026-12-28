@@ -32,7 +32,7 @@ This gap assessment evaluates the organisation's current information security ma
 | **4** | Managed | Controls measured and monitored; metrics tracked; management visibility. |
 | **5** | Optimised | Controls continuously improved; lessons learned applied; best-in-class. |
 
-**Target for ISO 27001 certification: Level 3 minimum across all applicable controls**
+**Programme convention:** this template uses Level 3 as an internal target for applicable controls. ISO 27001 itself sets no maturity level; certification depends on meeting Clauses 4–10 and operating the controls your SoA selects.
 
 ---
 
@@ -40,8 +40,8 @@ This gap assessment evaluates the organisation's current information security ma
 
 | Priority | Description | Certification Impact |
 |----------|-------------|---------------------|
-| **Critical** | Major non-conformance — will fail Stage 2 audit | Must remediate before Stage 2 |
-| **High** | Minor non-conformance or significant gap | Must remediate before Stage 2 |
+| **Critical** | Gap likely to be raised as a major nonconformity | Must remediate before Stage 2 |
+| **High** | Significant gap; could be raised as a minor or major nonconformity | Must remediate before Stage 2 |
 | **Medium** | Improvement needed — not a non-conformance | Remediate within 6 months |
 | **Low** | Best practice improvement — not required for certification | Remediate in Year 2 |
 

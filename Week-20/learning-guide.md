@@ -10,7 +10,7 @@ You have built an exceptional portfolio over 19 weeks. This week is about transl
 
 ### The GRC Job Market in 2025–2026
 
-**Demand is strong and growing:** The UK cybersecurity skills shortage is severe — over 50,000 unfilled cybersecurity positions exist in the UK alone. GRC roles represent 25–30% of all cybersecurity job postings. Drivers: increasing regulation (GDPR enforcement, DORA, NIS2), growth in ISO 27001 and SOC 2 certifications as enterprise requirements, and the increasing cost of cyber incidents.
+**Demand is strong and growing:** The UK has a persistent cyber skills gap: DSIT's *Cyber security skills in the UK labour market* reports put the annual shortfall at about 3,500 people (2023) and the cyber workforce at about 143,000 (2025); the 2026 report (29 September 2026) includes a section on governance and compliance skills. Check the latest report for current figures rather than quoting unsourced totals. Drivers: increasing regulation (UK GDPR enforcement, the UK Cyber Security and Resilience Bill, and EU DORA/NIS2 for firms operating in the EU), growth in ISO 27001 and SOC 2 certifications as enterprise requirements, and the increasing cost of cyber incidents.
 
 **In-demand skills (based on real job postings):**
 - ISO 27001 implementation and auditing
@@ -25,7 +25,7 @@ You have built an exceptional portfolio over 19 weeks. This week is about transl
 - GRC platform experience (Vanta, ServiceNow, Archer)
 - Executive stakeholder communication
 
-**Salary ranges (UK, 2025):**
+**Salary ranges (UK, indicative only):** *These ranges are unsourced estimates — check current recruiter salary guides and live job adverts before relying on them.*
 
 | Role | Experience | London | Outside London |
 |------|-----------|--------|----------------|
@@ -57,7 +57,7 @@ You have built an exceptional portfolio over 19 weeks. This week is about transl
 | **Technical Interview** | Interview testing specific knowledge (frameworks, processes) |
 | **Case Study Interview** | Interview presenting a scenario to solve |
 | **Portfolio Walkthrough** | Walking an interviewer through your GitHub portfolio |
-| **LinkedIn SSI** | Social Selling Index — LinkedIn's measure of profile strength |
+| **LinkedIn SSI** | Social Selling Index — a LinkedIn Sales Navigator metric for sales activity, not a measure of profile quality for job seekers |
 | **GitHub Contribution Graph** | Shows commit history — active graph signals active learner |
 
 ---
@@ -95,7 +95,7 @@ PORTFOLIO PROJECTS (most important section for career changers)
   ...
 
 CERTIFICATIONS
-CompTIA Security+ (SY0-701) — [Year] / Pursuing
+CompTIA Security+ (SY0-701 or SY0-801) — [Year] / Pursuing
 ISO 27001 Foundation — [Year] if completed
 
 EDUCATION
@@ -173,9 +173,9 @@ Invite questions (30 seconds): "I'd be happy to walk through any specific projec
 **Phase 1 — No Experience Required (Start Now):**
 | Cert | Body | Cost (approx.) | Study Time | Value |
 |------|------|----------------|------------|-------|
-| CompTIA Security+ (SY0-701) | CompTIA | £300 | 60–90 hours | Entry-level signal; many job postings require |
-| Cyber Essentials | NCSC | £300 | 20 hours | UK-specific; demonstrates baseline |
-| CISM Foundation (ISACA) | ISACA | Free | 5 hours | Free; shows ISACA engagement |
+| CompTIA Security+ (V8, SY0-801, launched 17 November 2026; V7 SY0-701 English retires 11 June 2027) | CompTIA | £300 | 60–90 hours | Entry-level signal; many job postings require |
+| Cyber Essentials awareness (not a personal certification) | NCSC / IASME | Free guidance | 5–10 hours | Cyber Essentials certifies organisations, not individuals; learn the five controls and the self-assessment so you can support a company through it |
+| ISACA free resources / student or early-career membership | ISACA | Varies | 5 hours | There is no "CISM Foundation" certification; ISACA's entry-level credentials and free webinars show engagement |
 
 **Phase 2 — 6–18 Months Experience:**
 | Cert | Body | Cost (approx.) | Study Time | Value |
@@ -187,9 +187,9 @@ Invite questions (30 seconds): "I'd be happy to walk through any specific projec
 **Phase 3 — 2–3 Years Experience:**
 | Cert | Body | Cost (approx.) | Study Time | Value |
 |------|------|----------------|------------|-------|
-| CISA | ISACA | £550 | 150–200 hours | Requires 5yr exp; gold standard for audit |
-| CRISC | ISACA | £550 | 120–150 hours | Requires 3yr exp; risk management gold standard |
-| ISO 27001 Lead Auditor | PECB | £1,200 | 80–100 hours | Pairs with Lead Implementer for consulting |
+| CISA | ISACA | £550 | 150–200 hours | Exam can be taken first; certification needs 5 years' relevant experience (some substitutions allowed); gold standard for audit |
+| CRISC | ISACA | £550 | 120–150 hours | Certification needs 3 years' relevant experience; risk management gold standard |
+| ISO 27001 Lead Auditor | PECB | £1,200 | 80–100 hours | Pairs with Lead Implementer for consulting; the full Lead Auditor credential requires audit experience (otherwise you start at Provisional Auditor / Auditor grade) |
 
 **Recommended path for programme graduates:**
 1. CompTIA Security+ — before job search (no experience required; 60 hours study)
@@ -224,7 +224,8 @@ Invite questions (30 seconds): "I'd be happy to walk through any specific projec
 
 - [UK Cyber Security Council: Career Pathways](https://www.ukcybersecuritycouncil.org.uk/career-pathways/) — Official UK cyber career framework
 - [ISACA: CISA Certification](https://www.isaca.org/credentialing/cisa) — Exam requirements and study resources
-- [CyberSeek: Cybersecurity Career Pathways](https://www.cyberseek.org/) — US market career mapping tool
+- [CyberSeek: Cybersecurity Career Pathways](https://www.cyberseek.org/) — US market data only (useful for role mapping, not UK demand)
+- [DSIT: Cyber security skills in the UK labour market 2026](https://www.gov.uk/government/publications/cyber-security-skills-in-the-uk-labour-market-2026) — UK workforce and skills-gap figures
 - [LinkedIn Jobs: GRC Analyst UK](https://www.linkedin.com/jobs/search/?keywords=GRC%20Analyst&location=United%20Kingdom) — Live job market for benchmarking
 
 ### Communities
@@ -279,7 +280,7 @@ Invite questions (30 seconds): "I'd be happy to walk through any specific projec
 ### Governance and Strategy
 1. What does GRC stand for? What does each component mean?
 2. Walk me through how you would build a security governance structure from scratch.
-3. What is the Three Lines of Defense model?
+3. What is the Three Lines Model?
 4. What should a CISO include in a board presentation?
 5. What is the difference between risk appetite and risk tolerance?
 
@@ -292,7 +293,7 @@ Invite questions (30 seconds): "I'd be happy to walk through any specific projec
 
 ### ISO 27001
 11. Walk me through ISO 27001:2022 structure.
-12. What changed in ISO 27001:2022 vs 2013?
+12. What changed in ISO 27001:2022 vs 2013? (The 2013 transition ended on 31 October 2025.)
 13. What is a Statement of Applicability?
 14. What is the difference between Stage 1 and Stage 2 audits?
 15. Name 10 Annex A controls and explain what they require.

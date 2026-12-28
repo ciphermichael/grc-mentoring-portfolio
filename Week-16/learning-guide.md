@@ -2,7 +2,7 @@
 
 ## What You Will Learn This Week
 
-The CIS Critical Security Controls (CIS Controls v8) are a prioritised set of 18 proven defensive actions designed by practitioners, for practitioners. Unlike ISO 27001 (certification-focused) or NIST CSF (strategy-focused), CIS Controls are operational — they tell you exactly what to implement, in what order, to most effectively reduce your risk of the most common attacks. This week you also develop the critical GRC skill of cross-framework mapping — the ability to translate between ISO 27001, NIST CSF, and CIS Controls, which is essential when managing multi-framework compliance programmes.
+The CIS Critical Security Controls (CIS Controls v8.1) are a prioritised set of 18 proven defensive actions designed by practitioners, for practitioners. Unlike ISO 27001 (certification-focused) or NIST CSF (strategy-focused), CIS Controls are operational — they tell you exactly what to implement, in what order, to most effectively reduce your risk of the most common attacks. This week you also develop the critical GRC skill of cross-framework mapping — the ability to translate between ISO 27001, NIST CSF, and CIS Controls, which is essential when managing multi-framework compliance programmes.
 
 ---
 
@@ -12,7 +12,7 @@ The CIS Critical Security Controls (CIS Controls v8) are a prioritised set of 18
 
 The CIS Controls (now v8) are published by the Center for Internet Security (CIS), a non-profit community of cybersecurity practitioners. They represent the consensus best practices of the global security community — distilled from real-world incident data, threat intelligence, and practitioner experience. The key principle: implement these controls in priority order to eliminate the vast majority of the attack surface.
 
-**Version 8 (2021) organisation**: 18 Control Groups | 153 Safeguards | 3 Implementation Groups
+**Version 8 (2021) / 8.1 (2024) organisation**: 18 Controls | 153 Safeguards | 3 Implementation Groups
 
 **The 18 CIS Control Groups:**
 1. Inventory and Control of Enterprise Assets
@@ -39,7 +39,7 @@ The CIS Controls (now v8) are published by the Center for Internet Security (CIS
 - **IG2 (74 additional safeguards)**: For organisations with moderate security resources. Addresses more complex threats.
 - **IG3 (23 additional safeguards)**: For organisations with mature security programmes facing sophisticated, targeted attacks.
 
-**The IG1 "essential controls"** address the most common attack vectors. Studies show that implementing IG1 alone eliminates the risk from approximately 85% of common cyberattacks.
+**The IG1 "essential controls"** address the most common attack vectors. CIS's Community Defense Model (CDM) v2.0 found IG1 safeguards defend against about 77% of the ATT&CK techniques used in the top five attack types (and 74% of all ATT&CK techniques; 78% for ransomware). That is technique coverage, not a guarantee against 85% of attacks.
 
 ### Key Terminology
 
@@ -52,7 +52,7 @@ The CIS Controls (now v8) are published by the Center for Internet Security (CIS
 | **IG3** | Implementation Group 3 — advanced (23 additional) | Sophisticated/regulated organisations |
 | **Cross-Framework Mapping** | Connecting equivalent controls across frameworks | CIS 5 (Account Management) maps to ISO A.5.15–5.18 |
 | **CIS Benchmark** | Configuration hardening guide for specific technologies | CIS AWS Foundations Benchmark, CIS Windows 10 |
-| **CCTHQ** | CIS Controls online tool | Used to assess and track control implementation |
+| **CIS CSAT** | CIS Controls Self Assessment Tool | Used to assess and track safeguard implementation |
 | **Cyber Insurance** | Insurance covering cybersecurity incident costs | Underwriters use CIS IG1 compliance as a rating factor |
 
 ---
@@ -63,7 +63,7 @@ The CIS Controls (now v8) are published by the Center for Internet Security (CIS
 
 1. **Determine the appropriate IG level** — Small businesses with no dedicated security staff should implement IG1. Organisations with dedicated IT security teams should implement IG1 + IG2. Highly regulated or targeted organisations should implement all three.
 
-2. **Obtain the CIS Controls v8 document** — Free download from cisecurity.org. Review all 18 controls and their safeguards.
+2. **Obtain the CIS Controls v8.1 document** — Free download from cisecurity.org. Review all 18 controls and their safeguards.
 
 3. **Conduct a self-assessment** — For each safeguard, assess: Not Implemented / Partially Implemented / Fully Implemented. This is typically done through staff interviews and evidence review.
 
@@ -81,20 +81,20 @@ The CIS Controls (now v8) are published by the Center for Internet Security (CIS
 
 SMBTech is a 75-person manufacturing company that has just applied for cyber insurance. Their insurer, CyberGuard, has declined their application citing "insufficient basic security hygiene." The policy requires at minimum: asset inventory, MFA on all accounts, regular patching, email filtering, and working backups — all of which correspond to CIS IG1 safeguards.
 
-GRC Consultant Amy Chen conducts a CIS IG1 assessment of SMBTech. Out of 56 IG1 safeguards, she finds:
+*(Illustrative example; it differs from the assignment brief — use the brief's facts in your work.)* A GRC Consultant conducts a CIS IG1 assessment of SMBTech. Out of 56 IG1 safeguards, they find:
 - 22 fully implemented
 - 18 partially implemented
 - 16 not implemented
 
-Critical gaps: No formal asset inventory (CIS 1) — 3 servers were completely unknown to IT. No MFA on email (CIS 5.6). Email filtering missing (CIS 9). No tested backup process (CIS 11.2).
+Critical gaps: No formal asset inventory (CIS 1) — 3 servers were completely unknown to IT. No MFA on email (CIS 6.3). Email filtering missing (CIS 9). No tested backup process (CIS 11.5).
 
-Amy builds a 90-day remediation plan focusing on the 16 not-implemented safeguards. After 90 days of implementation, SMBTech reapplies for cyber insurance with a 34% reduction in premium compared to their first application. The insurer is satisfied with IG1 compliance evidence.
+The consultant builds a 90-day remediation plan focusing on the 16 not-implemented safeguards. After 90 days of implementation, SMBTech reapplies for cyber insurance with a 34% reduction in premium compared to their first application. The insurer is satisfied with IG1 compliance evidence.
 
 ---
 
 ## Section 3: Framework Deep Dive
 
-### Cross-Framework Mapping: CIS v8 ↔ ISO 27001 ↔ NIST CSF
+### Cross-Framework Mapping: CIS v8.1 ↔ ISO 27001 ↔ NIST CSF
 
 CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 
@@ -102,14 +102,16 @@ CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 |-------------|------------------------|-------------------|------------------|
 | CIS 1 (Asset Management) | 1.1: Establish asset inventory | A.5.9 (Asset inventory) | ID.AM-01 |
 | CIS 5 (Account Management) | 5.3: Disable dormant accounts | A.5.18 (Access rights) | PR.AA-01 |
-| CIS 6 (Access Control) | 6.4: Require MFA | A.8.5 (Secure auth) | PR.AA-01 |
+| CIS 6 (Access Control) | 6.3 / 6.5: Require MFA for exposed apps / admin access | A.8.5 (Secure auth) | PR.AA-03 |
 | CIS 7 (Vulnerability Management) | 7.4: Perform automated patch management | A.8.8 (Vuln management) | ID.RA-01 |
 | CIS 8 (Audit Log Management) | 8.2: Collect audit logs | A.8.15 (Logging) | DE.AE-03 |
 | CIS 10 (Malware Defenses) | 10.1: Deploy anti-malware | A.8.7 (Malware protection) | PR.DS-01 |
-| CIS 11 (Data Recovery) | 11.1: Establish and maintain data recovery | A.5.30 (ICT readiness) | RC.RP-01 |
+| CIS 11 (Data Recovery) | 11.1: Establish and maintain data recovery | A.8.13 (Information backup) | PR.DS-11 |
 | CIS 17 (Incident Response) | 17.1: Designate personnel to manage incidents | A.5.24 (IR planning) | RS.MA-01 |
 
-**The value of cross-framework mapping:** An organisation implementing CIS IG1 addresses approximately 60% of ISO 27001 Annex A controls and approximately 70% of NIST CSF IG1 subcategories simultaneously. Mapping prevents organisations from treating frameworks as separate compliance exercises when they can be unified.
+*(The mappings above are candidates — confirm them against CIS's official v8.1 mappings to ISO 27001 and NIST CSF 2.0.)*
+
+**The value of cross-framework mapping:** An organisation implementing CIS IG1 also produces evidence for a substantial share of ISO 27001 Annex A controls and NIST CSF 2.0 subcategories (NIST CSF has no Implementation Groups; use CIS's published mappings to measure the overlap rather than a rule-of-thumb percentage). Mapping prevents organisations from treating frameworks as separate compliance exercises when they can be unified.
 
 ---
 
@@ -125,7 +127,7 @@ CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 
 5. **Not using CIS Benchmarks for technical hardening.** The CIS Controls describe what to do. The CIS Benchmarks tell you exactly how to configure each technology (exact registry settings, service configurations). Ignoring the benchmarks leaves significant gaps.
 
-6. **Not tracking implementation with evidence.** "We implemented MFA" without a screenshot of Azure AD conditional access policy enforcing MFA is not verifiable. Evidence is required for audit and insurance purposes.
+6. **Not tracking implementation with evidence.** "We implemented MFA" without a screenshot of Microsoft Entra ID conditional access policy enforcing MFA is not verifiable. Evidence is required for audit and insurance purposes.
 
 ---
 
@@ -135,7 +137,7 @@ CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 - **CIS Benchmarks are gold for hardening projects** — if you're hardening AWS, Windows Server, or M365, the CIS Benchmark is the authoritative guide.
 - **Cyber insurance companies love CIS IG1** — many insurers use CIS IG1 compliance as a standard in their security questionnaires. If you're helping a client with cyber insurance, map their controls to CIS IG1.
 - **Cross-framework mapping saves enormous effort** — an organisation implementing ISO 27001 who also needs NIST CSF alignment: use the cross-framework mapping to show how ISO 27001 controls satisfy NIST CSF subcategories.
-- **CIS Controls v8 is publicly free** — download it, study it, reference it in your portfolio work.
+- **CIS Controls v8.1 is publicly free** — download it, study it, reference it in your portfolio work.
 - **Know which CIS controls address the most common attack vectors** — ransomware is primarily addressed by CIS 1 (asset visibility), CIS 7 (patching), CIS 10 (malware defenses), and CIS 11 (backup). Phishing is primarily addressed by CIS 9 (email filtering) and CIS 14 (awareness training).
 
 ---
@@ -144,23 +146,23 @@ CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 
 ### Must-Read Documentation (Free)
 
-- [CIS Controls v8 — Full Document](https://www.cisecurity.org/controls/v8) — Free download; essential reading
-- [CIS Controls v8 Mapping to ISO 27001](https://www.cisecurity.org/cybersecurity-tools) — Official cross-framework mapping
-- [CIS Controls v8 Mapping to NIST CSF](https://www.cisecurity.org/cybersecurity-tools) — Official mapping
+- [CIS Controls v8.1 — Full Document](https://www.cisecurity.org/controls/v8) — Free download; essential reading
+- [CIS Controls v8.1 Mapping to ISO 27001](https://www.cisecurity.org/cybersecurity-tools) — Official cross-framework mapping
+- [CIS Controls v8.1 Mapping to NIST CSF](https://www.cisecurity.org/cybersecurity-tools) — Official mapping
 - [CIS Benchmarks Directory](https://www.cisecurity.org/cis-benchmarks/) — Free hardening guides for 100+ technologies
 - [CIS CSAT Tool](https://csat.cisecurity.org/) — Free CIS Controls self-assessment tool
 - [NCSC Cyber Essentials to CIS Mapping](https://www.ncsc.gov.uk/cyberessentials/overview) — UK baseline aligned to CIS IG1
 
 ### Books
 
-- *CIS Controls v8 Implementation Guide* — CIS — Free download from cisecurity.org
+- *CIS Controls v8.1 Implementation Guide* — CIS — Free download from cisecurity.org
 - *Cybersecurity First Principles* by Roger Grimes — Covers CIS Controls in practical context
 
 ### Online Courses
 
 - [SANS: Implementing and Auditing CIS Controls (SEC566)](https://www.sans.org/cyber-security-courses/implementing-auditing-security-frameworks-controls/) — Professional-level course
 - [CIS: Online CIS Controls Training](https://www.cisecurity.org/cis-controls-academy) — Official CIS training
-- [YouTube: CIS Controls v8 Explained — Simply Cyber](https://www.youtube.com/@SimplyCyber) — Free accessible explanations
+- [YouTube: CIS Controls v8.1 Explained — Simply Cyber](https://www.youtube.com/@SimplyCyber) — Free accessible explanations
 
 ---
 
@@ -168,7 +170,7 @@ CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 
 ### Session A Focus (90 min)
 
-- 20 min: CIS Controls v8 overview — all 18 control groups; IG1/IG2/IG3 explained
+- 20 min: CIS Controls v8.1 overview — all 18 control groups; IG1/IG2/IG3 explained
 - 20 min: IG1 deep dive — walk through the 56 IG1 safeguards; discuss which are most commonly missing in SMBs
 - 25 min: Cross-framework mapping exercise — for CIS Controls 1, 5, 6, 7, map to ISO 27001 and NIST CSF together
 - 15 min: Introduce SMBTech scenario; discuss cyber insurance context and why CIS IG1 matters for insurability
@@ -190,7 +192,7 @@ CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 1. "Walk me through the CIS Critical Security Controls."
 2. "What are the three Implementation Groups?"
 3. "What does IG1 cover and why is it important for SMBs?"
-4. "How does CIS Controls v8 map to ISO 27001?"
+4. "How does CIS Controls v8.1 map to ISO 27001?"
 5. "Why would a company use CIS Controls rather than ISO 27001?"
 6. "What is a CIS Benchmark and how is it different from CIS Controls?"
 7. "How do you assess an organisation's CIS Controls compliance?"
@@ -200,13 +202,13 @@ CIS publishes official cross-framework mappings on cisecurity.org. Key mappings:
 
 ### Keywords to Use
 
-- CIS Controls v8 — 18 control groups, 153 safeguards
+- CIS Controls v8.1 — 18 control groups, 153 safeguards
 - Implementation Groups — IG1 (basic hygiene), IG2 (moderate), IG3 (advanced)
 - CIS Benchmarks — technology-specific hardening guides
 - Cross-framework mapping — CIS to ISO 27001 to NIST CSF
 - CIS CSAT tool
 - Cyber insurance readiness
 - Asset inventory (CIS 1) — foundational control
-- Multi-factor authentication (CIS 5.6, 6.4)
+- Multi-factor authentication (CIS 6.3, 6.4, 6.5)
 - Vulnerability management (CIS 7)
 - Backup and recovery (CIS 11)

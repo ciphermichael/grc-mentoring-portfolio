@@ -60,13 +60,13 @@ Overall, [Company Name]'s cybersecurity posture has improved materially in Q3 20
 
 ### Risk 1: Ransomware Attack
 
-**Business Context:** Ransomware attacks against UK companies in our sector increased 40% in 2024 (NCSC Annual Review). A successful attack encrypting our [core system] would halt operations for an estimated 5–7 days, costing approximately £[X]M in direct revenue loss plus regulatory penalties.
+**Business Context:** [Insert a sourced statistic on ransomware trends in our sector — e.g. from the NCSC Annual Review or the DSIT Cyber Security Breaches Survey — with the exact figure and year.] A successful attack encrypting our [core system] would halt operations for an estimated 5–7 days, costing approximately £[X]M in direct revenue loss plus regulatory penalties.
 
 **What we have done:** Deployed EDR (endpoint detection and response) on all Windows endpoints (completed August 2025). CloudTrail logging centralised into SIEM (completed September 2025). Patch compliance improved from 78% to 88%.
 
 **What we still need:** Privileged Access Management (PAM) tooling — the single biggest gap. Without PAM, an attacker who compromises any IT admin credential gains full system access. PAM deployment (CyberArk) is approved and in delivery for Q4 2025.
 
-**Investment:** £80,000 (PAM). Expected risk reduction: ~65% reduction in ALE from ransomware (£[X]M annual reduction).
+**Investment:** £80,000 (PAM). Expected risk reduction: [X]% reduction in ALE from ransomware (state the basis — e.g. FAIR estimate of reduced likelihood — rather than an unsourced figure) (£[X]M annual reduction).
 
 ---
 
@@ -109,7 +109,7 @@ Overall, [Company Name]'s cybersecurity posture has improved materially in Q3 20
 | Data breach notifications | None required in Q3 |
 | ICO enforcement actions | None |
 
-### PCI-DSS v4.0
+### PCI DSS v4.0.1
 
 | Area | Status |
 |------|--------|
@@ -124,7 +124,7 @@ Overall, [Company Name]'s cybersecurity posture has improved materially in Q3 20
 *A full metrics dashboard is available from the GRC team on request. Key highlights:*
 
 **Improving significantly:**
-- **Phishing simulation failure rate:** 31% (Q1) → 22% (Q2) → 14% (Q3). Target: <10% by Q4. Driven by quarterly phishing simulations and security awareness training refresh. **Estimated risk reduction: ~45% fewer successful phishing attacks.**
+- **Phishing simulation failure rate:** 31% (Q1) → 22% (Q2) → 14% (Q3). Target: <10% by Q4. Driven by quarterly phishing simulations and security awareness training refresh. **Estimated risk reduction: [X]% fewer successful phishing attacks (state how this was estimated).**
 - **Mean Time to Detect (MTTD):** 19.3hr → 14.2hr → 9.2hr. Target: <8hr. Driven by SIEM deployment in Q3. At current improvement rate, target achievable by Q4.
 - **Patch compliance (Critical CVEs):** 62% → 78% → 88%. Target: 95%. 3 legacy systems remain — patch schedule confirmed.
 
@@ -181,7 +181,7 @@ Overall, [Company Name]'s cybersecurity posture has improved materially in Q3 20
 |-----------|--------|---------------|
 | SOC 2 Type II audit | £80,000 | US enterprise expansion requirement |
 | ISO 27001 surveillance audit | £25,000 | Mandatory to maintain certification |
-| FAIR quantitative risk programme | £50,000 | Regulatory expectation (DORA); investor due diligence |
+| FAIR quantitative risk programme | £50,000 | Regulatory expectation (UK operational resilience regime; EU DORA only for EU entities); investor due diligence |
 | Permanent GRC Lead (salary + benefits) | £65,000 | Replace consultant; build internal capability |
 | GRC Analyst (additional hire) | £48,000 | Programme growth requires additional resource |
 | Security tooling (ongoing + new) | £120,000 | Vanta, KnowBe4, CrowdStrike, threat intel feeds |

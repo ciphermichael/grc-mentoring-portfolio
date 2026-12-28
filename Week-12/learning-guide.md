@@ -14,7 +14,7 @@ Control testing is the systematic process of gathering evidence to determine whe
 
 There are two dimensions of control assessment:
 - **Design effectiveness**: Is the control designed in a way that, if it operates as intended, it would prevent or detect the specified risk? (This is what SOC 2 Type I assesses)
-- **Operating effectiveness**: Does the control actually function as designed over time? Is there evidence of consistent operation? (This is what SOC 2 Type II assesses)
+- **Operating effectiveness**: Does the control actually function as designed over time? Is there evidence of consistent operation? (A SOC 2 Type II assesses this as well as design)
 
 **Types of control deficiencies:**
 - **Control Gap**: The control doesn't exist at all
@@ -75,7 +75,7 @@ There are two dimensions of control assessment:
 
 FinancePro Ltd.'s GRC team, led by GRC Manager Sophie Andrews, conducts quarterly control testing across their SOC 2 and ISO 27001 in-scope systems. Their Q1 testing covers 15 controls across access control, change management, and vulnerability management.
 
-Testing control CC6.3 (Role-based access — least privilege): Sophie requests an export of all user accounts from the Azure AD admin portal, plus the last quarterly access review completion records. Population: 280 user accounts. Sample size: 40 accounts. Test approach: Inspection of account permissions vs approved job role matrix.
+Testing control CC6.3 (Role-based access — least privilege): Sophie requests an export of all user accounts from the Microsoft Entra ID admin portal, plus the last quarterly access review completion records. Population: 280 user accounts. Sample size: 40 accounts. Test approach: Inspection of account permissions vs approved job role matrix.
 
 Findings: 4 of 40 sampled accounts (10%) have permissions above their job role level. 2 accounts belong to employees who changed roles 3 months ago — their old permissions were never removed. 2 accounts are "super user" accounts with no business justification. Exception rate: 10%.
 
@@ -95,8 +95,8 @@ ISO 27001 internal auditors test controls against Annex A requirements. Key acce
 |---------|-----------|------------------|
 | A.5.18 — Access rights | Access rights only assigned based on need | Access review records; role matrix; provisioning requests |
 | A.8.2 — Privileged access | Privileged accounts separate from regular accounts | AD export showing admin accounts; PAM tool logs |
-| A.8.5 — Secure authentication | MFA enforced for all remote access | Azure AD conditional access policy; MFA status export |
-| A.6.5 — Termination | Access removed promptly on termination | Offboarding checklist; HR termination records vs AD deactivation date |
+| A.8.5 — Secure authentication | MFA enforced for all remote access | Microsoft Entra ID conditional access policy; MFA status export |
+| A.5.18 — Access rights (removal on termination) | Access removed promptly on termination | Offboarding checklist; HR termination records vs AD deactivation date |
 | A.8.8 — Vulnerability management | Critical patches applied within SLA | Vulnerability scan reports; patch deployment records |
 
 ### SOC 2 Control Testing
@@ -104,9 +104,9 @@ ISO 27001 internal auditors test controls against Annex A requirements. Key acce
 SOC 2 auditors test against Trust Services Criteria. For CC6 (Logical and Physical Access), key tests include:
 
 - **CC6.1**: Review access control policy; interview control owner; inspect access review records
-- **CC6.2**: Select sample of new users; verify provisioning went through approval workflow
+- **CC6.2**: Select sample of new users and leavers; verify provisioning went through approval workflow and access was removed within SLA
 - **CC6.3**: Select sample of users; verify permissions match approved job role
-- **CC6.5**: Select sample of terminated employees; verify access removed within SLA
+- **CC6.5**: Select sample of disposed assets; verify data was unrecoverable before protections were removed
 - **CC6.6**: Review network segmentation architecture; test firewall rules; verify VPN configuration
 
 ---
@@ -145,7 +145,7 @@ SOC 2 auditors test against Trust Services Criteria. For CC6 (Logical and Physic
 
 ### Must-Read Documentation (Free)
 
-- [PCAOB AS 2201: Auditing Internal Controls](https://pcaobus.org/Standards/Auditing/Pages/AS2201.aspx) — Professional standard for control testing
+- [PCAOB AS 2201: Auditing Internal Controls](https://pcaobus.org/Standards/Auditing/Pages/AS2201.aspx) — US SOX standard; useful background, outside the scope of ISO 27001 and SOC 2
 - [AICPA: Considering Internal Control](https://www.aicpa.org/resources/article/guide-to-understanding-soc-2-trust-services-criteria) — SOC 2 control considerations
 - [ISACA: CISA Review Manual — Control Testing Chapter](https://www.isaca.org/credentialing/cisa) — IS control testing methodology
 - [ISO 27001 Clause 9 — Performance Evaluation](https://www.iso.org/standard/27001) — Monitoring and measurement requirements

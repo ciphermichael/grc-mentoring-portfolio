@@ -47,12 +47,11 @@ Read the full scenario brief in [`assignment.md`](./assignment.md) before starti
 
 ## 📋 Assignment Deliverables
 
-- [ ] Vendor Risk Management Policy
-- [ ] Vendor Tiering Matrix
-- [ ] VRAQ (40+ questions)
-- [ ] Completed assessments for 3 vendors
-- [ ] Vendor Risk Register
-- [ ] Vendor Security Contract Clauses
+- [ ] Vendor Risk Management Policy (including the tiering model and contract clause requirements)
+- [ ] Vendor Risk Register (all vendors, including the new ones)
+- [ ] Completed VRAQs for 3 of the 4 vendors
+- [ ] Vendor Risk Matrix
+- [ ] Vendor Remediation Tracker
 
 > See [`assignment.md`](./assignment.md) for detailed instructions and templates to use.
 

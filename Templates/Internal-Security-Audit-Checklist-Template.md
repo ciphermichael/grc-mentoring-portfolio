@@ -14,13 +14,13 @@
 | **Audit Period** | DD-MMM-YYYY to DD-MMM-YYYY |
 | **Report Date** | DD-MMM-YYYY |
 | **Classification** | Confidential — Internal |
-| **Framework Refs** | ISO 27001:2022 Clause 9.2 | ISO 19011:2018 |
+| **Framework Refs** | ISO 27001:2022 Clause 9.2 | ISO 19011 (2026 edition replaced 2018) |
 
 ---
 
 ## Audit Objectives
 
-1. Assess whether access control controls are implemented and effective as required by ISO 27001:2022 Annex A controls A.5.15 through A.5.22, A.8.2, A.8.3, and A.8.5.
+1. Assess whether access control controls are implemented and effective as required by ISO 27001:2022 Annex A controls A.5.15 through A.5.18, A.8.2, A.8.3, and A.8.5 (A.5.19–A.5.22 are supplier controls).
 2. Identify any non-conformances, observations, or areas of improvement.
 3. Provide management with an independent opinion on the effectiveness of the access control programme.
 
@@ -76,7 +76,7 @@
 |---------|------------|-----------------|--------|-----------|-----------|--------|------|------|---------------|---------|
 | T2.1 | A.5.16, A.5.18 | All active accounts have a valid, current owner in the organisation | Inspection (AD export vs HR records) | Active account status matches HR active employee status | [Total accounts] | [Sample] | | | | |
 | T2.2 | A.5.16 | User accounts were provisioned with documented manager approval | Inspection (provisioning tickets) | ServiceNow/Jira ticket with manager approval prior to account creation | [Accounts created last 90 days] | [Sample] | | | | |
-| T2.3 | A.6.5 | Terminated employee accounts deactivated within 24 hours of HR notification | Inspection (HR termination dates vs AD deactivation timestamps) | Deactivation timestamp ≤ 24 hours after HR termination date | [Terminations last 90 days] | [Sample] | | | | |
+| T2.3 | A.5.18 | Terminated employee accounts deactivated within 24 hours of HR notification | Inspection (HR termination dates vs AD deactivation timestamps) | Deactivation timestamp ≤ 24 hours after HR termination date | [Terminations last 90 days] | [Sample] | | | | |
 | T2.4 | A.5.18 | Access rights are reviewed at minimum quarterly | Inspection (access review completion records) | Signed completion record for each quarter; accounts reviewed match current population | [4 quarters] | All | | | | |
 | T2.5 | A.5.18 | Access review results in removals where access is no longer required | Inspection + Inquiry | Evidence that review process triggers access removal; removal tickets present | [Last access review] | Sample findings | | | | |
 
@@ -93,9 +93,9 @@
 | Test ID | Control Ref | Test Description | Method | Criterion | Population | Sample | Pass | Fail | Exception Rate | Finding? |
 |---------|------------|-----------------|--------|-----------|-----------|--------|------|------|---------------|---------|
 | T3.1 | A.8.2 | IT administrators have separate accounts for privileged tasks (not using regular accounts for admin) | Inspection (AD export; PAM tool) | Each admin user has two accounts: regular (domain\username) and admin (domain\admin_username) | [Admin count] | All | | | | |
-| T3.2 | A.8.2 | Privileged accounts are managed via a PAM tool | Inspection | PAM tool in use; all privileged accounts enrolled | [Admin count] | All | | | | |
+| T3.2 | A.8.2 | Privileged accounts are managed in line with the access policy (a PAM tool is one way; ISO 27001 does not require one) | Inspection | Privileged accounts inventoried, restricted and reviewed; PAM tool enrolment if one is used | [Admin count] | All | | | | |
 | T3.3 | A.8.2 | Privileged accounts are reviewed monthly | Inspection | Monthly review records; sign-off by CISO or Head of IT | Last 3 months | All | | | | |
-| T3.4 | A.8.5 | MFA enforced on all privileged accounts | Inspection (Azure AD / PAM tool) | MFA status = Enabled for all admin accounts; no exceptions | [Admin count] | All | | | | |
+| T3.4 | A.8.5 | MFA enforced on all privileged accounts | Inspection (Microsoft Entra ID / PAM tool) | MFA status = Enabled for all admin accounts; no exceptions | [Admin count] | All | | | | |
 | T3.5 | A.8.2 | Privileged account usage is logged and reviewed | Inspection (PAM tool logs; SIEM) | Logs present for privileged sessions; reviewed weekly | Last 30 days | Sample | | | | |
 | T3.6 | A.8.2 | Admin rights are not permanently assigned (just-in-time access where possible) | Inquiry + Inspection | JIT access enabled in PAM; time-limited sessions | [N/A if no JIT] | | | | | |
 
@@ -109,11 +109,11 @@
 
 | Test ID | Control Ref | Test Description | Method | Criterion | Evidence | Pass/Fail |
 |---------|------------|-----------------|--------|-----------|---------|----------|
-| T4.1 | A.8.5 | MFA enforced for all Microsoft 365 accounts | Inspection (Azure AD Conditional Access policy) | Conditional Access policy: "Require MFA for all users" — enabled; no exclusions | Azure AD CA policy export | |
+| T4.1 | A.8.5 | MFA enforced for all Microsoft 365 accounts | Inspection (Microsoft Entra ID Conditional Access policy) | Conditional Access policy: "Require MFA for all users" — enabled; no exclusions | Microsoft Entra ID CA policy export | |
 | T4.2 | A.8.5 | MFA enforced for VPN access | Inspection (VPN gateway configuration) | MFA required before VPN session established | VPN configuration screenshots | |
-| T4.3 | A.8.5 | MFA enforced for cloud platform console access (AWS/Azure) | Inspection (IAM/Azure AD policy) | MFA required for AWS Console and Azure portal; no exceptions | IAM policy; Azure AD policy | |
+| T4.3 | A.8.5 | MFA enforced for cloud platform console access (AWS/Azure) | Inspection (IAM/Azure AD policy) | MFA required for AWS Console and Azure portal; no exceptions | IAM policy; Microsoft Entra ID policy | |
 | T4.4 | A.8.5 | MFA enforced for remote desktop / remote access tools | Inquiry + Inspection | RDP and remote tools require MFA; documented in AUP | Configuration evidence | |
-| T4.5 | A.8.5 | MFA status verified for sample of user accounts | Inspection (Azure AD MFA status export) | MFA status = Enabled for 100% of sampled accounts | MFA status export | |
+| T4.5 | A.8.5 | MFA status verified for sample of user accounts | Inspection (Microsoft Entra ID MFA status export) | MFA status = Enabled for 100% of sampled accounts | MFA status export | |
 
 **Section 4 Summary:** MFA coverage: __% of required systems
 
@@ -125,11 +125,11 @@
 
 | Test ID | Control Ref | Test Description | Method | Criterion | Evidence | Pass/Fail |
 |---------|------------|-----------------|--------|-----------|---------|----------|
-| T5.1 | A.8.5 | Password minimum length ≥ 12 characters (14+ recommended) | Inspection (AD Default Domain Policy) | Minimum password length setting | GPO screenshot | |
-| T5.2 | A.8.5 | Password complexity enforced | Inspection | Complexity enabled: upper, lower, number, special character | GPO screenshot | |
+| T5.1 | A.8.5 | Password minimum length meets the organisation's password standard (ISO 27001 sets no length; NIST SP 800-63B-4: ≥15 if password-only, ≥8 with MFA; PCI DSS 8.3.6: ≥12 in the CDE) | Inspection (AD Default Domain Policy) | Minimum password length setting | GPO screenshot | |
+| T5.2 | A.8.5 | Passwords screened against breached / common password lists | Inspection | Banned-password list or Microsoft Entra Password Protection enabled (NIST SP 800-63B-4 advises against composition rules) | GPO screenshot | |
 | T5.3 | A.8.5 | Password history enforced (minimum 10 passwords) | Inspection | Password history = 10 or more | GPO screenshot | |
 | T5.4 | A.8.5 | Account lockout policy exists | Inspection | Lockout after ≤ 10 failed attempts; lockout duration ≥ 15 minutes | GPO screenshot | |
-| T5.5 | A.8.5 | Common/breached passwords blocked | Inquiry + Inspection | Azure AD Password Protection or equivalent; custom banned password list | Configuration evidence | |
+| T5.5 | A.8.5 | Common/breached passwords blocked | Inquiry + Inspection | Microsoft Entra Password Protection or equivalent; custom banned password list | Configuration evidence | |
 
 ---
 
@@ -150,10 +150,10 @@
 
 | Finding ID | Test ID | Finding Title | Control Ref | Severity | Condition (What Was Found) | Criteria (What Was Required) | Cause (Root Cause) | Effect/Risk | Recommendation | Owner | Target Date |
 |-----------|--------|--------------|------------|---------|--------------------------|---------------------------|--------------------|------------|---------------|-------|------------|
-| F-001 | T2.3 | Terminated accounts not deactivated within 24-hour SLA | A.6.5 | High | 3 of 20 sampled terminations (15%) had accounts active beyond 24 hours — longest: 47 days post-termination | Access must be removed within 24 hours of HR notification per ACP v1.2 | Manual process — IT reliant on email from HR; HR sends email 1–3 days after termination date | Active accounts for departed employees create insider threat risk and violate ISO 27001 | Implement automated deprovisioning via ServiceNow integration with HR system | Head of IT | [Date] |
+| F-001 | T2.3 | Terminated accounts not deactivated within 24-hour SLA | A.5.18 | High | 3 of 20 sampled terminations (15%) had accounts active beyond 24 hours — longest: 47 days post-termination | Access must be removed within 24 hours of HR notification per ACP v1.2 | Manual process — IT reliant on email from HR; HR sends email 1–3 days after termination date | Active accounts for departed employees create insider threat risk and do not meet the organisation's leaver procedure supporting A.5.18 | Implement automated deprovisioning via ServiceNow integration with HR system | Head of IT | [Date] |
 | F-002 | T3.1 | IT administrators using standard accounts for admin tasks | A.8.2 | Critical | 8 of 12 IT admins (67%) do not have separate admin accounts; use their regular account for all tasks including admin changes | All privileged users must use a separate, dedicated admin account for privileged tasks per IT Security Standard | Historical practice; no PAM tool enforced separation | Any compromise of an IT admin's regular account gives full admin access to all systems | Deploy PAM tool (CyberArk or equivalent); enforce admin account separation | CISO | [Date] |
-| F-003 | T4.2 | MFA not enforced for VPN access | A.8.5 | High | VPN access requires username/password only; MFA not configured | MFA required for all remote access per ACP v1.2 | VPN gateway does not support MFA natively; workaround not implemented | Remote access without MFA is a primary attack vector for phishing and credential theft | Configure VPN to require Azure AD MFA via RADIUS | Head of IT | [Date] |
-| F-POSITIVE-01 | T5.1–5.5 | Password policy meets ISO 27001 requirements | A.8.5 | Positive | Password policy: 14-char minimum; complexity enforced; history 12; lockout after 5 attempts | Policy meets ISO 27001 requirements | n/a | n/a | No action required — maintain current policy | Head of IT | n/a |
+| F-003 | T4.2 | MFA not enforced for VPN access | A.8.5 | High | VPN access requires username/password only; MFA not configured | MFA required for all remote access per ACP v1.2 | VPN gateway does not support MFA natively; workaround not implemented | Remote access without MFA is a primary attack vector for phishing and credential theft | Configure VPN to require Microsoft Entra ID MFA via RADIUS | Head of IT | [Date] |
+| F-POSITIVE-01 | T5.1–5.5 | Password policy meets the organisation's password standard | A.8.5 | Positive | Password policy: 14-char minimum; complexity enforced; history 12; lockout after 5 attempts | Policy meets the organisation's password standard and supports A.8.5 | n/a | n/a | No action required — maintain current policy | Head of IT | n/a |
 
 ---
 
@@ -168,7 +168,7 @@ The access control programme at [Organisation] was found to be [partially effect
 1. [F-002] — IT administrators using standard accounts for privileged tasks
 
 **Areas of good practice:**
-1. [F-POSITIVE-01] — Password policy meets ISO 27001 requirements
+1. [F-POSITIVE-01] — Password policy meets the organisation's password standard
 
 ---
 

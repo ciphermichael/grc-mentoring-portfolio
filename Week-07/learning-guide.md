@@ -10,7 +10,7 @@ Every mature security programme is built on a foundation of well-written, enforc
 
 ### What Is a Security Policy?
 
-A security policy is a **formal, board-approved document** that states management's intent, direction, and commitment on a specific security topic. Policies are:
+A security policy is a **formal document approved by top management (often the board)** that states management's intent, direction, and commitment on a specific security topic. Policies are:
 - **Mandatory** — employees must comply; non-compliance has consequences
 - **High-level** — they state *what* must happen, not *how* (that's for standards and procedures)
 - **Board or senior management approved** — demonstrating top-down commitment
@@ -22,7 +22,7 @@ The policy hierarchy works like this:
 
 For example: The **Access Control Policy** (what) states "All access to information systems must be based on least privilege." The **Access Control Standard** (how) specifies "User accounts must be reviewed quarterly; privileged accounts must use PAM tooling; MFA is mandatory for all admin accounts." The **User Provisioning Procedure** (steps) details the exact steps to create a user account, assign roles, and request manager approval.
 
-**ISO 27001 requirement:** Clause 5.2 requires a board-approved Information Security Policy. Annex A controls require policies for specific domains: A.5.1 (IS policies), A.6.2 (acceptable use for personal devices), A.8.5 (secure authentication).
+**ISO 27001 requirement:** Clause 5.2 requires top management to establish an Information Security Policy (many organisations have the board approve it). Annex A controls require policies for specific domains: A.5.1 (policies for information security), A.5.10 (acceptable use), A.8.1 (user endpoint devices), A.6.7 (remote working), A.8.5 (secure authentication).
 
 ### Key Terminology
 
@@ -69,9 +69,9 @@ For example: The **Access Control Policy** (what) states "All access to informat
 
 RetailMax Ltd. suffered a significant data breach when an employee installed unauthorised file-sharing software on their work laptop, inadvertently exposing 40,000 customer records. The post-incident review identified root causes: no Acceptable Use Policy governing personal software installation, no Data Classification Policy defining how sensitive data must be handled, and no formal Patch Management Policy ensuring device security.
 
-The new CISO, Priya Singh, was tasked with building a complete policy library from scratch. She started by inventorying the risks and ISO 27001 controls relevant to RetailMax: a 1,000-person retail chain with POS systems, an e-commerce platform, and 300 store-based employees who all use company-issued tablets.
+*(Illustrative walk-through; where it differs from assignment.md — tablet not laptop, 10 policies not 12, CISO James Okafor — the assignment brief takes precedence.)* The new CISO was tasked with building a complete policy library from scratch. They started by inventorying the risks and ISO 27001 controls relevant to RetailMax: a 1,000-person retail chain with POS systems, an e-commerce platform, and 300 store-based employees who all use company-issued tablets.
 
-Priya identified 12 required policies, assigned owners (CISO for security policies, HR Director for personnel policies, IT Manager for technical policies), built a 3-month writing schedule, and established a review cadence (all policies to board by month 4 for approval).
+The CISO identified 12 required policies, assigned owners (CISO for security policies, HR Director for personnel policies, IT Manager for technical policies), built a 3-month writing schedule, and established a review cadence (all policies to board by month 4 for approval).
 
 The resulting policy library was presented to the board. The CEO signed the master Information Security Policy, making RetailMax's security obligations explicit for the first time. The board approved the policies with minor amendments. The library became a key exhibit in RetailMax's subsequent ISO 27001 gap assessment — showing "Defined" maturity (Level 3) for policy-related controls.
 
@@ -84,7 +84,7 @@ The resulting policy library was presented to the board. The CEO signed the mast
 | Control Ref | Control Name | What Policy It Requires |
 |-------------|--------------|------------------------|
 | A.5.1 | Policies for information security | Master Information Security Policy |
-| A.6.2 | Information security responsibilities | Roles and responsibilities policy/RACI |
+| A.5.2 | Information security roles and responsibilities | Roles and responsibilities policy/RACI |
 | A.6.3 | Security awareness, education, and training | Training and Awareness Policy |
 | A.6.4 | Disciplinary process | Acceptable Use Policy (enforcement section) |
 | A.6.5 | Responsibilities after termination | HR Security Policy (offboarding section) |
@@ -139,7 +139,7 @@ The resulting policy library was presented to the board. The CEO signed the mast
 
 - [ISO 27001:2022 Clause 5.2 — Policy Requirements](https://www.iso.org/standard/27001) — What ISO requires in a policy
 - [SANS Institute: Information Security Policy Templates](https://www.sans.org/information-security-policy/) — Free professional policy templates
-- [NCSC: Security Policy Guidance](https://www.ncsc.gov.uk/guidance/introduction-logging-small-and-medium-organisations) — UK guidance on policy content
+- [NCSC: Introduction to logging for security purposes](https://www.ncsc.gov.uk/guidance/introduction-logging-small-and-medium-organisations) — UK guidance that your logging and monitoring policy should reflect
 - [ISO 27001 Academy: Policy Library Guide](https://advisera.com/27001academy/blog/2015/03/16/how-to-write-iso-27001-policies-procedures-and-work-instructions/) — Step-by-step policy writing
 - [NIST SP 800-100: Information Security Handbook for Managers](https://csrc.nist.gov/publications/detail/sp/800-100/final) — Policy development chapter
 
@@ -191,7 +191,7 @@ The resulting policy library was presented to the board. The CEO signed the mast
 3. "What makes a security policy 'audit-ready'?"
 4. "How many policies does a typical security programme need?"
 5. "How do you get staff to actually follow security policies?"
-6. "What ISO 27001 clause requires a board-approved Information Security Policy?"
+6. "What ISO 27001 clause requires top management to establish an Information Security Policy?"
 7. "What should an Acceptable Use Policy cover?"
 8. "How do you handle a policy exception request?"
 9. "How often should policies be reviewed?"

@@ -16,17 +16,17 @@ Think of governance as the constitutional framework of a country. The constituti
 
 Poor governance is the root cause of most security programme failures. When the CISO has no board access, when there are no clear security policies, when risk decisions are made ad-hoc, and when accountability is diffused across teams — the result is a fragmented, reactive, and underfunded security programme. Strong governance prevents this.
 
-**The Three Lines of Defense** model is the most widely used governance framework in regulated industries. It separates the roles of those who own risk (First Line), those who manage and oversee risk (Second Line), and those who provide independent assurance (Third Line):
+**The Three Lines Model** (the IIA's 2020 update of the older "Three Lines of Defense", refreshed again in a July 2026 Statement of Position) is the most widely used governance framework in regulated industries. It separates the roles of those who own risk (First Line), those who manage and oversee risk (Second Line), and those who provide independent assurance (Third Line):
 - **First Line**: Business operations and IT — they own and operate controls
 - **Second Line**: GRC, Risk Management, Compliance — they set frameworks, monitor, and advise
-- **Third Line**: Internal Audit, External Audit — they provide independent assurance
+- **Third Line**: Internal Audit — it provides independent assurance to the governing body. External auditors and regulators are **external assurance providers**, outside the three lines
 
 ### Key Terminology
 
 | Term | Definition | Example |
 |------|------------|---------|
 | **Governance** | System of direction, control, and accountability for security | Board approving the Information Security Policy |
-| **Three Lines of Defense** | Governance model separating operations, oversight, and assurance | IT (1st), GRC (2nd), Internal Audit (3rd) |
+| **Three Lines Model** | Governance model separating operations, oversight, and assurance | IT (1st), GRC (2nd), Internal Audit (3rd) |
 | **RACI Matrix** | Responsibility Assignment Matrix: Responsible, Accountable, Consulted, Informed | CISO is Accountable for security strategy |
 | **Security Committee** | Formal body that makes security governance decisions | Security Steering Committee meeting monthly |
 | **Committee Charter** | Document defining a committee's mandate, membership, and operating rules | Board Risk Committee Charter |
@@ -46,14 +46,14 @@ Poor governance is the root cause of most security programme failures. When the 
 
 1. **Assess the current governance state** — Review existing committee structures, reporting lines, policy ownership, and accountability arrangements. Interview the CISO, CFO, and Legal Counsel to understand current gaps.
 2. **Define the governance model** — Choose the appropriate governance structure for the organisation's size and complexity. A 50-person startup needs lightweight governance; a 5,000-person regulated firm needs formal committee structures.
-3. **Apply the Three Lines of Defense** — Define which teams sit in each line and document their responsibilities clearly.
+3. **Apply the Three Lines Model** — Define which teams sit in each line and document their responsibilities clearly.
 4. **Design the committee structure** — Most enterprises need at minimum: a Board Risk Committee (or Board Audit Committee), a Security Steering Committee (senior management), and an Operational Risk Forum (practitioners).
 5. **Build the RACI matrix** — For every major GRC activity (policy development, risk assessment, vendor assessment, internal audit, incident response), assign who is Responsible, Accountable, Consulted, and Informed.
 6. **Draft the committee charters** — Each committee needs a formal charter documenting: purpose, membership, quorum, meeting frequency, agenda, and decision authority.
 7. **Define the reporting cadence** — How often does the CISO report to the board? What format? What metrics? Typically: monthly metrics to management, quarterly report to board, annual risk review.
 8. **Establish governance KPIs** — Define measurable indicators of governance health: policy review compliance rate, risk review frequency, training completion rate, audit finding closure rate.
 9. **Document the policy framework architecture** — Establish the hierarchy: Policies (board-approved, principles-based) → Standards (management-approved, specific requirements) → Procedures (operational instructions) → Guidelines (best practice advice).
-10. **Socialise and get buy-in** — Governance only works if people know about it and accept it. Run awareness sessions with each Line of Defense.
+10. **Socialise and get buy-in** — Governance only works if people know about it and accept it. Run awareness sessions with each of the three lines.
 
 ### Real Company Example
 
@@ -93,7 +93,7 @@ ISO 27001 requires demonstrable leadership and commitment from top management:
 
 COBIT (Control Objectives for Information and Related Technologies) is an IT governance framework published by ISACA. Key concepts:
 - **Governance vs Management**: COBIT distinguishes between governance (setting direction, evaluating, monitoring) and management (planning, building, running, monitoring).
-- **5 Governance Principles**: Meeting stakeholder needs, covering the enterprise end-to-end, applying a single integrated framework, enabling a holistic approach, separating governance from management.
+- **Principles**: COBIT 2019 has six governance system principles (provide stakeholder value; holistic approach; dynamic governance system; governance distinct from management; tailored to enterprise needs; end-to-end governance system) and three governance framework principles (based on a conceptual model; open and flexible; aligned to major standards). The often-quoted "five principles" are from COBIT 5 (2012).
 - **Governance and Management Objectives**: 5 governance objectives (EDM01–05) covering Ensured Governance Framework Setting, Benefits Delivery, Risk Optimization, Resource Optimization, Stakeholder Engagement.
 
 COBIT is used heavily by IT auditors (CISA) and is worth understanding as it underpins many internal audit programmes.
@@ -120,7 +120,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 
 ## Section 5: Professional Tips From Experienced GRC Analysts
 
-- **The Three Lines of Defense model is your interview answer for any question about governance structure** — learn it cold.
+- **The Three Lines Model is your interview answer for any question about governance structure** — learn it cold.
 - **Always build a RACI matrix before writing policies** — you'll know who to consult, who to get approval from, and who needs to be trained.
 - **Governance must be visible to be effective** — committee meetings should have minutes published, decisions communicated, and actions tracked.
 - **Tailor governance to the organisation's culture** — a bureaucratic governance structure in a startup will be ignored; a minimal governance structure in a bank will fail regulatory review.
@@ -139,7 +139,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 - [COBIT 2019 Framework](https://www.isaca.org/resources/cobit) — Free overview from ISACA
 - [NCSC Cyber Governance Guidance](https://www.ncsc.gov.uk/guidance/board-toolkit) — Board Toolkit for cyber governance
 - [FCA: Operational Resilience Governance](https://www.fca.org.uk/firms/operational-resilience) — Regulatory governance expectations
-- [IIA Three Lines Model (2020)](https://www.theiia.org/en/standards/the-iias-three-lines-model/) — Updated Three Lines of Defense from the IIA
+- [IIA Three Lines Model (2020)](https://www.theiia.org/en/standards/the-iias-three-lines-model/) — Replaced the older "Three Lines of Defense"; the IIA updated it again in a July 2026 Statement of Position
 - [ISACA: IT Governance](https://www.isaca.org/resources/it-governance) — Free governance resources
 - [UK Government Cyber Governance Code of Practice](https://www.ncsc.gov.uk/collection/board-toolkit) — NCSC Board Toolkit
 
@@ -155,7 +155,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 - [ISACA: COBIT Foundation](https://www.isaca.org/training-and-events/online-courses) — Foundational COBIT governance course
 - [Coursera: IT Governance — University of California](https://www.coursera.org/learn/it-governance) — IT governance fundamentals
 - [SANS: Security Policy and Governance (MGT514)](https://www.sans.org/cyber-security-courses/security-strategic-planning-policy-leadership/) — Advanced but excellent
-- [YouTube: Three Lines of Defense Model Explained](https://www.youtube.com/results?search_query=three+lines+of+defense+governance) — Multiple free explanations
+- [YouTube: Three Lines Model Explained](https://www.youtube.com/results?search_query=three+lines+of+defense+governance) — Multiple free explanations
 
 ### Tools to Explore
 
@@ -170,7 +170,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 ### Session A Focus (Teaching Session — 90 min)
 
 **Agenda:**
-- 20 min: Lecture — What is security governance? Why does it matter? Show the Three Lines of Defense model with examples from real organisations.
+- 20 min: Lecture — What is security governance? Why does it matter? Show the Three Lines Model with examples from real organisations.
 - 20 min: Committee structures — Show a governance diagram for a financial services firm. Discuss who sits on what committee and why.
 - 15 min: RACI exercise — Give students 5 GRC activities and ask them to assign RACI roles live. Discuss the differences.
 - 15 min: Introduce the Apex Financial Services scenario; discuss what governance problems the FCA identified.
@@ -179,7 +179,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 
 ### Session B Focus (Assignment Review — 60 min)
 
-- Review governance framework: Is it structured around the Three Lines of Defense? Are roles clearly defined?
+- Review governance framework: Is it structured around the Three Lines Model? Are roles clearly defined?
 - Check RACI matrix: Is there exactly ONE Accountable per activity? Are Responsible and Accountable correctly distinguished?
 - Review committee charter: Does it include mandate, membership, quorum, frequency, agenda, and decision authority?
 - Check governance KPIs: Are they measurable? Are there targets?
@@ -188,7 +188,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 ### Mentor Discussion Questions
 
 1. "If the Apex CISO currently reports to the CTO, what governance risk does that create and how would you address it?"
-2. "Why is the Three Lines of Defense model particularly important in a regulated financial services firm?"
+2. "Why is the Three Lines Model particularly important in a regulated financial services firm?"
 3. "What's the difference between a Security Steering Committee and a Board Risk Committee in terms of purpose and membership?"
 4. "How do you measure whether your governance structure is actually working?"
 5. "What would you change about the governance structure if Apex doubled in size to 1,000 employees?"
@@ -207,7 +207,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 
 ### Common Interview Questions
 
-1. "Describe the Three Lines of Defense model and give an example of each line."
+1. "Describe the Three Lines Model and give an example of each line."
 2. "What does a RACI matrix show and how do you build one?"
 3. "What committees would you expect to see in a well-governed financial services company?"
 4. "What should a CISO include in a quarterly board report?"
@@ -220,7 +220,7 @@ COBIT is used heavily by IT auditors (CISA) and is worth understanding as it und
 
 ### Keywords to Use
 
-- Three Lines of Defense
+- Three Lines Model
 - RACI matrix — Responsible, Accountable, Consulted, Informed
 - Committee charter
 - Policy hierarchy — policies, standards, procedures, guidelines

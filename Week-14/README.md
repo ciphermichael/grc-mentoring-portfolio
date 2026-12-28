@@ -48,11 +48,10 @@ Read the full scenario brief in [`assignment.md`](./assignment.md) before starti
 ## 📋 Assignment Deliverables
 
 - [ ] Incident Response Policy
-- [ ] Full Incident Response Plan
+- [ ] Incident Response Plan (full lifecycle)
 - [ ] 3 playbooks: ransomware, phishing, data breach
-- [ ] Post-Incident Review template
-- [ ] Incident metrics dashboard
-- [ ] Regulatory notification checklist
+- [ ] GDPR Breach Notification Procedure
+- [ ] BioMed Lessons Learned Report (with the Post-Incident Review template)
 
 > See [`assignment.md`](./assignment.md) for detailed instructions and templates to use.
 

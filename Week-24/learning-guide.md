@@ -17,7 +17,7 @@ By Week 15 (TechCorp), you built a 10-KPI operational dashboard for a relatively
 **Layer 1 — Programme Progress Dashboard** (for board quarterly reporting):
 - ISO 27001 certification progress: Gaps closed / total gaps; milestone status
 - PCI-DSS compliance progress: Requirements met / total; QSA audit readiness
-- FCA findings remediation: 3/3 findings closed?
+- FCA findings remediation: evidence submitted for 3/3? Accepted by the FCA?
 - Risk treatment progress: High/Critical risks with treatment in progress
 - Vendor programme progress: Tier 1 vendors assessed / total
 
@@ -31,8 +31,8 @@ By Week 15 (TechCorp), you built a 10-KPI operational dashboard for a relatively
 NovaTech's board cares specifically about:
 1. **ISO 27001 certification timeline** — Series D investors require it; the CEO has committed to it
 2. **FCA operational resilience** — 3 open findings; the FCA is watching
-3. **PCI-DSS compliance** — Payment processor status affects transaction volume limits
-4. **Ransomware exposure** — Board has been briefed on the £77M ALE; wants to see treatment progress
+3. **PCI DSS compliance** — as a payment service provider NovaTech must validate compliance annually (ROC/AOC); its level follows transaction volume, not the other way round
+4. **Ransomware exposure** — Board was briefed on a £77M ALE in Week 22; that figure was inflated, so present the corrected baseline openly alongside treatment progress
 
 Every metric presented to the NovaTech board must link to one of these four priorities.
 
@@ -54,14 +54,14 @@ NovaTech's board receives the final GRC programme report. Format: 30 minutes pre
 
 **Slides 5–8: Risk Landscape**
 - Slide 5: Enterprise Risk Heatmap — Visual from Week 22; key message: "X Critical risks; Y High risks; top 3 require immediate investment"
-- Slide 6: Top 3 Risk Deep Dive — Risk 1 (Ransomware, £77M ALE) | Risk 2 (PCI-DSS breach) | Risk 3 (FCA enforcement) — 1 slide, 3 columns
+- Slide 6: Top 3 Risk Deep Dive — Risk 1 (Ransomware, corrected ALE) | Risk 2 (PCI-DSS breach) | Risk 3 (FCA enforcement) — 1 slide, 3 columns
 - Slide 7: Risk Treatment Progress — Investment made vs ALE reduction achieved (show ROI narrative)
 - Slide 8: Risk Trend — Are risks increasing or decreasing vs Q1 baseline?
 
 **Slides 9–12: Compliance and Certification**
 - Slide 9: ISO 27001 Progress — Gaps remaining; stage 1 audit date; projected certification date; "on track / at risk"
-- Slide 10: PCI-DSS Status — QSA audit date; key requirements status; Level 2 recertification outcome
-- Slide 11: FCA Operational Resilience — All 3 findings closed? Evidence summary
+- Slide 10: PCI DSS Status — QSA assessment date; key requirements status; ROC/AOC outcome
+- Slide 11: FCA Operational Resilience — evidence submitted for all 3 findings? FCA accepted? Evidence summary
 - Slide 12: GDPR Compliance — RoPA updated; DPAs in place; DataInsights Analytics remediated?
 
 **Slides 13–15: Programme Results**
@@ -70,13 +70,13 @@ NovaTech's board receives the final GRC programme report. Format: 30 minutes pre
 - Slide 15: Security Awareness and Culture — Training completion rate; phishing improvement
 
 **Slides 16–18: Investment and ROI**
-- Slide 16: Investment Summary — £650K invested vs £15M+ risk reduction (ALE reduction for top 3 risks)
-- Slide 17: Business Value Delivered — ISO 27001 certification unlocks £2.5M ARR; FCA risk mitigated; Series D condition met
+- Slide 16: Investment Summary — £650K invested vs the ALE reduction for the top 3 risks, using corrected FAIR figures (don't quote "£15M+" unless your re-analysis supports it)
+- Slide 17: Business Value Delivered — ISO 27001 removes a blocker on £2.5M of pipeline; FCA risk reduced; Series D condition on track (met once the certificate is issued)
 - Slide 18: Year 2 Investment Request — £420K budget request with specific breakdown and ROI case
 
 **Slides 19–20: Looking Forward**
 - Slide 19: Year 2 Priorities — SOC 2 Type II (if required), ISO 27001 surveillance audit, FAIR quantification programme, advanced threat detection
-- Slide 20: Board Resolution Required — Approve Year 2 budget | Approve GRC programme continuation | Note achievement of ISO 27001 certification
+- Slide 20: Board Resolution Required — Approve Year 2 budget | Approve GRC programme continuation | Note ISO 27001 progress (note certification only after the certificate is issued)
 
 ---
 
@@ -88,13 +88,13 @@ NovaTech's board receives the final GRC programme report. Format: 30 minutes pre
 Answer: Be specific — which gaps remain, what's the plan, what's the revised timeline.
 
 2. **"The £77M ransomware exposure — has this reduced with the controls we've implemented?"**
-Answer: Show the FAIR re-analysis — PAM implementation has reduced ALE from £77M to £X. Control investment is clearly justified.
+Answer: Show the FAIR re-analysis — start by correcting the £77M baseline openly (it was inflated), then show how PAM and other controls have reduced the corrected ALE to £X.
 
 3. **"We invested £650,000. What did we get for it?"**
 Answer: ROI narrative — quantify risk reduction (ALE), revenue unlocked (ISO 27001 certification), regulatory risk mitigated (FCA findings), investor condition met.
 
 4. **"DataInsights Analytics — is this issue resolved?"**
-Answer: Clear yes/no. If SCCs are not signed, this is a GDPR violation. Be honest.
+Answer: Clear yes/no. If no UK transfer mechanism (IDTA or UK Addendum, with a transfer risk assessment) is in place and data is still flowing, the transfer breaches UK GDPR. Be honest.
 
 5. **"Why should we invest another £420,000 in Year 2?"**
 Answer: Business case — what Year 2 delivers that Year 1 hasn't. SOC 2 unlocks US market. FAIR programme improves capital allocation. Surveillance audit maintains ISO 27001.
@@ -112,7 +112,7 @@ Answer: 3 findings closed. No current enforcement action. Annual supervisory mee
 Answer: Recommend based on business need — if US enterprise sales are a priority, yes. Budget for it is in the Year 2 request.
 
 10. **"How does your programme compare to other fintechs our size?"**
-Answer: Reference industry benchmarks — NCSC data on UK fintech security maturity; note that ISO 27001 certification puts NovaTech ahead of 65% of comparable UK fintechs.
+Answer: Reference industry benchmarks — NCSC data on UK fintech security maturity; note how ISO 27001 certification compares with peers using a sourced benchmark (the earlier "65% of comparable UK fintechs" figure had no source).
 
 ---
 
@@ -153,8 +153,8 @@ By completing this programme, you have demonstrated competence in:
 - **NIST CSF 2.0** — All 6 functions, maturity assessment, CSF Profile, cross-framework mapping
 - **SOC 2** — All 5 Trust Services Criteria, readiness assessment, evidence collection
 - **GDPR/UK GDPR** — Full compliance assessment, RoPA, DPIA, breach notification, international transfers
-- **PCI-DSS v4.0** — Gap assessment, QSA preparation, cardholder data protection
-- **CIS Controls v8** — IG1/IG2 assessment, cross-framework mapping, cyber insurance readiness
+- **PCI DSS v4.0.1** — Gap assessment, QSA preparation, cardholder data protection
+- **CIS Controls v8.1** — IG1/IG2 assessment, cross-framework mapping, cyber insurance readiness
 - **FAIR quantitative risk** — ALE calculation, Monte Carlo concepts, board ROI presentation
 - **Internal audit** — ISO 19011 methodology, audit lifecycle, finding writing, report quality
 - **Control testing** — SOC 2 common criteria, evidence standards, deficiency classification
@@ -163,7 +163,7 @@ By completing this programme, you have demonstrated competence in:
 - **Incident response** — NIST SP 800-61, GDPR Art. 33/34, post-incident review
 - **Security metrics** — KPI/KRI design, RAG dashboards, executive reporting
 - **Cloud GRC** — AWS shared responsibility, CIS AWS Benchmark, CSPM
-- **AI governance** — NIST AI RMF, EU AI Act, GDPR Art. 22
+- **AI governance** — NIST AI RMF, EU AI Act, UK GDPR Arts. 22A–22D
 - **GRC programme management** — Unified control frameworks, multi-framework compliance, GRC platforms
 - **Executive communication** — Board-level reporting, risk quantification in business terms
 

@@ -8,7 +8,7 @@
 | **Your Role** | Internal Security Auditor |
 | **Estimated Time** | 8–12 hours |
 | **Difficulty** | 🌟🌟🌟🌟 |
-| **Frameworks** | ISO 27001:2022 (Clause 9.2), ISO 19011, IIA IPPF |
+| **Frameworks** | ISO 27001:2022 (Clause 9.2), ISO 19011, IIA Global Internal Audit Standards |
 
 ---
 
@@ -25,9 +25,9 @@ You are MegaRetail's Internal Audit Lead (engaged as a GRC Consultant). Your fir
 - 45 IT administrators with elevated privileges
 - Last access review: 9 months ago (review should be quarterly per policy)
 - Termination process: HR sends email to IT; IT manually disables account (no automation)
-- MFA: Enforced for Microsoft 365 but not for VPN or Azure console access
+- MFA: Enforced for Microsoft 365 but not for VPN or Azure console access (verify the Azure claim: Microsoft has enforced MFA for Azure portal sign-in since 2024, with Phase 2 for CLI/API from October 2025)
 - Privileged Access Management (PAM): No PAM tool; admin accounts not separated from regular accounts for most IT staff
-- Password policy: 8-character minimum (below the 12-character ISO 27001 best practice)
+- Password policy: 8-character minimum (ISO 27001 sets no length; it is below MegaRetail's own standard and NIST SP 800-63B-4, which asks for at least 15 characters where a password is the only factor and 8 with MFA)
 
 ---
 
@@ -36,7 +36,7 @@ You are MegaRetail's Internal Audit Lead (engaged as a GRC Consultant). Your fir
 ### Pre-Work Checklist
 - [ ] Read `learning-guide.md` for Week 11 — especially the audit lifecycle and evidence types
 - [ ] Read ISO 27001:2022 controls A.5.15 through A.5.18 and A.6.5
-- [ ] Read ISO 19011:2018 audit principles
+- [ ] Read ISO 19011 audit principles (the 2018 edition was superseded by ISO 19011:2026 in May 2026)
 - [ ] Review the Internal Audit Checklist Template in `/Templates/`
 
 ### Questions to Answer Before Starting
@@ -61,7 +61,7 @@ You are MegaRetail's Internal Audit Lead (engaged as a GRC Consultant). Your fir
 - Scope: What the audit function covers (all information security controls within the ISO 27001 ISMS)
 - Responsibilities: What auditors are required to do; what they are NOT responsible for (they don't implement controls)
 - Confidentiality: How audit findings are protected
-- Standards: ISO 19011, IIA IPPF, ISO 27001 Clause 9.2
+- Standards: ISO 19011, IIA Global Internal Audit Standards, ISO 27001 Clause 9.2
 
 ---
 
@@ -74,7 +74,8 @@ You are MegaRetail's Internal Audit Lead (engaged as a GRC Consultant). Your fir
 - For each audit: audit title, scope, planned month, estimated duration, auditor, criteria
 - Resource plan: How many person-days per audit?
 - Risk basis: Why is each domain being audited and why in this sequence? (Higher-risk domains first)
-- Coverage: Together, the 6 audits should cover all major Annex A control domains
+- Coverage: Together, the 6 audits should cover all major Annex A control domains **and the ISMS requirements in Clauses 4–10** (context, leadership, risk assessment and treatment, performance evaluation, improvement) — Clause 9.2 requires the internal audit programme to cover the whole ISMS
+- Timing: Stage 2 is 6 months away, so the full ISMS must be audited at least once before then — front-load the plan accordingly
 
 ---
 
@@ -91,7 +92,7 @@ You are MegaRetail's Internal Audit Lead (engaged as a GRC Consultant). Your fir
    - Test 2: Sample 45 IT admin accounts; verify each has a separate admin account (A.8.2)
    - Test 3: Review last access review completion records; verify quarterly cadence (A.5.18)
    - Test 4: Test MFA enforcement — select 20 accounts; verify MFA status (A.8.5)
-   - Test 5: Sample 10 termination events from last 6 months; verify access removed within 24hr SLA (A.6.5)
+   - Test 5: Sample 10 termination events from last 6 months; verify access removed within 24hr SLA (A.5.18; A.6.5 covers the leaver's continuing responsibilities)
    - Test 6: Review password policy settings; verify minimum requirements met (A.8.5)
 5. Evidence to Request: Complete list of evidence required (AD user export, HR termination records, access review sign-offs, MFA status report, password policy configuration)
 6. Schedule: Opening meeting date, fieldwork dates, draft report date, final report date
@@ -113,7 +114,7 @@ Apply these findings from the scenario:
 - Test 3 (Access review cadence): Last review 9 months ago; should be quarterly. Missing 2 reviews. [MEDIUM finding]
 - Test 4 (MFA enforcement): Of 20 accounts tested, all have M365 MFA. 3 VPN accounts lack MFA. [HIGH finding]
 - Test 5 (Termination SLA): 7 of 10 terminations met 24hr SLA. 3 were 48–72 hours. [LOW finding]
-- Test 6 (Password policy): AD password policy: 8 chars; no complexity requirement. [MEDIUM finding]
+- Test 6 (Password policy): AD password policy: 8 chars, below MegaRetail's own password standard. [MEDIUM finding] (Absence of composition rules is not itself a finding — NIST SP 800-63B-4 recommends against them.)
 - Create 9 additional tests (inquiries, document reviews) that find some positive results
 
 ---
@@ -170,19 +171,19 @@ Apply these findings from the scenario:
 |-----------|------------|
 | **ISO 27001:2022 Clause 9.2** | Internal audit mandate and requirements |
 | **ISO 27001:2022 Annex A** | Audit criteria — A.5.15–5.18, A.6.5, A.8.2, A.8.3, A.8.5 |
-| **ISO 19011:2018** | Audit principles and process |
-| **IIA IPPF** | Internal audit professional standards |
+| **ISO 19011:2026** | Audit principles and process (replaced the 2018 edition in May 2026) |
+| **IIA Global Internal Audit Standards** | Internal audit professional standards (effective 9 January 2025; Cybersecurity Topical Requirement effective 5 February 2026) |
 
 ---
 
 ## Week-Specific Resources
 
 - [ISO 27001:2022 Clause 9.2 Requirements](https://www.iso.org/standard/27001) — Internal audit clause
-- [ISO 19011:2018 Audit Guidelines Overview](https://www.iso.org/standard/70017.html) — Audit standards
-- [IIA: International Standards for Professional Practice](https://www.theiia.org/en/standards/) — Free IIA standards access
+- [ISO 19011 Audit Guidelines (2018 edition page)](https://www.iso.org/standard/70017.html) — Audit standards; check iso.org for the 2026 edition
+- [IIA: Global Internal Audit Standards](https://www.theiia.org/en/standards/) — IIA standards (replaced the 2017 International Standards)
 - [ISACA IS Audit Guidelines](https://www.isaca.org/resources/isaca-journal/issues/2016/volume-1/is-audit-and-assurance-standards-and-guidelines) — IS audit standards
 - [SANS: Auditing Active Directory](https://www.sans.org/reading-room/whitepapers/auditing/) — Technical audit guidance
-- [PCAOB AS 2201 — Internal Control Auditing](https://pcaobus.org/Standards/Auditing/Pages/AS2201.aspx) — Professional audit standards
+- [PCAOB AS 2201 — Internal Control Auditing](https://pcaobus.org/Standards/Auditing/Pages/AS2201.aspx) — US SOX standard for external auditors; background only, not applicable to MegaRetail
 
 ---
 
@@ -191,7 +192,7 @@ Apply these findings from the scenario:
 ```
 Week-11/Deliverables/
 ├── MegaRetail-Audit-Charter-v1.0.md
-├── MegaRetail-Annual-Audit-Programme-2025-v1.0.xlsx
+├── MegaRetail-Annual-Audit-Programme-2027-v1.0.xlsx
 ├── MegaRetail-Access-Control-Audit-Plan-v1.0.md
 ├── MegaRetail-Fieldwork-Workbook-v1.0.xlsx
 ├── MegaRetail-Audit-Findings-Register-v1.0.xlsx

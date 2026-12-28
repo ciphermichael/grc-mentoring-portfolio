@@ -7,7 +7,7 @@
 | **Version** | 1.0 |
 | **Assessment Date** | DD-MMM-YYYY |
 | **Assessor** | [Name / Role] |
-| **Frameworks Assessed** | ISO 27001:2022 | GDPR / UK GDPR | PCI-DSS v4.0 |
+| **Frameworks Assessed** | ISO 27001:2022 | GDPR / UK GDPR | PCI DSS v4.0.1 |
 | **Scope** | [Define systems, data, and processes in scope] |
 | **Classification** | Confidential — Internal |
 
@@ -108,11 +108,11 @@ This Compliance Gap Assessment evaluates the organisation's current compliance s
 
 | Req ID | Requirement | Status | Evidence Available | Gap Description | Risk | Recommendation | Owner | Target Date |
 |--------|-------------|--------|-------------------|----------------|------|----------------|-------|------------|
-| GDPR-44 | International transfers with adequate protection | NC | No | 1 US-based vendor receiving personal data without SCCs | Critical | Execute SCCs with all non-UK/EU processors; halt US transfer pending | Head of Legal | Q1 — Immediate |
+| GDPR-44 | International transfers with adequate protection | NC | No | 1 US-based vendor receiving personal data without a UK transfer mechanism (IDTA / UK Addendum) or transfer risk assessment | Critical | Execute SCCs with all non-UK/EU processors; halt US transfer pending | Head of Legal | Q1 — Immediate |
 
 ---
 
-## Part 3: PCI-DSS v4.0 Compliance Assessment
+## Part 3: PCI DSS v4.0.1 Compliance Assessment
 
 ### Core Requirements
 
@@ -141,7 +141,7 @@ This Compliance Gap Assessment evaluates the organisation's current compliance s
 |-----------|---------------------------|-----------|--------------------|--------------|--------------| 
 | ISO 27001:2022 (Clauses 4–10) | 18 | 0 | 6 | 12 | 17% |
 | GDPR / UK GDPR | 15 | 3 | 5 | 7 | 27% |
-| PCI-DSS v4.0 | 12 | 0 | 7 | 5 | 29% |
+| PCI DSS v4.0.1 | 12 | 0 | 7 | 5 | 29% |
 | **TOTAL** | **45** | **3** | **18** | **24** | **24%** |
 
 ### Gap Risk Summary
@@ -162,7 +162,7 @@ This Compliance Gap Assessment evaluates the organisation's current compliance s
 
 | # | Action | Framework | Risk | Owner |
 |---|--------|-----------|------|-------|
-| 1 | Halt US data transfer to DataInsights pending SCCs | GDPR Art. 44 | Critical | Head of Legal |
+| 1 | Halt US data transfer to DataInsights pending IDTA / UK Addendum and transfer risk assessment | GDPR Art. 44 | Critical | Head of Legal |
 | 2 | Schedule PCI-DSS ASV external vulnerability scan (overdue) | PCI-DSS Req 11 | Critical | GRC Lead |
 | 3 | Conduct VRAQ for CloudPay payment processor | PCI-DSS Req 12.8 | Critical | GRC Lead |
 | 4 | Enforce MFA for all CDE system access | PCI-DSS Req 8 | Critical | Head of IT |
@@ -200,4 +200,4 @@ This Compliance Gap Assessment evaluates the organisation's current compliance s
 
 ---
 
-*Compliance Gap Assessment | v1.0 | ISO 27001:2022 | GDPR / UK GDPR | PCI-DSS v4.0*
+*Compliance Gap Assessment | v1.0 | ISO 27001:2022 | GDPR / UK GDPR | PCI DSS v4.0.1*

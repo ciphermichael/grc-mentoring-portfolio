@@ -167,7 +167,7 @@ This Vendor Risk Assessment Questionnaire assesses the information security post
 | 8.1 | Is the vendor GDPR compliant (if processing EU/UK personal data)? | Yes / No | Privacy policy; DPA terms |  | |
 | 8.2 | Has the vendor appointed a Data Protection Officer (DPO)? | Yes / No | DPO name and contact | | |
 | 8.3 | Where is personal data stored and processed? | Country/region | Data location map or contract clause | | |
-| 8.4 | If data is transferred outside the UK/EU, what transfer mechanism is used? | SCCs / Adequacy decision / BCRs / None | Transfer mechanism documentation | | |
+| 8.4 | If data is transferred outside the UK/EU, what transfer mechanism is used? | UK: adequacy (incl. UK–US data bridge) / IDTA / UK Addendum to EU SCCs / BCRs / None (EU: EU SCCs) | Transfer mechanism documentation | | |
 | 8.5 | Is the vendor PCI-DSS compliant (if applicable)? | Yes / No / NA | QSA attestation or SAQ | | |
 | 8.6 | Does the vendor carry cyber liability insurance? | Yes / No | Insurance certificate summary | | |
 | 8.7 | Has the vendor been subject to any regulatory enforcement actions in the last 3 years? | Yes / No | If yes: description | | |

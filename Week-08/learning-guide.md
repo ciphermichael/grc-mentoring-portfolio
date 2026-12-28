@@ -16,7 +16,7 @@ In modern organisations, vendors are everywhere. A typical mid-sized UK company 
 
 The regulatory mandate for VRM is clear under **GDPR Article 28**: if you are a data controller and you engage a data processor (any vendor who processes personal data on your behalf), you must: have a Data Processing Agreement (DPA) in place, only use processors that provide sufficient guarantees, conduct due diligence on their security, and have the right to audit them.
 
-Beyond regulatory obligation, VRM is a strategic business requirement. Enterprise customers increasingly demand evidence of vendor security programmes. SOC 2 CC9 requires assessment of vendor risk. ISO 27001 A.5.19–5.22 requires formal supplier security management.
+Beyond regulatory obligation, VRM is a strategic business requirement. Enterprise customers increasingly demand evidence of vendor security programmes. SOC 2 CC9.2 requires assessment and management of vendor and business partner risk. ISO 27001 A.5.19–5.22 requires formal supplier security management.
 
 ### Key Terminology
 
@@ -31,7 +31,7 @@ Beyond regulatory obligation, VRM is a strategic business requirement. Enterpris
 | **Fourth-Party Risk** | Risk from vendors of your vendors (sub-processors) | Your payroll vendor uses an insecure cloud provider |
 | **Right to Audit** | Contractual right to audit vendor security | Annual audit right in DPA |
 | **Inherent Vendor Risk** | Risk before assessing vendor's security controls | A vendor processing health data = inherent high risk |
-| **Residual Vendor Risk** | Risk after considering vendor's security controls | SOC 2 certified vendor = lower residual risk |
+| **Residual Vendor Risk** | Risk after considering vendor's security controls | SOC 2 attested vendor = lower residual risk |
 | **SLA (Service Level Agreement)** | Agreed service performance commitments | 99.9% uptime; breach notification within 24 hours |
 | **Supply Chain Attack** | Attack via a trusted vendor (e.g., SolarWinds) | Malicious code inserted into software update |
 
@@ -63,9 +63,9 @@ Beyond regulatory obligation, VRM is a strategic business requirement. Enterpris
 
 When Meridian Insurance Group (a 5,000-person UK insurer) conducted their first systematic vendor inventory, they identified 340 third-party applications and services — far more than the 80 their IT team were aware of. This "shadow IT" problem is extremely common.
 
-Their VRM programme, led by GRC Analyst Priya Mehta, started by categorising all 340 vendors using a tiering model. 12 vendors were Tier 1 (including their core policy management system, their cloud data warehouse provider, and their outsourced call centre). 45 were Tier 2. The remaining 283 were Tier 3 or 4.
+Their VRM programme, led by a GRC Analyst, started by categorising all 340 vendors using a tiering model. 12 vendors were Tier 1 (including their core policy management system, their cloud data warehouse provider, and their outsourced call centre). 45 were Tier 2. The remaining 283 were Tier 3 or 4.
 
-Priya then sent full VRAQs to all 12 Tier 1 vendors. Four were unable to produce a SOC 2 report or ISO 27001 certificate. Two failed specific VRAQ questions around encryption and access control. One vendor (their data warehouse provider) had been breached 18 months earlier but had not notified Meridian. This was a material finding requiring immediate escalation.
+The analyst then sent full VRAQs to all 12 Tier 1 vendors. Four were unable to produce a SOC 2 report or ISO 27001 certificate. Two failed specific VRAQ questions around encryption and access control. One vendor (their data warehouse provider) had been breached 18 months earlier but had not notified Meridian. This was a material finding requiring immediate escalation.
 
 The VRM programme resulted in: 4 vendors required to remediate gaps within 90 days; 1 vendor replaced; 1 vendor breach incident reported to ICO (as it involved personal data); significant security improvements across the supplier ecosystem.
 
@@ -97,7 +97,7 @@ The DPA between controller and processor MUST include (Art. 28(3)):
 
 ### SOC 2 CC9 — Risk Mitigation
 
-SOC 2 CC9 requires organisations to: identify, select, and develop risk mitigation activities (including vendor/supply chain risk); evaluate changes in vendor relationships; include appropriate vendor risk management practices.
+CC9.1 covers identifying, selecting and developing risk mitigation activities for business disruption. CC9.2 is the vendor criterion: the entity assesses and manages risks associated with vendors and business partners. SOC 2 is an attestation report, not a certification.
 
 ---
 
@@ -123,11 +123,11 @@ SOC 2 CC9 requires organisations to: identify, select, and develop risk mitigati
 
 - **Start your VRM programme with a vendor inventory** — you can't manage what you don't know about.
 - **Use third-party risk assessment services** — BitSight, SecurityScorecard, and RiskRecon provide automated external vendor risk ratings based on passive scanning.
-- **Always request and read SOC 2 reports** (not just the certificate) — the report details the controls tested and any exceptions found.
+- **Always request and read SOC 2 reports** (there is no SOC 2 certificate — read the full attestation report) — the report details the controls tested and any exceptions found.
 - **Build vendor risk into procurement** — VRM works best when security assessment happens before signing contracts, not after.
 - **The GDPR DPA is a negotiation** — vendors may present their own DPA template; review it carefully against Article 28 requirements.
 - **Track sub-processors explicitly** — require vendors to notify you of sub-processor changes; this is your GDPR right.
-- **Breach notification SLA in contracts** — require vendors to notify you within 24 hours of a breach involving your data (so you have time to meet your own 72-hour ICO obligation).
+- **Breach notification SLA in contracts** — require vendors to notify you within 24 hours of a breach involving your data (as controller you then have 72 hours from becoming aware to notify the ICO, Art. 33(1); a processor's own duty is to tell the controller without undue delay, Art. 33(2)).
 
 ---
 
@@ -135,12 +135,12 @@ SOC 2 CC9 requires organisations to: identify, select, and develop risk mitigati
 
 ### Must-Read Documentation (Free)
 
-- [GDPR Article 28 — gdpr-info.eu](https://gdpr-info.eu/art-28-gdpr/) — Processor obligations in full
+- [UK GDPR Article 28 — legislation.gov.uk](https://www.legislation.gov.uk/eur/2016/679/article/28) — Processor obligations in full (UK text; gdpr-info.eu carries the EU version)
 - [ICO: Using Processors](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/accountability-framework/using-processors/) — UK GDPR guidance
 - [ISO 27001 A.5.19–5.22 Overview](https://www.iso.org/standard/27001) — Supplier security controls
 - [NCSC: Supply Chain Security Guidance](https://www.ncsc.gov.uk/collection/supply-chain-security) — UK government supply chain security
 - [CISA: ICT Supply Chain Risk Management](https://www.cisa.gov/supply-chain-risk-management) — US government guidance applicable to US vendors
-- [SolarWinds Post-Breach Analysis — NCSC](https://www.ncsc.gov.uk/news/joint-advisory-on-sunburst-malware) — Why vendor risk matters
+- [NCSC: Dealing with the SolarWinds Orion compromise](https://www.ncsc.gov.uk/guidance/dealing-with-the-solarwinds-orion-compromise) — Why vendor risk matters
 
 ### Books
 

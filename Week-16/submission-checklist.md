@@ -17,7 +17,7 @@
 - [ ] Mentor tagged for review
 
 ### Deliverables Checklist
-- [ ] CIS Controls v8 Assessment (IG1 + IG2)
+- [ ] CIS Controls v8.1 Assessment (IG1 + IG2)
 - [ ] Cross-framework mapping (CIS → ISO → NIST)
 - [ ] Implementation roadmap
 - [ ] Executive summary
@@ -43,7 +43,7 @@ Rate yourself on each objective (1–5):
 
 | Objective | Self-Rating (1–5) | Notes |
 |-----------|------------------|-------|
-| Understand CIS Controls v8: 18 groups... | __ / 5 | |
+| Understand CIS Controls v8.1: 18 groups... | __ / 5 | |
 | Assess against IG1 and IG2... | __ / 5 | |
 | Map CIS to ISO 27001 and NIST CSF... | __ / 5 | |
 | Build a unified compliance matrix... | __ / 5 | |

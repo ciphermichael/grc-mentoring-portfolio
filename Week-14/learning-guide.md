@@ -134,13 +134,13 @@ GRC responsibilities:
 
 1. **Confusing the 72-hour ICO notification with Art. 34 individual notification.** They have different triggers. ICO notification (Art. 33) = risk to individuals. Individual notification (Art. 34) = HIGH risk to individuals.
 
-2. **Not preserving forensic evidence before containment actions.** The instinct is to immediately isolate and clean systems. But wiping systems destroys evidence needed for regulatory investigation, insurance claims, and legal proceedings. Preserve first, then eradicate.
+2. **Not preserving forensic evidence before eradication.** Isolate quickly (disconnect from the network, keep machines powered on so memory survives), but don't wipe, reimage or reboot before evidence is captured. Wiping destroys evidence needed for regulatory investigation, insurance claims and legal proceedings. Contain, preserve, then eradicate.
 
 3. **Forgetting the incident log.** The ICO expects a timestamped log showing when the breach was discovered, what decisions were made, and when notifications were made. Without this, regulatory defence is much harder.
 
 4. **Not having an IR plan before the incident.** Creating an IR plan in the middle of a ransomware attack is impossible. The plan must exist and be tested before it's needed.
 
-5. **Under-estimating ransomware recovery time.** Most organisations assume 1–2 days to recover from ransomware. The average recovery time is 21 days. BCPs and RTOs must reflect reality.
+5. **Under-estimating ransomware recovery time.** Many organisations assume 1–2 days to recover from ransomware; in practice recovery commonly takes weeks. Use current published survey data (and cite it) when setting BCP assumptions and RTOs.
 
 6. **Not practising the IR plan.** A plan that has never been tested is a plan that will fail under pressure. Annual tabletop exercises are mandatory good practice.
 
@@ -151,8 +151,9 @@ GRC responsibilities:
 ## Section 5: Professional Tips From Experienced GRC Analysts
 
 - **Know your regulatory reporting obligations cold** — maintain a "regulatory reporting register" that lists: regulator, reporting trigger, deadline, required content, who notifies.
-- **The 72-hour GDPR clock starts at discovery** — document exactly when you became aware. Notify early; you can always update. A late notification is always worse than an early one.
-- **Never clean a system without forensic imaging first** — work with IT/forensics to preserve evidence before eradication.
+- **The 72-hour GDPR clock starts when the controller becomes aware** — for ransomware that is usually when encryption of personal data is confirmed (an availability breach), not when exfiltration is confirmed. Processors notify their controller without undue delay (Art. 33(2)). Document exactly when you became aware. Notify early; you can always update. A late notification is always worse than an early one.
+- **Never clean a system without forensic imaging first** — isolate first, then work with IT/forensics to preserve evidence before eradication.
+- **Watch UK ransomware policy** — on 3 December 2026 the government announced a ransomware payment ban for the public sector and critical national infrastructure plus mandatory reporting; legislation is expected but not yet law.
 - **Have pre-agreed templates** — pre-drafted ICO notification templates and client notification templates speed up the response dramatically.
 - **Run tabletop exercises at least annually** — use a ransomware scenario; test the IR plan; identify gaps before an incident does.
 - **Build relationships with external IR firms in advance** — retaining a cyber incident response firm (CrowdStrike, Mandiant) before you need them means faster response times.
@@ -164,7 +165,7 @@ GRC responsibilities:
 
 ### Must-Read Documentation (Free)
 
-- [NIST SP 800-61 Rev 2 — Computer Security Incident Handling Guide](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — Definitive IR reference
+- [NIST SP 800-61r3 — Incident Response Recommendations and Considerations for Cybersecurity Risk Management (CSF 2.0 Community Profile, April 2025)](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — Definitive IR reference
 - [GDPR Article 33 — ico.org.uk breach notification guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/guide-to-security/data-breaches/) — ICO breach notification
 - [ISO 27001:2022 A.5.24–5.28](https://www.iso.org/standard/27001) — IS incident management controls
 - [NCSC: Incident Management Guidance](https://www.ncsc.gov.uk/guidance/incident-management) — UK IR guidance

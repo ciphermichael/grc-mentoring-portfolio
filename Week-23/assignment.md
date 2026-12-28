@@ -8,7 +8,7 @@
 | **Your Role** | Lead GRC Consultant |
 | **Estimated Time** | 14–18 hours |
 | **Difficulty** | 🌟🌟🌟🌟🌟 |
-| **Frameworks** | ISO 27001:2022, PCI-DSS v4.0, GDPR/UK GDPR, ISO 19011 |
+| **Frameworks** | ISO 27001:2022, PCI DSS v4.0.1, GDPR/UK GDPR, ISO 19011 |
 
 ---
 
@@ -39,29 +39,30 @@ Ensure coverage of these key mapping areas:
 **Access Control block:**
 - Quarterly access reviews → ISO A.5.18 | PCI-DSS Req 7.2.4 | GDPR Art. 32
 - MFA enforcement → ISO A.8.5 | PCI-DSS Req 8.4 | GDPR Art. 32
-- Privileged account management → ISO A.8.2 | PCI-DSS Req 8.2 | —
-- Termination access removal → ISO A.6.5 | PCI-DSS Req 8.6 | GDPR Art. 32
+- Privileged account management → ISO A.8.2 | PCI-DSS Req 7.2.1–7.2.2 (and 8.6 for system/application accounts) | —
+- Termination access removal → ISO A.5.18 | PCI-DSS Req 8.2.5 | GDPR Art. 32
 
 **Data Protection block:**
 - Encryption at rest (cardholder data) → ISO A.8.24 | PCI-DSS Req 3.5 | GDPR Art. 32
 - Encryption in transit → ISO A.8.24 | PCI-DSS Req 4.2 | GDPR Art. 32
-- Data classification → ISO A.5.12 | PCI-DSS Req 3.1 | GDPR Art. 5(1)(b)
+- Data classification → ISO A.5.12 | PCI-DSS Req 9.4.2 (classify media with cardholder data) | GDPR Art. 5(1)(f), Art. 32
 - Data retention → ISO A.5.33 | PCI-DSS Req 3.2 | GDPR Art. 5(1)(e)
 
 **Incident Management block:**
 - IR plan and procedure → ISO A.5.24 | PCI-DSS Req 12.10 | GDPR Art. 33
-- Breach detection → ISO A.5.25 | PCI-DSS Req 10.7 | GDPR Art. 33
-- Breach notification to regulator → ISO A.5.26 | PCI-DSS Req 12.10.5 | GDPR Art. 33 (72hr)
-- Post-incident review → ISO A.5.27 | PCI-DSS Req 12.10.7 | —
+- Breach detection → ISO A.5.25 | PCI-DSS Req 10.4.1, 10.4.1.1, 11.5.1 | GDPR Art. 33
+- Breach notification to regulator → ISO A.5.26 | PCI-DSS Req 12.10.1 (IR plan covers notifying payment brands and acquirers) | GDPR Art. 33 (72hr)
+- Post-incident review → ISO A.5.27 | PCI-DSS Req 12.10.6 | —
 
 **Monitoring and Logging block:**
 - Logging enabled for all systems → ISO A.8.15 | PCI-DSS Req 10.2 | GDPR Art. 32
 - Log review → ISO A.8.16 | PCI-DSS Req 10.4 | —
-- Alerting on anomalies → ISO A.8.16 | PCI-DSS Req 10.7 | —
+- Alerting on anomalies → ISO A.8.16 | PCI-DSS Req 10.4.1.1, 11.5.1 | — (Req 10.7 covers failures of critical security control systems)
 
 **Vendor Management block:**
 - Vendor security assessment → ISO A.5.19 | PCI-DSS Req 12.8 | GDPR Art. 28
-- DPA with processors → ISO A.5.20 | — | GDPR Art. 28
+- DPA with processors → ISO A.5.20 | PCI-DSS Req 12.8.2 (written agreements with TPSPs) | GDPR Art. 28
+- NovaTech's own service-provider acknowledgements to its customers → — | PCI-DSS Req 12.9 | —
 - Vendor monitoring → ISO A.5.22 | PCI-DSS Req 12.8.4 | GDPR Art. 28(3)(h)
 
 **Add a summary dashboard tab:**
@@ -106,20 +107,21 @@ Control Ref | Control Name | Domain | Maturity Score (0–5) | Current State | G
 ## Deliverable 3: Audit Charter and Annual Audit Programme
 
 **Audit Charter:**
-Write NovaTech's Internal Security Audit Charter (co-sourced with KPMG). Must include: purpose, authority (Board Risk & Audit Committee signatory), independence (KPMG team independent of NovaTech CISO), scope, responsibilities, methodology (ISO 19011), reporting line, and annual programme approval process.
+Write NovaTech's Internal Security Audit Charter (co-sourced with KPMG). Must include: purpose, authority (Board Risk & Audit Committee signatory), independence (KPMG team independent of NovaTech CISO — and confirm KPMG is not also NovaTech's external auditor), scope, responsibilities, methodology (ISO 19011), reporting line, and annual programme approval process.
 
-**Annual Audit Programme (12-Month Plan for 2025):**
+**Annual Audit Programme (12-Month Plan for 2027 — Month 1 = January 2027):**
 
 Create a structured 12-month audit calendar showing 6 planned audits:
 
 | Audit # | Domain | Scope | ISO 27001 Criteria | Planned Month | Duration | Auditor | Risk Basis |
 |---------|--------|-------|-------------------|---------------|----------|---------|------------|
-| AU-2025-01 | Access Control and Identity Management | All corporate systems (AD, Azure, Salesforce) | A.5.15–5.22, A.8.2, A.8.5 | Q1 Month 2 | 5 days | KPMG | Highest risk per register: 4 Critical access risks |
-| AU-2025-02 | Patch and Vulnerability Management | All in-scope systems | A.8.8, A.8.20 | Q2 Month 1 | 3 days | Internal + KPMG | PCI-DSS Req 6 requirement |
-| AU-2025-03 | Incident Response Programme | IR Plan, playbooks, training | A.5.24–5.28 | Q2 Month 3 | 4 days | KPMG | FCA finding: no IR programme |
-| AU-2025-04 | Vendor Management | Top 5 Tier 1 vendors | A.5.19–5.22 | Q3 Month 1 | 5 days | Internal | Vendor risk concentration |
-| AU-2025-05 | ISO 27001 Pre-Certification Audit | Full ISMS | ISO 27001 Clauses 4–10 + Annex A | Q3 Month 3 | 10 days | KPMG | Pre-Stage 2 readiness |
-| AU-2025-06 | Data Protection (GDPR) | All processing activities | ISO A.5.34 + GDPR | Q4 Month 1 | 4 days | KPMG | ICO compliance requirement |
+| AU-2027-01 | Access Control and Identity Management | All corporate systems (Microsoft Entra ID, AWS, Salesforce) | A.5.15–5.18, A.8.2, A.8.3, A.8.5 | Q1 Month 2 | 5 days | KPMG | Highest risk per register: 4 Critical access risks |
+| AU-2027-02 | Patch and Vulnerability Management | All in-scope systems | A.8.8, A.8.9, A.8.19 | Q2 Month 1 | 3 days | Internal + KPMG | PCI-DSS Req 6 requirement |
+| AU-2027-03 | Incident Response Programme | IR Plan, playbooks, training | A.5.24–5.28 | Q2 Month 3 | 4 days | KPMG | Risk register: no IR programme (supports FCA operational resilience finding 3) |
+| AU-2027-04 | Vendor Management | Top 5 Tier 1 vendors | A.5.19–5.22 | Q3 Month 1 | 5 days | KPMG (not the GRC team, which runs vendor management and can't audit its own work) | Vendor risk concentration |
+| AU-2027-05 | ISO 27001 Pre-Certification Audit | Full ISMS | ISO 27001 Clauses 4–10 + Annex A | Q3 Month 3 | 10 days | KPMG | Pre-Stage 2 readiness |
+| AU-2027-06 | Data Protection (GDPR) | All processing activities | ISO A.5.34 + GDPR | Q4 Month 1 | 4 days | KPMG | ICO compliance requirement |
+| AU-2027-07 | Operational Resilience | Important business services, impact tolerances, mapping, scenario testing | FCA SYSC 15A / PS21/3; ISO A.5.29–5.30 | Q2 Month 2 | 4 days | KPMG | Overdue FCA requirement (deadline 31 March 2025) |
 
 For each audit: detailed audit objectives, evidence to be collected, sample sizes, reporting timeline, escalation path for critical findings.
 
@@ -132,13 +134,13 @@ For each audit: detailed audit objectives, evidence to be collected, sample size
 | Vendor ID | Vendor Name | Service | Data Accessed | Tier | Country | DPA Signed? | Last Assessment | Current Risk Rating | Assessment Due |
 |-----------|-------------|---------|--------------|------|---------|-------------|-----------------|---------------------|---------------|
 
-**Include at minimum 15 vendors:**
+**Include at minimum 15 vendors:** *(Several are real companies used for realism; every assessment finding in this brief is fictional — label your work as a simulated exercise and never present these findings as facts about the real firms.)*
 - CloudPay Ltd. (Tier 1 — payment processor; never assessed)
 - Microsoft Azure/M365 (Tier 1 — identity/cloud; SOC 2 review)
 - DataInsights Analytics (Tier 1 — customer data analytics; US-based; HIGH risk)
 - LegalEagle LLP (Tier 2 — legal counsel)
 - TalentBridge HR (Tier 2 — HR SaaS; 2,000 employee records)
-- AWS (Tier 1 — cloud infrastructure; review published SOC 2)
+- AWS (Tier 1 — cloud infrastructure; review its SOC 2 and ISO certificates through AWS Artifact)
 - Salesforce (Tier 2 — CRM; customer contact data)
 - GitHub (Tier 2 — source code; NovaTech IP)
 - Slack (Tier 3 — internal comms; limited sensitive data)
@@ -147,7 +149,7 @@ For each audit: detailed audit objectives, evidence to be collected, sample size
 - KPMG (Tier 2 — internal audit co-source; significant access to internal docs)
 - BSI (Tier 2 — ISO 27001 certification body; access to ISMS documentation)
 - PenTest Partners (Tier 1 — penetration testing firm; significant network/system access)
-- Emergency Recovery Inc. (Tier 3 — off-site backup media storage)
+- Emergency Recovery Inc. (off-site backup media storage — the backups hold copies of all production data, so tier it as Tier 1 or 2 depending on whether the media are encrypted with keys NovaTech holds)
 
 **Risk rate each vendor:** Critical/High/Medium/Low based on data processed, tier, assessment age, and known gaps.
 
@@ -159,25 +161,25 @@ For each audit: detailed audit objectives, evidence to be collected, sample size
 
 **1. CloudPay Ltd.** (Payment Processor — Tier 1, Critical)
 VRAQ completed as if CloudPay responded. Findings to incorporate:
-- SOC 2 Type II certified: YES (include report date)
+- SOC 2 Type II attested: YES (include report date)
 - PCI-DSS Level 1 Service Provider: YES
-- Breach notification SLA: 72 hours to NovaTech
-- Penetration test: Annual; last test 14 months ago (FINDING: approaching 18-month threshold)
+- Breach notification SLA: 72 hours to NovaTech (FINDING: too slow — NovaTech needs notice within, say, 24 hours to meet its own 72-hour clock; renegotiate)
+- Penetration test: Annual; last test 14 months ago (FINDING: overdue — annual means at least every 12 months, as PCI DSS Req 11.4 also requires)
 - Sub-processors: 2 undisclosed sub-processors handling card tokenisation (FINDING: NovaTech must approve sub-processors per GDPR Art. 28)
 - Overall: APPROVE WITH CONDITIONS (sub-processor disclosure required within 30 days)
 
 **2. DataInsights Analytics** (US Analytics — Tier 1, High Risk)
 Findings to incorporate:
-- No ISO 27001 or SOC 2 certification (CRITICAL FINDING)
-- Data processed in US-East-1 (CRITICAL FINDING: international transfer; no SCCs in current contract)
+- No ISO 27001 certification or SOC 2 report (CRITICAL FINDING)
+- Data processed in US-East-1 (CRITICAL FINDING: UK GDPR restricted transfer; no IDTA or UK Addendum, no transfer risk assessment, and no check of UK–US data bridge certification in the current contract. Customer behavioural profiling for marketing also needs a DPIA)
 - Penetration test: Last conducted 22 months ago (FINDING: past annual requirement)
 - Encryption: at rest confirmed (AES-256); in transit confirmed (TLS 1.3)
-- Breach notification: 5 business days (FINDING: GDPR requires prompt notification to enable 72-hr ICO deadline)
+- Breach notification: 5 business days (FINDING: UK GDPR Art. 33(2) requires processors to notify without undue delay so NovaTech can meet its 72-hour deadline)
 - Sub-processors: Not disclosed
-- Overall: DO NOT APPROVE — halt data transfer pending SCC execution and remediation plan
+- Overall: DO NOT APPROVE — halt data transfer pending a UK transfer mechanism, transfer risk assessment, DPIA and remediation plan
 
 **3. LegalEagle LLP** (Legal Counsel — Tier 2)
-Limited VRAQ (law firm — professional privilege limits what can be asked):
+Limited VRAQ (law firm — legal professional privilege belongs to NovaTech as client and protects the content of advice; it doesn't stop you asking about the firm's security controls, but keep the questionnaire proportionate):
 - ISO 27001: Not certified; Cyber Essentials Plus certified
 - Data handled: Privileged legal correspondence only; no customer personal data
 - Risk: Medium — data sensitivity is high but limited scope
@@ -189,13 +191,13 @@ Findings:
 - SOC 2 Type II: In progress (expected Q3 this year)
 - Penetration test: 8 months ago; findings remediated
 - MFA: Enforced for all admin access
-- GDPR: DPA in place; UK data centre only (eu-west-1)
-- Data retention: 7-year employee data retention (aligned to UK employment law)
+- GDPR: DPA in place; data hosted in AWS eu-west-1 (FINDING: eu-west-1 is Ireland, not the UK — London is eu-west-2. This is a restricted transfer covered by UK adequacy regulations for the EEA; correct the DPA and records)
+- Data retention: 7-year employee data retention (there is no single 7-year UK employment rule — e.g. HMRC payroll records 3 years, 6-year limitation period for contract claims; NovaTech should set periods by record type in its retention schedule)
 - Overall: APPROVE
 
 **5. PenTest Partners** (Penetration Testing — Tier 1)
 Special consideration: pen testers have deep network/system access during testing
-- CREST certified penetration testing firm
+- CREST-accredited penetration testing firm
 - ISO 27001 certified
 - Background checks on all testers
 - All work under NDA and rules of engagement
@@ -232,7 +234,7 @@ Evidence ID | Framework | Requirement Reference | Evidence Description | Evidenc
 
 ## Week-Specific Resources
 
-- [PCI-DSS v4.0 Full Requirements](https://www.pcisecuritystandards.org/document_library/) — Mapping source
+- [PCI DSS v4.0.1 Full Requirements](https://www.pcisecuritystandards.org/document_library/) — Mapping source
 - [ISO 27001 Annex A Controls List](https://www.iso.org/standard/27001) — Gap assessment reference
 - [GDPR Article 28 — ICO Guidance](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/accountability-and-governance/accountability-framework/using-processors/)
 - [ISO 19011:2018 Audit Guidelines](https://www.iso.org/standard/70017.html) — Audit programme standards
@@ -251,7 +253,7 @@ Capstone-NovaTech/04-Compliance-Mapping/
 
 Capstone-NovaTech/05-Audit-Program/
 ├── NovaTech-Internal-Audit-Charter-v1.0.md
-└── NovaTech-Annual-Audit-Programme-2025-v1.0.xlsx
+└── NovaTech-Annual-Audit-Programme-2027-v1.0.xlsx
 
 Capstone-NovaTech/06-Vendor-Risk/
 ├── NovaTech-Vendor-Risk-Register-v1.0.xlsx

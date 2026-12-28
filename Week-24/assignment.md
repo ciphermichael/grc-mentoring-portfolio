@@ -8,7 +8,7 @@
 | **Your Role** | Lead GRC Consultant |
 | **Estimated Time** | 14–18 hours |
 | **Difficulty** | 🌟🌟🌟🌟🌟 |
-| **Frameworks** | ISO 27001:2022, NIST CSF 2.0, GDPR, PCI-DSS v4.0, CIS Controls v8 |
+| **Frameworks** | ISO 27001:2022, NIST CSF 2.0, GDPR, PCI DSS v4.0.1, CIS Controls v8.1 |
 
 ---
 
@@ -32,7 +32,7 @@ This is the final week of the programme. You will complete NovaTech's GRC progra
 
 ### View 1 — Security Operations Dashboard (Monthly to Management)
 
-12 KPIs with 3-quarter trend data. For each KPI, fabricate realistic data showing the improvement expected over a 12-month programme:
+12 KPIs with 3-quarter trend data. For each KPI, create simulated, realistic data showing the improvement expected over a 12-month programme — and label it clearly as simulated in every deliverable:
 
 | KPI | Q1 (Baseline) | Q2 | Q3 | Q4 (Target) | RAG | Trend |
 |-----|--------------|----|----|-------------|-----|-------|
@@ -47,7 +47,7 @@ This is the final week of the programme. You will complete NovaTech's GRC progra
 | P1 security incidents | 0 | 1 | 0 | 0 | Green (1 in Q2 recovered well) |
 | ISO 27001 gap closure rate | — | 18 gaps closed | 34 gaps closed | ≥60 total | Amber ↑ |
 | MTTD: Ransomware detection (SIEM) | N/A | N/A | 8.2hr (SIEM live Q3) | <4hr | Amber (new metric) |
-| FCA findings remediated | 0 of 3 | 1 of 3 | 3 of 3 | 3 of 3 | Green ✓ |
+| FCA findings — remediation evidence submitted | 0 of 3 | 1 of 3 | 3 of 3 | 3 of 3 | Amber until the FCA accepts the evidence; Green only on FCA acceptance |
 
 **For each KPI define:**
 - KPI Name
@@ -67,8 +67,8 @@ This is the final week of the programme. You will complete NovaTech's GRC progra
 | Programme KPI | Status | Progress | Target |
 |---------------|--------|----------|--------|
 | ISO 27001 Certification | On track | Stage 1 complete; Stage 2 scheduled Month 11 | Certified by Month 12 |
-| FCA Findings | Complete | 3/3 remediated | 3/3 by Month 6 ✓ |
-| PCI-DSS Level 2 | On track | QSA engaged; audit Month 10 | Recertified by Month 10 |
+| FCA Findings | Evidence submitted | 3/3 evidenced (Week 21 plan: self-assessment Month 6, all evidenced Month 9) | Closed only when the FCA confirms |
+| PCI DSS (Level 1 service provider — see Week 21) | On track | QSA engaged; ROC assessment Month 10 | ROC and AOC issued by Month 10 (PCI DSS is validated annually, not "recertified") |
 | Risk Treatment Progress | On track | Top 10 risks: 7 treated, 3 in progress | All 10 treated by Month 12 |
 | GRC Programme Budget | On track | £580K of £650K spent; Q4 on plan | Within £650K budget |
 
@@ -83,7 +83,7 @@ This is the final week of the programme. You will complete NovaTech's GRC progra
 **1. Executive Summary** (1 page):
 Written for the board. 3 sections:
 - Current State: "NovaTech's security posture has improved materially in Year 1. [Headline metric: e.g., 'MTTD reduced from 19.3 hours to 9.2 hours']."
-- Key Achievements: 5 bullet points (ISO 27001 Stage 1 complete, FCA findings closed, etc.)
+- Key Achievements: 5 bullet points (ISO 27001 Stage 1 complete, FCA remediation evidence submitted, etc. — claim only what has happened)
 - Immediate Attention: 2 items requiring board awareness
 
 **2. Risk Landscape** (2 pages):
@@ -94,25 +94,25 @@ Written for the board. 3 sections:
 
 **3. Compliance Status** (2 pages):
 - ISO 27001 progress: Gaps remaining, Stage 2 schedule, expected certification date
-- PCI-DSS status: QSA findings summary, recertification timeline
-- FCA operational resilience: All 3 findings closed — evidence summary
+- PCI DSS status: QSA findings summary, ROC/AOC timeline
+- FCA operational resilience: status of all 3 findings — evidence submitted, and whether the FCA has accepted it
 - GDPR: DataInsights Analytics remediation status; ICO registration current; no enforcement actions
 
 **4. Programme Investment and ROI** (1 page):
 - Investment to date: £[X] of £650K budget (with breakdown)
 - Risk reduction achieved: ALE reduced by £[X] for top 5 risks
-- Business value: ISO 27001 opens £2.5M ARR opportunity; FCA risk mitigated
+- Business value: ISO 27001 removes a blocker on £2.5M of pipeline (opportunities, not booked ARR); FCA risk reduced
 
 **5. Year 2 Plan and Investment Request** (1 page):
 - Year 2 objectives
 - Budget request: £420,000
-- Itemised breakdown: SOC 2 Type II (£80K), surveillance audit (£25K), FAIR programme (£50K), staff (£180K), ongoing tooling (£85K)
+- Itemised breakdown: SOC 2 Type II (£80K — only if a customer or investor requirement justifies it; gate it on that decision), surveillance audit (£25K), FAIR programme (£50K), staff (£180K), ongoing tooling (£85K). Check for omissions and add them: annual penetration test, PCI DSS QSA assessment, internal audit co-source, platform licences (e.g. Vanta, SIEM, PAM). Also check Year 1: does £580K of £650K cover the DPO upgrade, GRC Lead and audit co-source?
 - ROI case for Year 2 investment
 
 **6. Board Resolutions Required** (half page):
 - Resolution 1: Approve Year 2 GRC programme budget (£420,000)
-- Resolution 2: Note Year 1 GRC programme achievements
-- Resolution 3: Ratify appointment of permanent GRC Lead (internal hire replacing consultant)
+- Resolution 2: Note Year 1 GRC programme achievements (as evidenced — not certification before the certificate is issued)
+- Resolution 3: Approve the appointment of a permanent GRC Lead (check whether this is a board matter at all; if the hire has already happened, the board can only note it)
 
 ---
 
@@ -136,21 +136,21 @@ Written for the board. 3 sections:
 **Slides 8–11: Risk**
 - Slide 8: Enterprise Risk Heatmap (from Week 22)
 - Slide 9: Top 5 Risks — FAIR ALE with treatment progress
-- Slide 10: Ransomware Risk — Deep dive on largest risk; ALE before (£77M) vs ALE after PAM/controls (£[X])
+- Slide 10: Ransomware Risk — Deep dive on largest risk; corrected ALE before (the Week 22 £77M figure didn't survive a sense-check — show the corrected baseline openly and explain why) vs ALE after PAM/controls (£[X])
 - Slide 11: Risk Treatment Investment ROI — £650K invested; £[X]M ALE reduced
 
 **Slides 12–15: Compliance**
 - Slide 12: ISO 27001 Journey — Gap closure timeline; Stage 1 complete; Stage 2 countdown
-- Slide 13: FCA Operational Resilience — 3/3 findings closed; evidence summary
+- Slide 13: FCA Operational Resilience — status of 3 findings (evidence submitted / FCA acceptance); evidence summary
 - Slide 14: PCI-DSS — Status; QSA audit result
-- Slide 15: GDPR — No enforcement actions; DataInsights remediated
+- Slide 15: GDPR — RoPA, DPAs, SARs on time; DataInsights transfer status (UK transfer mechanism, TRA, DPIA)
 
 **Slides 16–17: Programme Results**
 - Slide 16: Audit Programme — 6 audits; findings by severity; improvements made
 - Slide 17: Vendor Programme — 5 assessed; one issue found and resolved; ongoing programme
 
 **Slides 18–20: Investment and Forward Plan**
-- Slide 18: Business Value Delivered — ROI narrative; Series D condition met
+- Slide 18: Business Value Delivered — honest value narrative; Series D condition on track (met only once the certificate is issued)
 - Slide 19: Year 2 Roadmap — SOC 2, FAIR programme, advanced detection
 - Slide 20: Board Resolutions — 3 resolutions for approval
 
@@ -173,16 +173,16 @@ Written for the board. 3 sections:
 | Governance and Oversight | 0.5 / 5.0 | 3.2 / 5.0 | +2.7 | Board committee established; CISO board access; quarterly reporting |
 | Risk Management | 0.8 / 5.0 | 3.5 / 5.0 | +2.7 | 30-risk register; FAIR analysis; risk appetite set |
 | Policy Framework | 0.5 / 5.0 | 3.8 / 5.0 | +3.3 | 15 policies published; policy register maintained |
-| Compliance Management | 0.5 / 5.0 | 3.2 / 5.0 | +2.7 | ISO 27001 Stage 1 passed; PCI-DSS recertified; FCA findings closed |
+| Compliance Management | 0.5 / 5.0 | 3.2 / 5.0 | +2.7 | ISO 27001 Stage 1 passed; PCI DSS ROC/AOC issued; FCA remediation evidence submitted |
 | Audit and Assurance | 0.0 / 5.0 | 3.0 / 5.0 | +3.0 | Audit charter; 6 audits conducted; findings tracked |
 | Vendor Risk | 0.5 / 5.0 | 3.5 / 5.0 | +3.0 | 5 Tier 1 vendors assessed; vendor register operational |
 | Incident Response | 0.5 / 5.0 | 3.2 / 5.0 | +2.7 | IR plan and 3 playbooks; SIEM live; tabletop conducted |
 | Security Metrics/Reporting | 0.0 / 5.0 | 3.5 / 5.0 | +3.5 | 12-KPI dashboard; quarterly board reports; executive pack |
 
 **Overall programme maturity:**
-- Month 0: 0.4 / 5.0 (Nascent/Initial)
-- Month 12: 3.3 / 5.0 (Defined/Managed)
-- Improvement: +2.9 maturity points in 12 months
+- Month 0: 0.4 / 5.0 (Nascent/Initial) — reconcile with your Week 21 baseline assessment
+- Month 12: 3.4 / 5.0 (the domain scores above average 3.36)
+- Improvement: about +3.0 maturity points in 12 months — a jump this large needs independent evidence (e.g. internal audit's view), and a 3.8 for policy needs metrics showing the policies operate, not just that they exist
 
 Include radar charts (before and after) and a narrative explanation of what drove improvement in each domain.
 
@@ -210,7 +210,7 @@ Include radar charts (before and after) and a narrative explanation of what drov
 
 ## Programme Impact
 [Before/After maturity table]
-[Business value: ISO 27001 unlocked £2.5M ARR; FCA findings closed; Series D condition met]
+[Business value: ISO 27001 removes a blocker on £2.5M of pipeline; FCA remediation evidence submitted; Series D condition on track]
 
 ## Skills Demonstrated
 [List 20+ specific GRC skills with examples from the NovaTech programme]
@@ -276,7 +276,7 @@ Include radar charts (before and after) and a narrative explanation of what drov
 - [FCA: Good Practices in Operational Resilience](https://www.fca.org.uk/publications/multi-firm-reviews/good-and-poor-practices-in-operational-resilience) — FCA expectations
 - [ISACA: Cybersecurity Audit Programme](https://www.isaca.org/resources) — Professional audit guidance
 - [GitHub: Creating a Profile README](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/managing-your-profile-readme)
-- [CyberSeek: GRC Career Pathways](https://www.cyberseek.org/) — Job market context for board ROI narrative
+- [CyberSeek: GRC Career Pathways](https://www.cyberseek.org/) — US job market data only; not suitable evidence for a UK board narrative
 
 ---
 

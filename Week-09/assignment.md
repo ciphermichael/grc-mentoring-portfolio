@@ -18,7 +18,7 @@
 
 StartupStack has received a compelling enterprise lead — **Meridian Insurance Group**, a 5,000-person insurance company whose procurement team has stated: "We require a SOC 2 Type II report dated within the last 12 months before we can proceed. We also need evidence of appropriate cloud security controls." This would be StartupStack's largest contract at £380,000 ARR.
 
-The CEO, Jamie Santos, has asked you to conduct a SOC 2 readiness assessment and build a 90-day plan to achieve readiness for a Type I audit (the first milestone toward a Type II report). StartupStack has never been through a SOC 2 audit. Their Head of Engineering, Alex Park, manages all security controls informally.
+The CEO, Jamie Santos, has asked you to conduct a SOC 2 readiness assessment and build a 90-day plan to achieve readiness for a Type I audit (an optional first milestone toward a Type II report). StartupStack has never been through a SOC 2 audit. Their Head of Engineering, Alex Park, manages all security controls informally.
 
 **Current cloud security state:**
 - AWS hosted; uses S3, RDS, EC2, Lambda, CloudFront
@@ -36,7 +36,7 @@ The CEO, Jamie Santos, has asked you to conduct a SOC 2 readiness assessment and
 
 ### Pre-Work Checklist
 - [ ] Read `learning-guide.md` for Week 9 — especially the 5 Trust Services Criteria
-- [ ] Read the AICPA SOC 2 overview at aicpa.org
+- [ ] Read the AICPA SOC 2 overview at aicpa-cima.com
 - [ ] Review the SOC 2 common criteria codes: CC1–CC9 (Common Criteria) and the additional criteria
 - [ ] Understand the difference between Type I and Type II reports
 
@@ -45,7 +45,7 @@ The CEO, Jamie Santos, has asked you to conduct a SOC 2 readiness assessment and
 2. What is the difference between a SOC 2 Type I and Type II report?
 3. Meridian Insurance requires a Type II report. Why is a Type I report not sufficient for them?
 4. Which SOC 2 Common Criterion (CC code) covers logical and physical access controls?
-5. StartupStack uses Stripe for payment processing. Under SOC 2, how is a sub-service organisation like Stripe treated?
+5. StartupStack uses Stripe for payment processing. Is Stripe a subservice organisation (its controls needed to meet StartupStack's service commitments) or a vendor managed under CC9.2? How does each case change the report (carve-out vs inclusive, CSOCs)?
 
 ---
 
@@ -63,8 +63,8 @@ The CEO, Jamie Santos, has asked you to conduct a SOC 2 readiness assessment and
    - **CC1 — Control Environment**: Does management demonstrate commitment to security? (Risk: StartupStack has no CISO; controls are informal)
    - **CC2 — Communication and Information**: Are security responsibilities communicated? (Risk: No formal security roles or policies)
    - **CC3 — Risk Assessment**: Is there a formal risk assessment? (Risk: None conducted)
-   - **CC4 — Monitoring**: Is the control environment monitored? (Risk: No logging review; no alerting)
-   - **CC5 — Control Activities**: Logical and physical controls in place? (Risk: IAM roles overly permissive)
+   - **CC4 — Monitoring Activities**: Are controls evaluated and deficiencies tracked to closure? (Risk: No internal control reviews; no deficiency log. Log review and alerting are assessed under CC7.2)
+   - **CC5 — Control Activities**: Are controls selected for identified risks and deployed through documented policies and procedures? (Risk: No documented procedures behind the controls that exist. IAM permissions are assessed under CC6)
    - **CC6 — Logical and Physical Access**: Is access restricted and reviewed? (Risk: No formal access reviews; no PAM)
    - **CC7 — System Operations**: Are operations monitored for anomalies? (Risk: No SIEM; CloudTrail not reviewed)
    - **CC8 — Change Management**: Are changes controlled? (Risk: No formal change management)
@@ -86,10 +86,10 @@ The CEO, Jamie Santos, has asked you to conduct a SOC 2 readiness assessment and
 
 **Structure:**
 1. What is a SOC 2 Type I report? (Point-in-time; documents that controls are designed suitably)
-2. What is a SOC 2 Type II report? (6–12 month observation period; tests control effectiveness over time)
+2. What is a SOC 2 Type II report? (Review period with no AICPA minimum — commonly 3–12 months; tests operating effectiveness over time)
 3. Why does Meridian Insurance require Type II? (One paragraph)
 4. What must StartupStack achieve before a Type I audit? (Based on your readiness assessment findings)
-5. Realistic timeline: Type I target date | Type II target date (Type II = Type I + at least 6 months observation)
+5. Realistic timeline: Type I target date | Type II target date (a Type II review period can start once controls are operating; there is no AICPA minimum, but agree a period your customers — here Meridian — will accept)
 6. Table: Control gaps that must be remediated before Type I | Controls that can be in remediation during Type II observation period
 
 ---
@@ -104,9 +104,12 @@ SOC 2 Criterion | StartupStack Control | AWS Service Supporting It | Evidence Re
 **Cover at minimum:**
 - CC6.1 (Logical access) → IAM roles + MFA enforcement → AWS IAM | Evidence: IAM role configurations
 - CC6.6 (Boundary protection) → VPC security groups → AWS VPC | Evidence: Security group configs
-- CC7.1 (Detection of threats) → CloudTrail + CloudWatch alerts → AWS CloudTrail, CloudWatch | Evidence: Log review records
+- CC7.1 (Configuration and vulnerability monitoring) → AWS Config rules + Amazon Inspector | Evidence: Config compliance history, vulnerability scan results
+- CC7.2 (Anomaly and security event monitoring) → CloudTrail + CloudWatch alarms / GuardDuty | Evidence: Alert configurations, log review records
 - CC8.1 (Change management) → [Currently no formal CM] → AWS CloudFormation could support | Gap: Formal change process needed
-- A1.1 (Availability commitments) → Multi-AZ RDS → AWS RDS | Evidence: Architecture diagram
+- A1.1 (Capacity management) → CloudWatch capacity metrics and scaling | Evidence: Capacity reviews
+- A1.2 (Environmental protections, backup and recovery infrastructure) → Multi-AZ RDS, automated backups → AWS RDS | Evidence: Architecture diagram, backup configuration
+- A1.3 (Recovery plan testing) → Restore tests | Evidence: Restore test records
 
 ---
 
@@ -121,13 +124,14 @@ SOC 2 Criterion | StartupStack Control | AWS Service Supporting It | Evidence Re
 - Define in-scope services (which StartupStack services are in the SOC 2 scope?)
 - Select a SOC 2 auditor (research and select an accounting firm qualified to conduct SOC 2 audits)
 - Establish CC1: Write an Information Security Policy; assign security responsibilities
+- CC6.1 quick win: Enforce MFA for all AWS console and admin access now — it is low-cost and high-risk to leave until Month 2
 - Begin CC3: Conduct first formal risk assessment
 
 **Month 2 — Control Implementation:**
-- CC6: Enforce MFA for all AWS console access; review and tighten IAM roles; implement quarterly access reviews
+- CC6: Confirm MFA coverage; review and tighten IAM roles; implement quarterly access reviews
 - CC8: Implement formal change management process (change request → approval → testing → deployment → review)
-- CC7: Set up CloudWatch alerts for security events; implement log review process
-- CC9: Conduct vendor assessment for Stripe, Intercom, GitHub, Sendgrid
+- CC7: Set up CloudWatch alerts / GuardDuty for security events (CC7.2) and AWS Config / Inspector for configuration and vulnerability monitoring (CC7.1); implement log review process
+- CC9.2: Conduct vendor assessment for Stripe, Intercom, GitHub, Sendgrid
 
 **Month 3 — Evidence and Pre-Audit:**
 - Collect evidence for all implemented controls (screenshots, logs, policy documents, access review records)
@@ -174,8 +178,8 @@ For each initiative: SOC 2 criteria addressed | Owner | Effort | Evidence to pro
 
 ## Week-Specific Resources
 
-- [AICPA SOC 2 Overview](https://us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome) — Official SOC 2 description
-- [AICPA Trust Services Criteria (2017 updated)](https://www.aicpa.org/resources/download/2017-trust-services-criteria-with-2022-points-of-focus-updates) — Official TSC document
+- [AICPA & CIMA: SOC 2 overview](https://www.aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2) — Official SOC 2 description
+- [AICPA 2017 Trust Services Criteria (revised points of focus, 2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) — Official TSC document
 - [SOC 2 Academy by Laika](https://heylaika.com/resources/) — Excellent free SOC 2 guides
 - [Secureframe SOC 2 Guide](https://secureframe.com/hub/soc-2/what-is-soc-2) — Practical implementation guide
 - [AWS SOC 2 Compliance](https://aws.amazon.com/compliance/soc-faqs/) — AWS's own SOC 2 compliance documentation

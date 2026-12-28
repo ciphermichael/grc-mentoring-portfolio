@@ -22,7 +22,7 @@
 NovaTech Corp is a rapidly growing UK fintech company processing consumer payments and holding personal data for 5 million customers. They are under increasing regulatory pressure from the FCA and are preparing for enterprise sales that require ISO 27001 certification.
 
 **Current State:**
-- No ISO 27001 or SOC 2 certification
+- No ISO 27001 certification or SOC 2 report
 - No formal security audit programme
 - Informal vendor management
 - Risk register exists but unmanaged
@@ -83,7 +83,7 @@ Capstone-NovaTech/
 │   ├── Annual-Audit-Programme.xlsx
 │   ├── Audit-Charter.md
 │   ├── Audit-Methodology.md
-│   └── Q1-2025-Audit-Report.pdf
+│   └── Q1-2027-Audit-Report.pdf
 │
 ├── 06-Vendor-Risk/
 │   ├── Vendor-Risk-Register.xlsx
@@ -101,8 +101,8 @@ Capstone-NovaTech/
 │   └── Monthly-Reporting-Template.xlsx
 │
 └── 08-Executive-Reports/
-    ├── Executive-Risk-Report-Q1-2025.pptx
-    ├── Board-Security-Briefing-Q1-2025.pptx
+    ├── Executive-Risk-Report-Q1-2027.pptx
+    ├── Board-Security-Briefing-Q1-2027.pptx
     └── GRC-Programme-Maturity-Assessment.xlsx
 ```
 

@@ -17,10 +17,11 @@ The key word is "management system" — ISO 27001 is not just a checklist of tec
 **Why ISO 27001 matters:** Increasingly, enterprises require ISO 27001 certification from their technology vendors before signing contracts. It is the trusted signal that an organisation has a mature, audited security programme. UK and EU government contracts, NHS supplier requirements, major enterprise SaaS deals — all increasingly require it. A UKAS-accredited ISO 27001 certificate from a recognised certification body (BSI, LRQA, DNV) carries global credibility.
 
 **ISO 27001:2022 vs 2013:** The 2022 revision made significant changes:
-- Control count changed from 114 (14 domains) to **93 controls (4 domains)**
+- Control count changed from 114 (14 themes) to **93 controls (4 themes)**
 - 4 new domains: Organizational, People, Physical, Technological
-- 11 new controls added (including A.8.25 Secure Development Lifecycle, A.8.16 Monitoring Activities)
-- Control attributes added (cybersecurity concepts, operational capabilities, information security properties)
+- 11 new controls added (including A.5.7 Threat intelligence, A.5.23 Cloud services, A.8.16 Monitoring activities and A.8.28 Secure coding; A.8.25 Secure development life cycle is a carried-over control, not a new one)
+- Control attributes added in ISO/IEC 27002:2022 — five types: control type, information security properties, cybersecurity concepts, operational capabilities, security domains
+- Amendment 1:2024 added climate-change considerations to Clauses 4.1 and 4.2; certificates to the 2013 edition expired or were withdrawn by 31 October 2025
 - Stronger emphasis on threat intelligence and information security in projects
 
 ### Key Terminology
@@ -31,9 +32,9 @@ The key word is "management system" — ISO 27001 is not just a checklist of tec
 | **Statement of Applicability (SoA)** | Document declaring which of the 93 controls apply and why | Mandatory ISO 27001 deliverable |
 | **Gap Assessment** | Analysis of current state vs ISO 27001 requirements | Scored 0–5 maturity for each control |
 | **Maturity Score** | Rating (0–5) of how well a control is implemented | 0=Not Exist, 3=Defined, 5=Optimised |
-| **Certification Audit** | Two-stage audit by accredited certification body | Stage 1 (document review) + Stage 2 (implementation audit) |
+| **Certification Audit** | Two-stage audit by accredited certification body | Stage 1 (documentation and readiness review) + Stage 2 (implementation and effectiveness audit) |
 | **UKAS** | United Kingdom Accreditation Service — accredits certification bodies | BSI, LRQA, DNV are UKAS-accredited |
-| **Annex A** | The 93 controls referenced in ISO 27001 | Grouped in 4 domains |
+| **Annex A** | The 93 controls referenced in ISO 27001 | Grouped in 4 themes |
 | **Clause 6.1.2** | Risk assessment requirements within ISO 27001 | Must identify, analyse, and evaluate risks |
 | **Clause 9.2** | Internal audit requirement | Must conduct at planned intervals |
 | **Clause 9.3** | Management review requirement | Top management must review the ISMS |
@@ -62,7 +63,7 @@ The key word is "management system" — ISO 27001 is not just a checklist of tec
 
 8. **Management review** — Clause 9.3 requires top management to formally review the ISMS. Inputs: audit findings, risk assessment results, non-conformances, KPI performance. Output: decisions on improvements.
 
-9. **Stage 1 Audit (Certification body)** — The certification body (e.g., BSI) reviews all ISMS documentation. They check: Does the scope make sense? Is the SoA complete? Are the mandatory clauses documented? They issue a Stage 1 audit report identifying readiness for Stage 2.
+9. **Stage 1 Audit (Certification body)** — The certification body (e.g., BSI) reviews all ISMS documentation. They check: Does the scope make sense? Is the SoA complete? Are the mandatory clauses documented? Are internal audits and management reviews planned and being performed? What site-specific conditions apply? They issue a Stage 1 report on readiness for Stage 2 (see ISO/IEC 17021-1 and ISO/IEC 27006-1:2024).
 
 10. **Stage 2 Audit (Certification body)** — The auditor visits (on-site or remotely) to test implementation. They select a sample of controls and test them against evidence. They interview staff. If no major non-conformances, they issue the ISO 27001 certificate.
 
@@ -70,9 +71,9 @@ The key word is "management system" — ISO 27001 is not just a checklist of tec
 
 ### Real Company Example
 
-Xown Solutions Limited is a UK SaaS company providing financial reporting software to mid-sized businesses. They have 120 employees. Their biggest potential client — a FTSE 250 company — requires ISO 27001 certification before signing a £2M contract.
+Xown Solutions Limited is a UK SaaS company providing financial reporting software to mid-sized businesses. They have 120 employees. Their biggest potential client — a FTSE 250 company — requires ISO 27001 certification before signing a £2.4M contract. *(Illustrative walk-through; the assignment brief's facts take precedence.)*
 
-Their GRC Manager, Rachel Thompson, leads the ISO 27001 project. She starts by defining the ISMS scope: "The development, hosting, and support of the Xown financial reporting SaaS platform, hosted on Microsoft Azure, with offices in Birmingham and London."
+A GRC Manager leads the ISO 27001 project. She starts by defining the ISMS scope: "The development, hosting, and support of the Xown financial reporting SaaS platform, hosted on AWS (eu-west-2), operated from the Birmingham office."
 
 She conducts a 4-week gap assessment covering all 93 controls. Key findings:
 - Organizational controls: 60% compliant — most policies exist but are outdated
@@ -80,7 +81,7 @@ She conducts a 4-week gap assessment covering all 93 controls. Key findings:
 - Physical controls: 75% compliant — office security is good; remote working procedures weak
 - Technological controls: 45% compliant — patch management inconsistent; no privileged access management; monitoring and logging incomplete
 
-Rachel identifies 23 High-priority gaps requiring remediation before Stage 1 audit. She builds a 6-month implementation roadmap, assigns owners to each gap, and secures £85,000 budget for PAM tooling, SIEM implementation, and training programme development. The FTSE 250 client signs a letter of intent pending certification.
+The GRC Manager identifies 23 High-priority gaps requiring remediation before Stage 1 audit. She builds a 6-month implementation roadmap, assigns owners to each gap, and secures £85,000 budget for PAM tooling, SIEM implementation, and training programme development. The FTSE 250 client signs a letter of intent pending certification.
 
 ---
 
@@ -158,7 +159,7 @@ Key controls: A.8.2 Privileged access rights, A.8.5 Secure authentication, A.8.7
 
 ## Section 5: Professional Tips From Experienced GRC Analysts
 
-- **Know the 2022 vs 2013 differences cold** — this is an extremely common interview question. 93 controls (4 domains) vs 114 controls (14 domains); 11 new controls; new attribute framework.
+- **Know the 2022 vs 2013 differences cold** — this is an extremely common interview question. 93 controls (4 themes) vs 114 controls (14 themes); 11 new controls; new attribute framework.
 - **The SoA is the most important document in an ISO 27001 programme** — treat it like the programme's constitution; keep it current.
 - **Use a maturity model for gap assessments** — 0-5 scoring is more useful than binary yes/no because it shows progress over time and prioritises investment.
 - **Start with the high-risk controls** — when building a remediation roadmap, prioritise controls that address the organisation's top risks, not alphabetical order.
@@ -210,7 +211,7 @@ Key controls: A.8.2 Privileged access rights, A.8.5 Secure authentication, A.8.7
 
 **Agenda:**
 - 25 min: ISO 27001 structure walkthrough — Clauses 4–10 explained with examples. Show where auditors focus.
-- 20 min: Annex A domains — walk through the 4 domains and key controls. Emphasise the new 2022 controls.
+- 20 min: Annex A themes — walk through the 4 themes and key controls. Emphasise the new 2022 controls.
 - 15 min: SoA exercise — for 10 sample controls, decide together: applicable? Implementation status? Evidence needed?
 - 15 min: Maturity scoring exercise — score 5 controls using the 0–5 scale for a fictional company.
 - 15 min: Introduce Xown Solutions scenario; discuss what a realistic scope statement looks like.
@@ -226,7 +227,7 @@ Key controls: A.8.2 Privileged access rights, A.8.5 Secure authentication, A.8.7
 ### Mentor Discussion Questions
 
 1. "Xown Solutions wants to scope only their development systems. What are the risks of scoping too narrowly?"
-2. "A control is marked 'Not Applicable' in the SoA because 'we don't have physical servers'. Is this justification sufficient for A.7.8 Clear Desk?"
+2. "A control is marked 'Not Applicable' in the SoA because 'we don't have physical servers'. Is this justification sufficient for A.7.7 Clear desk and clear screen?"
 3. "What's the difference between a Stage 1 and Stage 2 audit? What happens if you fail Stage 1?"
 4. "Your gap assessment shows that Technological Controls are only 45% compliant. Which 5 controls would you fix first and why?"
 5. "The CEO asks why ISO 27001 certification is worth £80,000. How do you justify the investment?"
@@ -243,7 +244,7 @@ Key controls: A.8.2 Privileged access rights, A.8.5 Secure authentication, A.8.7
 4. "How do you define ISMS scope?"
 5. "What are the mandatory clauses of ISO 27001?"
 6. "What is the difference between a Stage 1 and Stage 2 audit?"
-7. "What are the 4 domains of Annex A in ISO 27001:2022?"
+7. "What are the 4 themes of Annex A in ISO 27001:2022?"
 8. "Name 5 controls from Annex A and explain what they require."
 9. "What is a non-conformance and what happens when one is found?"
 10. "How long does ISO 27001 certification take and what does it cost?"
@@ -254,14 +255,14 @@ Key controls: A.8.2 Privileged access rights, A.8.5 Secure authentication, A.8.7
 
 **Q: "What changed from ISO 27001:2013 to 2022?"**
 
-*Answer:* "The 2022 revision consolidated the control set from 114 controls across 14 Annex A domains to 93 controls across 4 domains — Organizational, People, Physical, and Technological. 11 new controls were added, including A.5.23 for cloud services security, A.5.30 for ICT readiness for business continuity, A.8.16 for monitoring activities, and A.8.25 for secure development lifecycle. Controls also now have an attribute framework covering cybersecurity concepts, operational capabilities, and information security properties. The core clause structure (Clauses 4–10) remained broadly the same, with enhanced emphasis on risk management and threat intelligence."
+*Answer:* "The 2022 revision consolidated the control set from 114 controls across 14 Annex A domains to 93 controls across 4 themes — Organizational (37), People (8), Physical (14) and Technological (34). 11 new controls were added, including A.5.23 for cloud services security, A.5.30 for ICT readiness for business continuity, A.8.16 for monitoring activities, and A.8.28 for secure coding. ISO/IEC 27002:2022 also gives each control five attribute types, including cybersecurity concepts, operational capabilities and information security properties. The transition from the 2013 edition ended on 31 October 2025, and Amendment 1:2024 added climate-change considerations. The core clause structure (Clauses 4–10) remained broadly the same, with enhanced emphasis on risk management and threat intelligence."
 
 ### Keywords to Use
 
 - ISMS — Information Security Management System
 - Statement of Applicability (SoA)
 - Maturity scoring (0–5 scale)
-- Annex A — 4 domains, 93 controls
+- Annex A — 4 themes, 93 controls
 - Mandatory clauses (4–10)
 - UKAS accreditation
 - Stage 1 and Stage 2 audit

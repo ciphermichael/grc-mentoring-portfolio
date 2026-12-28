@@ -9,8 +9,8 @@ This folder contains NovaTech Corp's vendor risk management programme deliverabl
 | File | Description | Status |
 |------|-------------|--------|
 | `NovaTech-Vendor-Risk-Register-v1.0.xlsx` | 15-vendor register with tier ratings, data accessed, DPA status, assessment due dates, current risk ratings | 🔴 Not Started |
-| `NovaTech-VRAQ-CloudPay-v1.0.xlsx` | Full VRAQ for payment processor — SOC 2 Type II certified; sub-processor disclosure gap found; APPROVE WITH CONDITIONS | 🔴 Not Started |
-| `NovaTech-VRAQ-DataInsights-Analytics-v1.0.xlsx` | Full VRAQ for US analytics vendor — NO ISO 27001 or SOC 2; US data transfer without SCCs; DO NOT APPROVE | 🔴 Not Started |
+| `NovaTech-VRAQ-CloudPay-v1.0.xlsx` | Full VRAQ for payment processor — SOC 2 Type II attested; sub-processor disclosure gap found; APPROVE WITH CONDITIONS | 🔴 Not Started |
+| `NovaTech-VRAQ-DataInsights-Analytics-v1.0.xlsx` | Full VRAQ for US analytics vendor — NO ISO 27001 or SOC 2; US data transfer without a UK transfer mechanism (IDTA / UK Addendum); DO NOT APPROVE | 🔴 Not Started |
 | `NovaTech-VRAQ-LegalEagle-LLP-v1.0.xlsx` | Limited VRAQ for legal counsel — Cyber Essentials Plus; limited scope; APPROVE | 🔴 Not Started |
 | `NovaTech-VRAQ-TalentBridge-HR-v1.0.xlsx` | Full VRAQ for HR SaaS — ISO 27001 certified; good posture; APPROVE | 🔴 Not Started |
 | `NovaTech-VRAQ-PenTest-Partners-v1.0.xlsx` | Full VRAQ for penetration testing firm — CREST certified; ISO 27001; APPROVE with enhanced controls during test windows | 🔴 Not Started |
@@ -21,7 +21,7 @@ This folder contains NovaTech Corp's vendor risk management programme deliverabl
 |--------|------|------|---------|
 | CloudPay Ltd. | 1 — Critical | Cardholder data | Never formally assessed; payment processor |
 | Microsoft Azure/M365 | 1 — Critical | Identity + email | Large provider; review published SOC 2 |
-| DataInsights Analytics | 1 — Critical | Customer behavioural data | US-based; no certs; NO SCCs — **CRITICAL ISSUE** |
+| DataInsights Analytics | 1 — Critical | Customer behavioural data | US-based; no certs; NO UK transfer mechanism — **CRITICAL ISSUE** |
 | LegalEagle LLP | 2 — High | Legal/privileged docs | Professional privilege limits assessment scope |
 | TalentBridge HR | 2 — High | 2,000 employee records | ISO 27001 certified; generally good |
 | PenTest Partners | 1 — Critical | Network/system access | CREST certified; managed risk |
@@ -41,7 +41,7 @@ This folder contains NovaTech Corp's vendor risk management programme deliverabl
 - ISO 27001:2022 A.5.19–5.22 (Supplier relationships)
 - GDPR Article 28 (Processor obligations)
 - SOC 2 CC9 (Risk mitigation — vendor/supply chain)
-- PCI-DSS v4.0 Req 12.8 (Third-party service providers)
+- PCI DSS v4.0.1 Req 12.8 (Third-party service providers)
 
 ## Instructions
 

@@ -45,7 +45,7 @@ This week's assignment is different — instead of client work, you are preparin
    - Sentence 3: Your next goal ("Pursuing [certification]; seeking GRC Analyst role in [sector preference]")
 
 3. **Core Skills** (2-column list, 16–20 skills):
-   Include: ISO 27001:2022 | NIST CSF 2.0 | SOC 2 | GDPR/UK GDPR | PCI-DSS | CIS Controls v8
+   Include: ISO 27001:2022 | NIST CSF 2.0 | SOC 2 | GDPR/UK GDPR | PCI-DSS | CIS Controls v8.1
    Risk Assessment | Risk Register Management | Security Policy Development | Internal Audit
    Vendor Risk Management | FAIR Risk Quantification | Business Impact Analysis
    Incident Response | Executive Reporting | GitHub | [any GRC tools you've used]
@@ -97,11 +97,11 @@ This week's assignment is different — instead of client work, you are preparin
 
 **Write the actual content for these LinkedIn sections:**
 
-**Headline** (120 characters max):
+**Headline** (220 characters max):
 Draft 3 options and select the strongest. Format: "[Role] | [Framework 1] | [Framework 2] | [Framework 3] | [Hook]"
 Example: "GRC Analyst | ISO 27001 | NIST CSF | GDPR Compliance | Building enterprise security programmes"
 
-**About Section** (2,000 character limit — use most of it):
+**About Section** (2,600 character limit — use most of it):
 Write 4–5 paragraphs:
 1. Your GRC identity — why you specialise in GRC
 2. What you've built — your portfolio highlights (2–3 specific examples with frameworks)
@@ -127,7 +127,7 @@ Write 4–5 paragraphs:
 - [ ] Featured: GitHub portfolio pinned
 - [ ] Custom LinkedIn URL: linkedin.com/in/[yourname-grc] or similar professional URL
 - [ ] Open to Work: activated with target roles specified
-- [ ] Profile complete: LinkedIn shows "All Star" status
+- [ ] Profile complete: photo, headline, About, experience, skills, certifications and featured portfolio links all filled in (don't rely on LinkedIn's old "All-Star" badge)
 
 ---
 
@@ -145,7 +145,7 @@ Write 4–5 paragraphs:
 
 **Template 3: Junior GRC Consultant at a Consulting Firm**
 - Emphasise: Multi-framework knowledge, client management context, deliverable quality
-- Hook: "Having developed 15 client-grade GRC deliverables across ISO 27001, NIST CSF, GDPR, and SOC 2, I understand the consultancy standard for professional GRC work..."
+- Hook: "Having developed [N — your actual count] client-grade GRC deliverables across ISO 27001, NIST CSF, GDPR, and SOC 2, I understand the consultancy standard for professional GRC work..."
 
 For each template, provide a complete 300–350 word letter. Each must be written as if genuinely applying — not generic.
 
@@ -188,7 +188,7 @@ Write concise, confident answers (3–5 sentences each) for 10 technical questio
 5. What is GDPR Article 33 and what is the deadline?
 6. What are the 4 risk treatment options?
 7. What is the difference between SOC 2 Type I and Type II?
-8. What is the Three Lines of Defense model?
+8. What is the Three Lines Model?
 9. Walk me through how you conduct a risk assessment.
 10. What is the FAIR model?
 

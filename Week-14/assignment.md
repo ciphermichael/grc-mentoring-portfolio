@@ -26,7 +26,7 @@
 
 - **Day 1, 14:00**: Based on the network logs, your forensics team confirms data exfiltration occurred 36 hours ago — approximately 1.5GB of files were transferred to an external IP address. This now confirms a personal data breach (both patient data and employee data potentially exfiltrated).
 
-- **Day 1, 14:30**: The 72-hour GDPR clock for ICO notification starts from the moment you became aware of the breach (14:00). Deadline: **Day 4, 14:00**.
+- **Day 1, 14:30**: You review when the 72-hour clock started. Ransomware that encrypts personal data with no usable backup is itself a personal data breach (loss of availability — see the ICO's ransomware guidance), so BioMed was arguably aware at **Day 1, 08:30** when encryption of the patient and HR file server was confirmed, not at 14:00 when exfiltration was confirmed. Working deadline: **Day 4, 08:30**. Also check the NHS contracts: for patient data received from NHS trusts BioMed may be a **processor**, in which case its duty is to notify the trusts (the controllers) without undue delay (Art. 33(2)) and they notify the ICO; for its own HR data BioMed is the controller.
 
 - **Day 4**: Ransomware partially contained; some systems restored from clean backups. GDPR notification decision must be made.
 
@@ -40,12 +40,12 @@
 
 ### Pre-Work Checklist
 - [ ] Read `learning-guide.md` for Week 14 — especially GDPR Art. 33/34 and the IR lifecycle
-- [ ] Read NIST SP 800-61 Rev 2 (incident handling guide) — Sections 1–3
+- [ ] Read NIST SP 800-61r3 (incident handling guide) — Sections 1–3
 - [ ] Read the ICO's breach notification guidance at ico.org.uk
 - [ ] Read NCSC's Ransomware guidance
 
 ### Questions to Answer Before Starting
-1. BioMed's data exfiltration occurred 36 hours before discovery. When does the 72-hour GDPR clock start?
+1. BioMed's data exfiltration occurred 36 hours before discovery, and encryption was confirmed at 08:30. When does the 72-hour GDPR clock start — and is BioMed the controller or a processor for the patient data?
 2. Does this incident require ICO notification under GDPR Art. 33? Why?
 3. Does this incident require notification to individuals (Art. 34)? For which groups (patients? employees? both?)?
 4. What makes ransomware + data exfiltration worse than ransomware alone from a GDPR perspective?
@@ -101,7 +101,7 @@
 
 **Section 3 — Containment**
 - Network isolation procedures (when and how to isolate affected systems)
-- Forensic evidence preservation: memory capture, disk imaging, log extraction — BEFORE any eradication
+- Forensic evidence preservation: memory capture, disk imaging, log extraction — BEFORE any eradication (containment by network isolation comes first and should not wait for imaging)
 - Notification escalation: Who must be told? When? In what format?
 - Communication holding statement: approved template for use while investigation is ongoing
 
@@ -124,9 +124,9 @@
 Hour-by-hour playbook for the first 72 hours:
 - 0–1hr: Detection, initial assessment, severity classification
 - 1–2hr: Escalation (CISO, CEO), external IR firm engaged, insurance notified
-- 2–4hr: **Evidence preservation** (memory dump, log export) BEFORE isolation
-- 4–8hr: Isolation of affected systems, network segmentation, backup assessment
-- 8–24hr: GDPR assessment — is personal data affected? Start ICO 72-hour clock
+- 1–4hr: **Containment by network isolation** (disconnect or segment affected hosts but keep them powered on), capturing volatile evidence (memory, live logs) as part of isolation where it does not delay it
+- 4–8hr: **Evidence preservation** (disk images, log export) BEFORE any eradication or rebuild; backup assessment
+- From the first hours: GDPR assessment — is personal data affected? Record when BioMed became aware; the 72-hour clock runs from awareness, not from this assessment
 - 24–48hr: Forensic investigation, scope confirmation, regulatory notification decisions
 - 48–72hr: ICO notification (if required), recovery planning, board update
 - 72hr+: Recovery execution, clean backups identified, system restoration
@@ -204,7 +204,7 @@ Corrective actions: IR plan developed, backup hardening, network segmentation, E
 | Framework | How Applied |
 |-----------|------------|
 | **ISO 27001:2022 A.5.24–5.28** | IS incident management controls |
-| **NIST SP 800-61 Rev 2** | Incident handling methodology |
+| **NIST SP 800-61r3** | Incident handling methodology |
 | **NIST CSF 2.0 — RESPOND/RECOVER** | RS.MA, RS.AN, RS.CO, RS.MI, RC.RP |
 | **GDPR Articles 33–34** | Breach notification obligations |
 
@@ -212,7 +212,7 @@ Corrective actions: IR plan developed, backup hardening, network segmentation, E
 
 ## Week-Specific Resources
 
-- [NIST SP 800-61 Rev 2 Full Text](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — Computer Security Incident Handling Guide
+- [NIST SP 800-61r3 Full Text](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — Incident response as a CSF 2.0 Community Profile (April 2025; replaced Rev 2)
 - [ICO: Reporting a Breach](https://ico.org.uk/for-organisations/report-a-breach/) — ICO breach notification portal
 - [ICO: Guide to Data Breach Notification](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/security/guide-to-security/data-breaches/) — Detailed guidance
 - [NCSC: Ransomware Response Guide](https://www.ncsc.gov.uk/guidance/mitigating-malware-and-ransomware-attacks) — UK ransomware guidance

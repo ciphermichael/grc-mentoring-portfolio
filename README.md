@@ -129,7 +129,7 @@ Each week folder contains three files that work together:
 | 1 | GRC Landscape Analysis Report | 1 | TechStart Inc. | ISO 27001, NIST CSF, SOC 2, GDPR |
 | 2 | Enterprise Risk Register + Heatmap | 2 | CloudSafe Ltd. | ISO 27001, ISO 27005, NIST SP 800-30 |
 | 3 | Security Governance Framework + RACI | 3 | Apex Financial Services | ISO 27001, COBIT 2019, IIA Three Lines |
-| 4 | PCI-DSS + GDPR Gap Assessment | 4 | PaySafe Corp | PCI-DSS v4.0, GDPR |
+| 4 | PCI-DSS + GDPR Gap Assessment | 4 | PaySafe Corp | PCI DSS v4.0.1, GDPR |
 | 5 | ISO 27001:2022 Gap Assessment + SoA | 5 | Xown Solutions | ISO 27001:2022 |
 | 6 | NIST CSF 2.0 Maturity Assessment + Profile | 6 | CloudFirst Inc. | NIST CSF 2.0 |
 | 7 | Security Policy Library (10 policies) | 7 | RetailMax Ltd. | ISO 27001, NIST CSF |
@@ -152,14 +152,14 @@ Each week folder contains three files that work together:
 | **NIST CSF 2.0** | Full — All 6 Functions (incl. GOVERN), 22 Categories, CSF Profile | 6, 19, 21–24 |
 | **SOC 2 (AICPA)** | All 5 Trust Services Criteria, Type I vs II, evidence standards | 9 |
 | **GDPR / UK GDPR** | Articles 5, 6, 9, 28, 30, 33, 34, 35, 44–49 — RoPA, DPIA, breach notification | 4, 10, 14, 23 |
-| **PCI-DSS v4.0** | All 12 requirements, gap assessment, QSA preparation | 4, 22–23 |
-| **CIS Controls v8** | IG1 + IG2 — all 18 control groups, cross-framework mapping | 16 |
+| **PCI DSS v4.0.1** | All 12 requirements, gap assessment, QSA preparation | 4, 22–23 |
+| **CIS Controls v8.1** | IG1 + IG2 — all 18 control groups, cross-framework mapping | 16 |
 | **NIST AI RMF** | All 4 functions — GOVERN, MAP, MEASURE, MANAGE | 19 |
 | **ISO 22301:2019** | BIA methodology, RTO/RPO/MTD/MBCO, BC strategy | 13 |
 | **FAIR Model** | Quantitative risk: LEF, PLM, ALE, Monte Carlo, ROI analysis | 17, 22 |
-| **ISO 19011:2018** | Internal audit principles and lifecycle | 11, 23 |
+| **ISO 19011** (2026 edition; replaced 2018) | Internal audit principles and lifecycle | 11, 23 |
 | **ISO 27005:2022** | Information security risk management methodology | 2, 17 |
-| **COBIT 2019** | IT governance, Three Lines of Defense | 3 |
+| **COBIT 2019** + **IIA Three Lines Model** | IT governance; assurance roles | 3 |
 
 
 
@@ -176,7 +176,7 @@ Professional templates ready for real-world use — each includes purpose, instr
 | Business Impact Analysis | ISO 22301 Cl. 8.2, ISO 27001 A.5.29–5.30 | BC planning, RTO/RPO definition |
 | Internal Security Audit Checklist | ISO 27001 Cl. 9.2, ISO 19011 | Annual audit programme |
 | Control Testing Workbook | ISO 27001, SOC 2 Common Criteria | Quarterly control testing |
-| Compliance Gap Assessment | ISO 27001, PCI-DSS v4.0, GDPR | Multi-framework compliance review |
+| Compliance Gap Assessment | ISO 27001, PCI DSS v4.0.1, GDPR | Multi-framework compliance review |
 | Security Governance Framework | ISO 27001 Cl. 5, COBIT 2019, IIA | Governance structure design |
 | Executive Cybersecurity Risk Report | ISO 27001 Cl. 9.1, NIST CSF | Board and management reporting |
 | Incident Response Policy | ISO 27001 A.5.24–5.28, GDPR Art. 33–34 | IR programme foundation |
@@ -207,10 +207,10 @@ Professional templates ready for real-world use — each includes purpose, instr
 | **CompTIA Security+** | CompTIA | During programme | Foundational — pursue immediately |
 | **ISO 27001 Foundation** | PECB / BSI | 0–6 months experience | Strong signal for ISO 27001 roles |
 | **ISO 27001 Lead Implementer** | PECB / BSI | 6–18 months experience | Major salary boost; consulting roles |
-| **ISO 27001 Lead Auditor** | PECB / BSI | 1–2 years experience | Audit and assurance roles |
+| **ISO 27001 Lead Auditor** | PECB / BSI | 1–2 years experience (full credential requires audit experience) | Audit and assurance roles |
 | **CIPP/E** | IAPP | 0–18 months experience | GDPR / privacy compliance roles |
-| **CRISC** | ISACA | 3 years experience | Risk management gold standard |
-| **CISA** | ISACA | 5 years experience | IS audit gold standard |
+| **CRISC** | ISACA | 3 years experience to certify (exam can be taken earlier) | Risk management gold standard |
+| **CISA** | ISACA | 5 years experience to certify (exam can be taken earlier) | IS audit gold standard |
 | **CGEIT** | ISACA | 5 years experience | IT governance leadership |
 
 
@@ -283,4 +283,4 @@ This repository is for educational purposes as part of the GRC Mentorship Progra
 
 
 
-*Last updated: May 2026 | Program Version: 3.0 | Aligned to ISO 27001:2022, NIST CSF 2.0, GDPR, PCI-DSS v4.0, CIS Controls v8*
+*Last updated: December 2026 (accuracy corrections — see [CORRECTIONS.md](./CORRECTIONS.md)) | Program Version: 3.0 | Aligned to ISO 27001:2022, NIST CSF 2.0, GDPR, PCI DSS v4.0.1, CIS Controls v8.1*

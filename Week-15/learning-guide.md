@@ -107,9 +107,9 @@ The board approved an additional £180,000 for SIEM implementation — motivated
 
 ## Section 3: Framework Deep Dive
 
-### CIS Controls v8 — Metrics Support
+### CIS Controls v8.1 — Metrics Support
 
-CIS Controls v8 includes safeguard metrics — specific measurements recommended for each control group. Key examples:
+CIS Controls v8.1 includes safeguard metrics — specific measurements recommended for each control group. Key examples:
 - CIS Control 7 (Email and Web Browser Protections): % of users completing phishing simulation quarterly
 - CIS Control 7 (Continuous Vulnerability Management): Time to remediate Critical CVEs
 - CIS Control 16 (Application Software Security): % of applications with completed penetration test
@@ -166,7 +166,7 @@ A well-designed security metrics programme directly satisfies Clause 9.1 require
 
 - [NIST Cybersecurity Measures Guide](https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8286.pdf) — NIST guidance on cyber metrics
 - [ISO 27001:2022 Clause 9.1](https://www.iso.org/standard/27001) — Performance evaluation requirements
-- [CIS Controls v8 — Implementation Metrics](https://www.cisecurity.org/controls/v8) — Free metrics guidance per control
+- [CIS Controls v8.1 — Implementation Metrics](https://www.cisecurity.org/controls/v8) — Free metrics guidance per control
 - [NCSC: Cyber Security for Board Members](https://www.ncsc.gov.uk/guidance/cybersecurity-for-boardroom) — What boards need to know
 - [CISA: Cross-Sector Cybersecurity Performance Goals](https://www.cisa.gov/cross-sector-cybersecurity-performance-goals) — US CPG metrics framework
 

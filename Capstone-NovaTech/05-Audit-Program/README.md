@@ -9,18 +9,19 @@ This folder contains NovaTech Corp's internal security audit programme deliverab
 | File | Description | Status |
 |------|-------------|--------|
 | `NovaTech-Internal-Audit-Charter-v1.0.md` | Board-approved charter defining audit purpose, independence (reports to Board Audit Committee, NOT CISO), authority, scope, methodology | 🔴 Not Started |
-| `NovaTech-Annual-Audit-Programme-2025-v1.0.xlsx` | 6 planned audits across the year; risk-sequenced; resourced (co-sourced with KPMG); milestones and criteria | 🔴 Not Started |
+| `NovaTech-Annual-Audit-Programme-2027-v1.0.xlsx` | 6 planned audits across the year; risk-sequenced; resourced (co-sourced with KPMG); milestones and criteria | 🔴 Not Started |
 
-## Planned Audit Programme (2025)
+## Planned Audit Programme (2027 — Month 1 = January 2027)
 
 | Audit # | Domain | ISO 27001 Criteria | Planned Quarter | Lead |
 |---------|--------|-------------------|-----------------|------|
-| AU-2025-01 | Access Control and Identity | A.5.15–5.22, A.8.2, A.8.5 | Q1 | KPMG |
-| AU-2025-02 | Patch and Vulnerability Management | A.8.8, A.8.20 | Q2 | Internal + KPMG |
-| AU-2025-03 | Incident Response Programme | A.5.24–5.28 | Q2 | KPMG |
-| AU-2025-04 | Vendor Management | A.5.19–5.22 | Q3 | Internal |
-| AU-2025-05 | ISO 27001 Pre-Certification (full ISMS) | Clauses 4–10 + Annex A | Q3 | KPMG |
-| AU-2025-06 | Data Protection (GDPR) | A.5.34 + GDPR | Q4 | KPMG |
+| AU-2027-01 | Access Control and Identity | A.5.15–5.18, A.8.2, A.8.3, A.8.5 | Q1 | KPMG |
+| AU-2027-02 | Patch and Vulnerability Management | A.8.8, A.8.9, A.8.19 | Q2 | Internal + KPMG |
+| AU-2027-03 | Incident Response Programme | A.5.24–5.28 | Q2 | KPMG |
+| AU-2027-04 | Vendor Management | A.5.19–5.22 | Q3 | KPMG (independent of the GRC team that runs vendor management) |
+| AU-2027-05 | ISO 27001 Pre-Certification (full ISMS) | Clauses 4–10 + Annex A | Q3 | KPMG |
+| AU-2027-06 | Data Protection (GDPR) | A.5.34 + GDPR | Q4 | KPMG |
+| AU-2027-07 | Operational Resilience | FCA SYSC 15A / PS21/3; A.5.29–5.30 | Q2 | KPMG |
 
 ## Audit Independence Requirement
 

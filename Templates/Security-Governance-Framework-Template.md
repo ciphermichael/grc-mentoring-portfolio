@@ -60,7 +60,7 @@ The following 8 principles guide all information security governance decisions a
 
 ---
 
-## 3. Three Lines of Defense Model
+## 3. Three Lines Model
 
 [Company Name] adopts the IIA Three Lines Model (2020) to structure accountability for risk and security:
 

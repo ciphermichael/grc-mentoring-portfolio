@@ -8,7 +8,7 @@
 | **Your Role** | GRC Analyst — Cloud and AI |
 | **Estimated Time** | 8–12 hours |
 | **Difficulty** | 🌟🌟🌟🌟 |
-| **Frameworks** | NIST CSF 2.0, CIS AWS Benchmark, NIST AI RMF, ISO 27001, GDPR Art. 22 |
+| **Frameworks** | NIST CSF 2.0, CIS AWS Benchmark, NIST AI RMF, ISO 27001, UK GDPR Arts. 22A–22D, EU AI Act |
 
 ---
 
@@ -22,7 +22,7 @@ TechVenture has also integrated AI extensively into their platform:
 3. **AI Support Assistant**: A GPT-4-based chatbot integrated into their platform that answers customer questions about TechVenture's product. Occasionally gives incorrect product information.
 4. **Automated Content Moderation**: An AI model that reviews user-generated content in the platform for policy violations. Automatically removes content flagged as violating.
 
-TechVenture has no formal cloud governance framework and no AI governance programme. They are growing rapidly and have recently signed their first enterprise contracts with two FTSE 250 companies that have asked for evidence of cloud security governance. They are also receiving questions from their DPO about the AI systems' GDPR Article 22 implications.
+TechVenture has no formal cloud governance framework and no AI governance programme. They are growing rapidly and have recently signed their first enterprise contracts with two FTSE 250 companies that have asked for evidence of cloud security governance. They are also receiving questions from their DPO about the AI systems' automated decision-making implications (UK GDPR Arts. 22A–22D).
 
 **Known cloud security issues (from a recent informal security review):**
 - AWS root account has no MFA enabled
@@ -47,7 +47,7 @@ TechVenture has no formal cloud governance framework and no AI governance progra
 
 ### Questions to Answer Before Starting
 1. TechVenture has 3 S3 buckets publicly accessible. Under the AWS Shared Responsibility Model, whose responsibility is this — AWS or TechVenture?
-2. Does the Churn Prediction AI trigger GDPR Article 22? (Does it make decisions that significantly affect individuals?)
+2. Does the Churn Prediction AI engage the UK automated decision-making rules (UK GDPR Arts. 22A–22D, which replaced Art. 22 on 5 February 2026 under the Data (Use and Access) Act 2025)? Does it make solely automated decisions with legal or similarly significant effects on individuals?
 3. What AWS native service would you enable first to improve TechVenture's cloud security posture monitoring?
 4. The AI Support Assistant sometimes gives incorrect product information. What is the GRC risk category and what controls address it?
 5. TechVenture's root account has no MFA. This is a CIS AWS Benchmark Level 1 finding. What is the severity rating?
@@ -79,25 +79,28 @@ TechVenture has no formal cloud governance framework and no AI governance progra
 **Create a spreadsheet covering CIS AWS Level 1 key domains:**
 
 **Identity and Access Management (CIS 1.x):**
-- 1.1: Avoid root account use — Status: NON-COMPLIANT (root account has no MFA; active sessions detected) — CRITICAL
-- 1.4: Ensure MFA on root account — NON-COMPLIANT — CRITICAL
-- 1.10: Ensure MFA for all IAM users — NON-COMPLIANT (12 IAM users without MFA) — HIGH
-- 1.16: Ensure IAM policies attached directly to users — assess — MEDIUM
-- 1.20: Ensure a support role has been created — assess
+*Use the current CIS AWS Foundations Benchmark (v5.0.0, March 2025, supported by Security Hub CSPM — check for any later release). Several IDs below were older numbering; confirmed v5.0.0 IDs are shown, and items marked † need their v5.0.0 ID looked up.*
+- 1.6: Eliminate use of the root user for administrative and daily tasks — Status: NON-COMPLIANT if root use is evidenced (verify the "active sessions" claim in CloudTrail) — CRITICAL
+- 1.4: Ensure MFA is enabled for the root user — NON-COMPLIANT — CRITICAL
+- 1.3: Ensure no root user access keys exist — assess
+- †Ensure MFA for all IAM users with a console password — NON-COMPLIANT (the brief says 12 IAM users lack MFA; evidence it with the IAM credential report) — HIGH
+- †Ensure IAM users receive permissions only through groups (no policies attached directly) — assess — MEDIUM
+- †Ensure a support role has been created — assess
 
 **Storage (CIS 2.1.x):**
-- 2.1.1: Ensure S3 public access block — NON-COMPLIANT (3 public buckets) — CRITICAL
-- 2.1.5: Ensure S3 bucket logging enabled — assess
+- 2.1.4: Ensure S3 Block Public Access is enabled — NON-COMPLIANT (3 public buckets) — CRITICAL. Check S3 access logs / CloudTrail data events for access to these buckets: if personal data was exposed this may be a personal data breach, and as a processor TechVenture must tell its customers (the controllers) without undue delay (UK GDPR Art. 33(2))
+- 2.2.1: Ensure RDS encryption at rest — assess (an unencrypted RDS instance can't be encrypted in place: snapshot, copy the snapshot with encryption, restore)
+- †Ensure S3 bucket access logging — assess
 
 **Logging (CIS 3.x):**
-- 3.1: Ensure CloudTrail enabled in all regions — NON-COMPLIANT (only enabled in us-east-1) — HIGH
-- 3.2: Ensure log validation enabled — assess
-- 3.3: Ensure CloudTrail integrated with CloudWatch Logs — assess
+- 3.1: Ensure CloudTrail is enabled in all regions — NON-COMPLIANT (trail only in us-east-1; note CloudTrail event history still holds 90 days of management events in every region) — HIGH
+- †Ensure CloudTrail log file validation is enabled — assess
+- †Ensure CloudTrail logs are integrated with CloudWatch Logs / monitored — assess
 
 **Monitoring (CIS 4.x):**
-- 4.1: Ensure no unrestricted SSH (port 22) — NON-COMPLIANT (5 security groups) — CRITICAL
-- 4.2: Ensure no unrestricted RDP (port 3389) — assess
-- 4.14: Ensure GuardDuty enabled — NON-COMPLIANT — HIGH
+- †Networking (section 5 in v5.0.0): Ensure no security groups allow unrestricted SSH (port 22) — NON-COMPLIANT (5 security groups) — CRITICAL
+- †Networking: Ensure no unrestricted RDP (port 3389) — assess
+- GuardDuty enabled — NON-COMPLIANT — HIGH (check whether the benchmark version you use includes this; it is an AWS best-practice control either way)
 
 **For each finding:**
 - Check ID and description
@@ -120,12 +123,12 @@ TechVenture has no formal cloud governance framework and no AI governance progra
 **For each AI system, identify 2–3 specific risks:**
 
 **Customer Sentiment AI:**
-1. **AI bias risk**: Model may produce systematically different sentiment scores for different customer demographics if training data reflects historical bias. Risk: Discriminatory customer support prioritisation. GDPR Art. 22 consideration.
+1. **AI bias risk**: Model may produce systematically different sentiment scores for different customer demographics if training data reflects historical bias. Risk: Discriminatory customer support prioritisation. UK GDPR Arts. 22A–22D consideration.
 2. **Model accuracy degradation**: Sentiment model trained 18 months ago may no longer accurately reflect current language patterns. Risk: Incorrect customer priority scoring leading to lost accounts.
 
 **Churn Prediction AI:**
-3. **GDPR Art. 22 automated decision-making**: Churn model triggers automated retention campaign actions (discounts, outreach) based on scores. This may constitute "automated decision-making producing significant effects" on individuals. Risk: ICO enforcement if no human oversight mechanism. CRITICAL.
-4. **Training data quality**: 18 months of training data may include COVID-era anomalies that don't reflect current churn patterns. Risk: Inaccurate predictions leading to wasted retention spend.
+3. **UK GDPR Arts. 22A–22D automated decision-making**: Churn model triggers automated retention campaign actions (discounts, outreach) based on scores. Retention offers rarely have a legal or similarly significant effect, so this is more likely a Medium risk to review than a Critical one — test it: are any decisions solely automated, and could any offer or withdrawal be significant for the customer? Where the rules apply, provide information, a way to make representations, human intervention and a way to contest the decision.
+4. **Training data quality**: 18 months of training data may include seasonal or one-off anomalies (price changes, outages, campaigns) that don't reflect current churn patterns. Risk: Inaccurate predictions leading to wasted retention spend.
 5. **Data minimisation breach**: Is all data used to train the churn model necessary? Has a DPIA been conducted? Risk: GDPR violation.
 
 **AI Support Assistant:**
@@ -135,7 +138,7 @@ TechVenture has no formal cloud governance framework and no AI governance progra
 
 **Automated Content Moderation:**
 9. **False positive removals**: AI incorrectly removes legitimate user content. Risk: Customer complaints; potential contractual liability.
-10. **Lack of human review**: Automated removals with no human appeals process. Risk: Regulatory risk under EU AI Act (automated decisions affecting users); GDPR Art. 22 consideration.
+10. **Lack of human review**: Automated removals with no human appeals process. Risk: content moderation is not an EU AI Act Annex III high-risk use, but transparency duties (Art. 50, from 2 August 2026) and the EU Digital Services Act may apply to EU users; UK GDPR Arts. 22A–22D consideration.
 
 **For each risk:** Risk ID | AI System | Risk Title | Risk Description | Risk Category (Accuracy/Bias/Privacy/Security/Regulatory) | Likelihood | Impact | Risk Score | GDPR/Regulatory Implication | Controls in Place | Control Gap | Recommended Action | Owner
 
@@ -146,18 +149,18 @@ TechVenture has no formal cloud governance framework and no AI governance progra
 **What It Is:** TechVenture's formal AI Use Policy governing how AI is developed, deployed, and used within the organisation.
 
 **Must include:**
-1. **Purpose**: Why TechVenture needs an AI governance policy (regulatory requirements: GDPR Art. 22, EU AI Act; business risk)
+1. **Purpose**: Why TechVenture needs an AI governance policy (regulatory requirements: UK GDPR Arts. 22A–22D, EU AI Act; business risk)
 2. **Scope**: All AI/ML systems developed by TechVenture + all third-party AI tools used by employees (including ChatGPT, Microsoft Copilot)
 3. **AI principles** (6 principles): Transparency, Accountability, Fairness, Privacy, Security, Human Oversight
 4. **AI system classification**: High-risk (automated decisions affecting individuals) vs Standard vs Low-risk
 5. **Requirements by classification**:
-   - High-risk: GDPR Art. 22 compliance; DPIA required; human review mechanism; regular bias testing; model card documentation
+   - High-risk: UK GDPR Arts. 22A–22D compliance; DPIA required; human review mechanism; regular bias testing; model card documentation
    - Standard: Data governance review; security review; performance monitoring
    - Low-risk: Standard security controls; monitoring
 6. **Third-party AI tool policy**: What employees can and cannot use; which data can be entered into AI tools; approved vs prohibited tools list
 7. **AI incident response**: What happens if an AI system causes harm or produces materially incorrect outputs?
 8. **AI register requirement**: All AI systems must be registered in TechVenture's AI inventory
-9. **GDPR Art. 22 compliance**: Right to human review for churn prediction AI; privacy notice update requirement
+9. **UK GDPR Arts. 22A–22D compliance**: Right to human review for churn prediction AI; privacy notice update requirement
 
 ---
 
@@ -167,13 +170,13 @@ TechVenture has no formal cloud governance framework and no AI governance progra
 
 **Week 1–2 (Critical — No Cost):**
 - Enable MFA on root account (immediate; zero cost)
-- Block public access on 3 S3 buckets (immediate; zero cost; requires data classification review first)
+- Block public access on 3 S3 buckets (immediate; zero cost). Block first, then classify the data and re-open only what is justified with a documented exception — don't leave buckets public while classification happens
 - Review and reduce IAM Administrator-level access from 12 to 3 users
 - Enable CloudTrail in all regions including eu-west-1
 
 **Month 1 (High — Low Cost):**
 - Enable AWS Security Hub and enable CIS AWS Benchmark standard checks
-- Enable GuardDuty in eu-west-1 (cost: ~£50/month)
+- Enable GuardDuty in eu-west-1 (cost depends on event and data volumes — use the 30-day free trial's usage estimate rather than a fixed figure)
 - Remediate 5 security groups with SSH open to 0.0.0.0/0
 - Encrypt 2 unencrypted RDS databases (requires maintenance window; plan carefully)
 - Enable Lambda least-privilege IAM roles (engineer effort: 2 days)
@@ -198,8 +201,8 @@ TechVenture has no formal cloud governance framework and no AI governance progra
 | Criterion | Weight | Description |
 |-----------|--------|-------------|
 | CIS AWS Assessment | 25% | Critical findings identified; remediation steps specific; severity correctly applied |
-| AI Risk Register | 30% | AI-specific risks (not generic IT risks); GDPR Art. 22 implications addressed |
-| AI Governance Policy | 25% | Comprehensive; GDPR Art. 22 addressed; employee AI tools covered |
+| AI Risk Register | 30% | AI-specific risks (not generic IT risks); UK GDPR Arts. 22A–22D implications addressed |
+| AI Governance Policy | 25% | Comprehensive; UK GDPR Arts. 22A–22D addressed; employee AI tools covered |
 | Cloud GRC Framework | 20% | Shared responsibility correctly applied; TechVenture-specific |
 
 ---

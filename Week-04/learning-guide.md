@@ -14,7 +14,7 @@ A compliance programme is the **organised, documented, and monitored system** by
 
 The key distinction in compliance is between **mandatory** requirements (laws and regulations — you must comply or face fines, criminal liability, loss of licences) and **voluntary** standards (ISO 27001, SOC 2 — you choose to comply for business reasons like customer trust and enterprise sales).
 
-**Why compliance matters to business:** The ICO fined British Airways £20M for a GDPR breach involving 500,000 customers. Marriott was fined £18.4M. Amazon was fined €746M by Luxembourg under GDPR. These are not abstract risks — regulators have shown they will pursue and penalise organisations that fail to meet compliance obligations. Beyond fines, non-compliance creates reputational damage, customer loss, and in some regulated industries, loss of operating licences.
+**Why compliance matters to business:** The ICO fined British Airways £20M for a breach affecting more than 400,000 customers. Marriott was fined £18.4M. Amazon was fined €746M by Luxembourg under GDPR. These are not abstract risks — regulators have shown they will pursue and penalise organisations that fail to meet compliance obligations. Beyond fines, non-compliance creates reputational damage, customer loss, and in some regulated industries, loss of operating licences.
 
 The GRC Analyst's role in compliance is to: identify all applicable obligations → assess current compliance → identify gaps → prioritise remediation → track evidence → maintain ongoing monitoring → manage regulator relationships.
 
@@ -29,11 +29,11 @@ The GRC Analyst's role in compliance is to: identify all applicable obligations 
 | **Obligations Register** | Document listing all applicable requirements | Laws, regulations, contractual clauses |
 | **Evidence** | Documentation proving a control or requirement is met | Policy document, screenshot, log file, certificate |
 | **Remediation** | Actions taken to close compliance gaps | Implementing a data retention policy |
-| **Regulator** | Government body enforcing compliance | ICO (UK GDPR), FCA (financial services), PCI SSC |
+| **Regulator** | Government body enforcing compliance | ICO (UK GDPR), FCA (financial services). PCI SSC maintains PCI DSS but doesn't enforce it: card brands and acquirers do |
 | **Audit Trail** | Chronological record of activities and evidence | Access logs showing who accessed what data |
 | **Data Controller** | Entity determining the purposes of processing personal data | The company itself in most cases |
 | **Data Processor** | Entity processing data on behalf of a controller | Cloud provider, payroll service |
-| **Cardholder Data** | Payment card information protected by PCI-DSS | Primary Account Number (PAN), CVV, expiry date |
+| **Cardholder Data** | Payment card information protected by PCI DSS | Primary Account Number (PAN), cardholder name, expiry date, service code. (CVV/CVC is **sensitive authentication data**, which must not be stored after authorisation.) |
 
 ---
 
@@ -61,7 +61,7 @@ The GRC Analyst's role in compliance is to: identify all applicable obligations 
 
 ### Real Company Example
 
-PaySafe Corp processes £2 billion in payment card transactions annually, serving 50,000 retailers across the UK. Their Head of Compliance, David Okafor, is tasked with a PCI-DSS v4.0 gap assessment before their annual Qualified Security Assessor (QSA) audit.
+PaySafe Corp processes £2 billion in payment card transactions annually, serving 50,000 retailers across the UK. Their Head of Compliance, David Okafor, is tasked with a PCI DSS v4.0.1 gap assessment before their annual Qualified Security Assessor (QSA) audit.
 
 David starts by scoping the Cardholder Data Environment (CDE) — the systems that store, process, or transmit cardholder data. At PaySafe, this includes 3 web servers, 2 databases, a payment gateway integration, and the network segment hosting them.
 
@@ -77,7 +77,7 @@ David produces a two-page compliance gap matrix showing 8 PCI-DSS gaps and 5 GDP
 
 ### GDPR / UK GDPR Key Requirements
 
-**6 Principles (Article 5)**: Lawfulness, fairness, transparency | Purpose limitation | Data minimisation | Accuracy | Storage limitation | Integrity and confidentiality (security) | Accountability
+**7 Principles (Article 5)**: Lawfulness, fairness, transparency | Purpose limitation | Data minimisation | Accuracy | Storage limitation | Integrity and confidentiality (security) | Accountability
 
 **Lawful Bases for Processing (Article 6)**: Consent | Contract | Legal obligation | Vital interests | Public task | Legitimate interests
 
@@ -87,7 +87,7 @@ David produces a two-page compliance gap matrix showing 8 PCI-DSS gaps and 5 GDP
 
 **Fines**: Up to 4% of global annual turnover or €20M (higher tier); up to 2% or €10M (lower tier)
 
-### PCI-DSS v4.0 — 12 Requirements
+### PCI DSS v4.0.1 — 12 Requirements
 
 1. Install and maintain network security controls
 2. Apply secure configurations to all system components
@@ -128,7 +128,7 @@ David produces a two-page compliance gap matrix showing 8 PCI-DSS gaps and 5 GDP
 - **Use a Red/Amber/Green (RAG) status in your compliance matrix** — instantly communicates priority to leadership.
 - **PCI-DSS scope reduction is a strategic skill** — the less cardholder data your systems touch, the smaller your compliance burden. Recommend tokenisation and point-to-point encryption where possible.
 - **Know the ICO's enforcement actions** — the ICO publishes all enforcement notices. Read them. They show you exactly what gaps lead to fines.
-- **GDPR Subject Access Requests (SARs) are a common interview topic** — know the 30-day deadline and the process.
+- **GDPR Subject Access Requests (SARs) are a common interview topic** — know the one-month deadline (extendable by two months for complex requests) and the process.
 - **Build automated compliance monitoring where possible** — manual compliance tracking does not scale. Tools like Vanta, Drata, and Secureframe automate evidence collection for SOC 2 and ISO 27001.
 - **Understand your organisation's regulatory relationship** — some industries have "supervisory" regulators (FCA, PRA) that conduct regular reviews. Others are self-declared. The relationship changes your compliance programme design.
 
@@ -141,8 +141,8 @@ David produces a two-page compliance gap matrix showing 8 PCI-DSS gaps and 5 GDP
 - [ICO Guide to UK GDPR](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/) — The definitive UK GDPR compliance guide
 - [GDPR Full Text — gdpr-info.eu](https://gdpr-info.eu/) — Searchable full text; bookmark Articles 5, 6, 17, 30, 33, 35
 - [ICO Enforcement Decisions](https://ico.org.uk/action-weve-taken/enforcement/) — Real cases showing what gaps lead to fines
-- [PCI-DSS v4.0 Standard](https://www.pcisecuritystandards.org/document_library/) — Free download from PCI SSC
-- [PCI DSS Quick Reference Guide v4.0](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf) — 2-page summary
+- [PCI DSS v4.0.1 Standard](https://www.pcisecuritystandards.org/document_library/) — Free download from PCI SSC
+- [PCI DSS v4.x Quick Reference Guide](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf) — 2-page summary
 - [NCSC: Cyber Essentials — Compliance Guidance](https://www.ncsc.gov.uk/cyberessentials/overview) — UK baseline compliance
 - [EDPB Guidelines on Data Breach Notification](https://edpb.europa.eu/our-work-tools/documents/public-consultations/2021/guidelines-012021-examples-regarding-data-breach_en) — Essential for understanding Art. 33/34 obligations
 
@@ -218,7 +218,7 @@ David produces a two-page compliance gap matrix showing 8 PCI-DSS gaps and 5 GDP
 - Lawful basis for processing
 - Record of Processing Activities (RoPA)
 - Data Protection Impact Assessment (DPIA)
-- Subject Access Request (SAR) — 30-day deadline
+- Subject Access Request (SAR) — one-month deadline
 - Breach notification — 72-hour ICO notification
 - PCI-DSS Cardholder Data Environment (CDE)
 - Scope reduction / tokenisation

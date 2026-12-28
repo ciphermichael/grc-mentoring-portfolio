@@ -8,7 +8,7 @@
 | **Your Role** | Compliance Analyst |
 | **Estimated Time** | 8–12 hours |
 | **Difficulty** | 🌟🌟 |
-| **Frameworks** | PCI-DSS v4.0, GDPR / UK GDPR |
+| **Frameworks** | PCI DSS v4.0.1, GDPR / UK GDPR |
 
 ---
 
@@ -18,10 +18,10 @@
 
 PaySafe handles **cardholder data** (Primary Account Numbers, expiry dates) and processes **personal data** for both merchant contacts and their end-customer payment records. Their merchant customers range from independent retailers to mid-sized e-commerce businesses.
 
-PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 months**. Their last PCI-DSS assessment (v3.2.1) flagged 12 non-conformances. The QSA has notified them that this assessment will be conducted against PCI-DSS v4.0 — and several requirements have changed. Additionally, the ICO (Information Commissioner's Office) has sent PaySafe a formal questionnaire following a third-party complaint about their data retention practices. PaySafe's Head of Compliance has resigned unexpectedly. You have been brought in as an interim Compliance Analyst to stabilise the programme.
+PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 months**. Their last PCI-DSS assessment (v3.2.1) flagged 12 non-conformances. The QSA has notified them that this assessment will be conducted against PCI DSS v4.0.1 — and several requirements have changed. Additionally, the ICO (Information Commissioner's Office) has sent PaySafe a formal questionnaire following a third-party complaint about their data retention practices. PaySafe's Head of Compliance has resigned unexpectedly. You have been brought in as an interim Compliance Analyst to stabilise the programme.
 
 **Immediate context:**
-- 5 months until PCI-DSS v4.0 QSA audit
+- 5 months until PCI DSS v4.0.1 QSA audit
 - ICO questionnaire must be responded to within 30 days
 - 12 open PCI-DSS non-conformances from the last assessment
 - Data retention practices flagged by ICO — unclear if a retention policy exists
@@ -35,12 +35,12 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
 
 ### Pre-Work Checklist
 - [ ] Read `learning-guide.md` for Week 4 — especially the GDPR articles and PCI-DSS requirements sections
-- [ ] Download PCI-DSS v4.0 Quick Reference Guide from pcisecuritystandards.org
+- [ ] Download PCI DSS v4.0.1 Quick Reference Guide from pcisecuritystandards.org
 - [ ] Read the ICO's "What is a RoPA?" guide at ico.org.uk
 - [ ] Read GDPR Articles 5, 6, 30, 33, 34, and 35 at gdpr-info.eu
 
 ### Questions to Answer Before Starting
-1. Does PaySafe need to comply with PCI-DSS? Under which merchant level?
+1. Does PaySafe need to comply with PCI DSS? PaySafe processes card payments for 50,000 retailers — is it a merchant or a service provider, and at which level? (Service provider Level 1 = more than 300,000 transactions a year, validated by a QSA Report on Compliance.)
 2. PaySafe stores PAN (Primary Account Numbers) in their database. Under PCI-DSS, what encryption requirements apply?
 3. Under GDPR Article 30, who is required to maintain a Record of Processing Activities?
 4. The ICO questionnaire arrives about data retention. What GDPR principle governs how long data can be kept?
@@ -50,9 +50,9 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
 
 ## Deliverables
 
-### Deliverable 1: PCI-DSS v4.0 Gap Assessment
+### Deliverable 1: PCI DSS v4.0.1 Gap Assessment
 
-**What It Is:** A structured assessment of PaySafe's current compliance with all 12 PCI-DSS v4.0 requirements, identifying gaps, risk ratings, and remediation priorities before the QSA audit.
+**What It Is:** A structured assessment of PaySafe's current compliance with all 12 PCI DSS v4.0.1 requirements, identifying gaps, risk ratings, and remediation priorities before the QSA audit.
 
 **Step-by-Step Instructions:**
 
@@ -106,7 +106,7 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
    - [ ] Automated deletion or review process in place
 
    **Individual Rights (Articles 15–22)**
-   - [ ] Subject Access Request (SAR) procedure exists (30-day deadline)
+   - [ ] Subject Access Request (SAR) procedure exists (one calendar month, extendable by up to two further months for complex or numerous requests)
    - [ ] Right to erasure procedure exists
    - [ ] Right to restriction/objection procedure exists
    - [ ] Privacy notice meets Articles 13/14 requirements
@@ -123,7 +123,7 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
 
    **International Transfers (Articles 44–49)**
    - [ ] All international data transfers identified (does payment data go to non-UK/EU processors?)
-   - [ ] Transfer mechanism for each: Standard Contractual Clauses (SCCs), adequacy decision, etc.
+   - [ ] Transfer mechanism for each: UK adequacy regulations (including the UK–US data bridge), IDTA, UK Addendum to the EU SCCs, BCRs
 
 2. For each item: Status (Compliant/Partial/Non-Compliant/Not Applicable) | Evidence | Gap Description | Priority | Action | Owner
 
@@ -144,9 +144,9 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
    - Quarterly external vulnerability scans by ASV (Req 11.3.2)
    - Annual penetration test (Req 11.4)
    - Annual security awareness training (Req 12.6)
-   - Annual policy review (Req 12.3.1)
+   - Annual policy review (Req 12.1.2; Req 12.3.1 is targeted risk analysis)
    - QSA audit (5 months from now — mark as fixed deadline)
-   - SAQ (Self-Assessment Questionnaire) if applicable
+   - Report on Compliance (ROC) and Attestation of Compliance (AOC) by the QSA — an SAQ is not applicable to a Level 1 service provider
 
 3. Include GDPR activities:
    - Annual RoPA review
@@ -174,8 +174,8 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
 
 2. Include at minimum:
    - UK GDPR — 15 key articles
-   - PCI-DSS v4.0 — 12 requirements (high level)
-   - ICO Registration requirement
+   - PCI DSS v4.0.1 — 12 requirements (high level)
+   - ICO data protection fee (Data Protection (Charges and Information) Regulations 2018)
    - Companies Act (relevant data/record obligations)
    - FCA requirements if PaySafe has any regulated activities (research and document)
    - Any contractual requirements (merchant agreements requiring data security)
@@ -201,7 +201,7 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
 
 | Framework | How Applied |
 |-----------|------------|
-| **PCI-DSS v4.0** | Full 12-requirement gap assessment for a payment processor |
+| **PCI DSS v4.0.1** | Full 12-requirement gap assessment for a payment processor |
 | **GDPR / UK GDPR** | Compliance checklist covering Articles 5, 6, 30, 33, 35 |
 | **ISO 27001 (partial)** | Referenced for security controls supporting PCI-DSS Req 3, 8, 10 |
 
@@ -209,8 +209,8 @@ PaySafe's annual external QSA (Qualified Security Assessor) audit is in **5 mont
 
 ## Week-Specific Resources
 
-- [PCI-DSS v4.0 Standard — pcisecuritystandards.org](https://www.pcisecuritystandards.org/document_library/) — Free download
-- [PCI-DSS v4.0 Quick Reference Guide](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf) — 2-page summary
+- [PCI DSS v4.0.1 Standard — pcisecuritystandards.org](https://www.pcisecuritystandards.org/document_library/) — Free download
+- [PCI DSS v4.0.1 Quick Reference Guide](https://www.pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf) — 2-page summary
 - [ICO Guide to UK GDPR — ico.org.uk](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/) — Complete guidance
 - [GDPR Full Text — gdpr-info.eu](https://gdpr-info.eu/) — Searchable; focus on Articles 5, 6, 30, 33, 35
 - [ICO Enforcement Actions](https://ico.org.uk/action-weve-taken/enforcement/) — Real cases; see what gaps lead to fines

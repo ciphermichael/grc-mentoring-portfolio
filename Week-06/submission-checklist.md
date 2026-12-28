@@ -21,7 +21,7 @@
 - [ ] Current vs Target Profile comparison
 - [ ] Spider/Radar chart visualization
 - [ ] Prioritized improvement roadmap
-- [ ] Executive maturity dashboard
+- [ ] Executive summary (2 pages)
 
 ---
 

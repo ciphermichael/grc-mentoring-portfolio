@@ -8,7 +8,7 @@
 | **Your Role** | GRC Consultant |
 | **Estimated Time** | 8–12 hours |
 | **Difficulty** | 🌟🌟 |
-| **Frameworks** | ISO 27001 (Clause 5), COBIT 2019, Three Lines of Defense |
+| **Frameworks** | ISO 27001 (Clause 5), COBIT 2019, Three Lines Model |
 
 ---
 
@@ -32,14 +32,14 @@ The FCA has given Apex 6 months to remediate these findings or face potential en
 ## Before You Start
 
 ### Pre-Work Checklist
-- [ ] Read `learning-guide.md` for Week 3 — especially the Three Lines of Defense explanation
+- [ ] Read `learning-guide.md` for Week 3 — especially the Three Lines Model explanation
 - [ ] Read the NCSC Board Toolkit for cyber governance guidance
-- [ ] Read the FCA's operational resilience policy statement (PS21/3)
+- [ ] Read the FCA's operational resilience policy statement (PS21/3, now SYSC 15A) and confirm whether Apex is in scope: it applies to specified firm types, including banks, insurers and enhanced-scope SM&CR firms
 - [ ] Review the IIA's updated Three Lines Model (2020) from theiia.org
 
 ### Questions to Answer Before Starting
 1. Why is it a governance risk that Apex's CISO reports to the CTO rather than directly to the CEO or board?
-2. What are the three lines of defense and which teams at Apex sit in each line?
+2. What are the three lines in the IIA Three Lines Model and which teams at Apex sit in each line?
 3. What is the difference between "Responsible" and "Accountable" in a RACI matrix?
 4. What should be in a Security Committee Charter?
 5. The FCA is a "supervisory" regulator. What does this mean for Apex's compliance obligations?
@@ -60,7 +60,7 @@ The FCA has given Apex 6 months to remediate these findings or face potential en
 
 3. **Section 2 — Governance Principles** (8 principles): Write 8 clear principles that will guide Apex's security governance. Examples: "Security is a business risk, not an IT problem." | "Board-level accountability for cyber risk is non-negotiable." | "All security decisions are risk-based and documented." Customise to reflect FCA regulated environment.
 
-4. **Section 3 — Three Lines of Defense Model**:
+4. **Section 3 — Three Lines Model**:
    - First Line (Business and IT Operations): Define which teams own and operate controls; their responsibilities
    - Second Line (GRC, Risk, Compliance): Define the CISO, GRC team, and DPO roles; oversight and advisory functions
    - Third Line (Internal Audit): Define Internal Audit's role; reinforce independence from CISO
@@ -93,7 +93,7 @@ The FCA has given Apex 6 months to remediate these findings or face potential en
    - Vendor risk assessment completion rate (100% of Tier 1 vendors annually)
    - Third-party audit finding remediation rate (75% within SLA)
 
-**Quality Bar:** Document reads as a real governance framework, not a textbook. FCA-specific context woven throughout. Three Lines of Defense clearly applied to Apex's actual team structure. KPIs are measurable with specific targets.
+**Quality Bar:** Document reads as a real governance framework, not a textbook. FCA-specific context woven throughout. Three Lines Model clearly applied to Apex's actual team structure. KPIs are measurable with specific targets.
 
 ---
 
@@ -185,10 +185,10 @@ The FCA has given Apex 6 months to remediate these findings or face potential en
 
 ### Deliverable 5: Security Governance Framework — Diagram
 
-**What It Is:** A visual diagram (created in Lucidchart, Draw.io, or PowerPoint) showing Apex's governance structure — committees, reporting lines, and Three Lines of Defense.
+**What It Is:** A visual diagram (created in Lucidchart, Draw.io, or PowerPoint) showing Apex's governance structure — committees, reporting lines, and Three Lines Model.
 
 **Instructions:**
-- Show the Three Lines of Defense as horizontal bands
+- Show the Three Lines Model as horizontal bands
 - Show committee hierarchy with reporting arrows
 - Show CISO reporting line (recommended: CISO → CEO, with dotted line to Board Risk Committee)
 - Use Apex branding colours if possible
@@ -199,7 +199,7 @@ The FCA has given Apex 6 months to remediate these findings or face potential en
 
 | Criterion | Weight | Description |
 |-----------|--------|-------------|
-| Framework Quality | 30% | Comprehensive, FCA-appropriate, Three Lines of Defense correctly applied |
+| Framework Quality | 30% | Comprehensive, FCA-appropriate, Three Lines Model correctly applied |
 | RACI Accuracy | 25% | RACI rules followed; one Accountable per activity; realistic for Apex |
 | Professional Quality | 25% | Board and regulator-ready documents |
 | Completeness | 20% | All 5 deliverables submitted |

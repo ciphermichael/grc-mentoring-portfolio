@@ -62,7 +62,7 @@ Each week includes 2 structured mentorship sessions:
 | 1 | Introduction to Cybersecurity GRC | TechStart Inc. | Foundations | ISO 27001, NIST CSF, SOC 2, GDPR | GRC landscape analysis; framework comparison | 🌟 |
 | 2 | Risk Management Fundamentals | CloudSafe Ltd. | Foundations | ISO 27001, ISO 27005, NIST SP 800-30 | Risk register; 5×5 matrix; FAIR intro | 🌟🌟 |
 | 3 | Security Governance Frameworks | Apex Financial Services | Foundations | ISO 27001, COBIT 2019, IIA Three Lines | Governance structure; RACI; committees | 🌟🌟 |
-| 4 | Introduction to Compliance Programs | PaySafe Corp | Foundations | PCI-DSS v4.0, GDPR | Gap assessment; compliance calendar; obligations register | 🌟🌟 |
+| 4 | Introduction to Compliance Programs | PaySafe Corp | Foundations | PCI DSS v4.0.1, GDPR | Gap assessment; compliance calendar; obligations register | 🌟🌟 |
 | 5 | ISO 27001:2022 Deep Dive | Xown Solutions | Frameworks | ISO 27001:2022 | SoA; gap assessment; implementation roadmap | 🌟🌟🌟 |
 | 6 | NIST Cybersecurity Framework 2.0 | CloudFirst Inc. | Frameworks | NIST CSF 2.0 | Maturity assessment; CSF Profile; radar chart | 🌟🌟🌟 |
 | 7 | Security Policy Development | RetailMax Ltd. | Frameworks | ISO 27001, NIST CSF | 10-policy library; policy register | 🌟🌟🌟 |
@@ -74,7 +74,7 @@ Each week includes 2 structured mentorship sessions:
 | 13 | Business Impact Analysis | GlobalLogistics Ltd. | Audit & Testing | ISO 22301, ISO 27001 | BIA; RTO/RPO/MTD/MBCO; BC strategy | 🌟🌟🌟 |
 | 14 | Incident Response and GRC Oversight | BioMed Ltd. | Audit & Testing | ISO 27001, NIST SP 800-61, GDPR | IR policy; IR plan; playbooks; breach notification | 🌟🌟🌟🌟 |
 | 15 | Security Metrics and Executive Reporting | TechCorp | Audit & Testing | ISO 27001, NIST CSF, CIS Controls | KPI dashboard; trend analysis; board briefing | 🌟🌟🌟 |
-| 16 | CIS Controls and Cross-Framework Mapping | SMBTech | Advanced GRC | CIS Controls v8, ISO 27001, NIST CSF | IG1 assessment; cross-framework mapping; cyber insurance | 🌟🌟🌟 |
+| 16 | CIS Controls and Cross-Framework Mapping | SMBTech | Advanced GRC | CIS Controls v8.1, ISO 27001, NIST CSF | IG1 assessment; cross-framework mapping; cyber insurance | 🌟🌟🌟 |
 | 17 | Enterprise Risk Assessment Program | GlobalBank PLC | Advanced GRC | ISO 27005, FAIR, ISO 27001 | FAIR quantitative analysis; enterprise risk register; risk appetite | 🌟🌟🌟🌟🌟 |
 | 18 | GRC Program Management | InsureCo | Advanced GRC | ISO 27001, SOC 2, GDPR | Multi-framework management; unified control library; GRC tools | 🌟🌟🌟🌟 |
 | 19 | Cloud and AI Security Governance | TechVenture Ltd. | Advanced GRC | NIST CSF, CIS AWS, NIST AI RMF | CIS AWS assessment; AI risk register; AI governance policy | 🌟🌟🌟🌟 |
@@ -128,7 +128,7 @@ Each week includes 2 structured mentorship sessions:
 - Business Impact Analysis for 8 processes (Week 13)
 - Incident Response Plan and 3 Playbooks (Week 14)
 - Security Metrics Dashboard and Board Briefing (Week 15)
-- CIS Controls v8 Assessment with Cross-Framework Mapping (Week 16)
+- CIS Controls v8.1 Assessment with Cross-Framework Mapping (Week 16)
 
 **Mock interview:** End of Week 12 — tested on internal audit methodology, control testing, and ISO 19011.
 
@@ -205,7 +205,7 @@ Your GitHub portfolio is your most powerful career asset. Recruiters and hiring 
 
 ### Demand and Growth
 
-The UK cybersecurity skills shortage exceeds 50,000 unfilled roles. GRC represents approximately 25–30% of all cybersecurity job postings — making it one of the largest and most accessible entry points. Drivers of demand: increasing regulation (GDPR enforcement, FCA operational resilience, NIS2, DORA), growth in ISO 27001 and SOC 2 as enterprise requirements, and rising cost of cyber incidents.
+The UK has a persistent cyber skills gap (DSIT's *Cyber security skills in the UK labour market* reports: annual shortfall about 3,500 in 2023; workforce about 143,000 in 2025; the 2026 report covers governance and compliance skills). GRC is one of the more accessible entry points. Drivers of demand: increasing regulation (UK GDPR enforcement, FCA operational resilience, the UK Cyber Security and Resilience Bill, and EU NIS2/DORA for firms operating in the EU), growth in ISO 27001 and SOC 2 as enterprise requirements, and rising cost of cyber incidents.
 
 ### Target Job Titles
 
@@ -243,9 +243,9 @@ Based on analysis of 500+ UK GRC job postings:
 
 | Cert | Body | Exam Cost | Study Time | Priority |
 |------|------|-----------|-----------|----------|
-| CompTIA Security+ (SY0-701) | CompTIA | ~£300 | 60–90 hrs | HIGH — pursue immediately |
-| Cyber Essentials | NCSC | ~£300 | 15–20 hrs | Medium — UK-specific value |
-| ISACA Cybersecurity Fundamentals | ISACA | Free | 10 hrs | Easy — free signal of ISACA engagement |
+| CompTIA Security+ (V8, SY0-801, from 17 Nov 2026; SY0-701 English retires 11 Jun 2027) | CompTIA | ~£300 | 60–90 hrs | HIGH — pursue immediately |
+| Cyber Essentials (learn the scheme — it certifies organisations, not individuals) | NCSC / IASME | Free guidance | 5–10 hrs | Medium — UK-specific value |
+| ISACA Cybersecurity Fundamentals | ISACA | Paid — check current price | 10 hrs | Easy — entry-level signal of ISACA engagement |
 
 ### Tier 2 — 6–18 Months Experience
 
@@ -315,12 +315,12 @@ Based on analysis of 500+ UK GRC job postings:
 
 - [NIST CSF 2.0](https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.29.pdf) — Full framework document
 - [NIST SP 800-30 Rev 1](https://csrc.nist.gov/publications/detail/sp/800-30/rev-1/final) — Risk assessment guide
-- [NIST SP 800-61 Rev 2](https://csrc.nist.gov/publications/detail/sp/800-61/rev-2/final) — Incident handling guide
-- [CIS Controls v8](https://www.cisecurity.org/controls/v8) — Free download
+- [NIST SP 800-61r3](https://csrc.nist.gov/pubs/sp/800/61/r3/final) — Incident handling guide
+- [CIS Controls v8.1](https://www.cisecurity.org/controls/v8) — Free download
 - [ICO Guide to UK GDPR](https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/) — UK privacy regulator guidance
 - [GDPR Full Text](https://gdpr-info.eu/) — Searchable EU GDPR
 - [NCSC Guidance Collection](https://www.ncsc.gov.uk/guidance) — All NCSC guidance free
-- [AICPA SOC 2 Trust Services Criteria](https://www.aicpa.org/resources/download/2017-trust-services-criteria-with-2022-points-of-focus-updates) — Free PDF
+- [AICPA 2017 Trust Services Criteria (revised points of focus, 2022)](https://www.aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022) — Free PDF
 
 ### Communities
 
@@ -354,4 +354,4 @@ Based on analysis of 500+ UK GRC job postings:
 
 ---
 
-*GRC Mentorship Programme | Version 3.0 | Updated 2025 | Aligned to ISO 27001:2022, NIST CSF 2.0, GDPR, PCI-DSS v4.0, CIS Controls v8*
+*GRC Mentorship Programme | Version 3.0 | Updated 2025 | Aligned to ISO 27001:2022, NIST CSF 2.0, GDPR, PCI DSS v4.0.1, CIS Controls v8.1*

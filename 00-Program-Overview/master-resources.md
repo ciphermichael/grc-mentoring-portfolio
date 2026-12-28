@@ -26,7 +26,7 @@
 | NIST SP 800-30 Rev 1 (Risk Assessment) | csrc.nist.gov/publications/detail/sp/800-30/rev-1/final | 2, 17 |
 | NIST SP 800-37 (Risk Management Framework) | csrc.nist.gov/publications/detail/sp/800-37/rev-2/final | 17 |
 | NIST SP 800-53 Rev 5 (Security Controls Catalogue) | csrc.nist.gov/publications/detail/sp/800-53/rev-5/final | 6, 16 |
-| NIST SP 800-61 Rev 2 (Incident Handling) | csrc.nist.gov/publications/detail/sp/800-61/rev-2/final | 14 |
+| NIST SP 800-61r3 (Incident Handling) | csrc.nist.gov/pubs/sp/800/61/r3/final | 14 |
 | NIST SP 800-100 (IS Handbook for Managers) | csrc.nist.gov/publications/detail/sp/800-100/final | 1, 3 |
 | NIST AI RMF 1.0 | airc.nist.gov/RMF_Overview | 19 |
 | NIST Cybersecurity Measures (IR 8286) | nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8286.pdf | 15 |
@@ -35,9 +35,9 @@
 
 | Resource | URL | Notes |
 |----------|-----|-------|
-| CIS Controls v8 Full Download | cisecurity.org/controls/v8 | Free; register to download |
-| CIS Controls v8 to ISO 27001 Mapping | cisecurity.org/cybersecurity-tools | Free mapping spreadsheet |
-| CIS Controls v8 to NIST CSF Mapping | cisecurity.org/cybersecurity-tools | Free mapping |
+| CIS Controls v8.1 Full Download | cisecurity.org/controls/v8 | Free; register to download |
+| CIS Controls v8.1 to ISO 27001 Mapping | cisecurity.org/cybersecurity-tools | Free mapping spreadsheet |
+| CIS Controls v8.1 to NIST CSF Mapping | cisecurity.org/cybersecurity-tools | Free mapping |
 | CIS Benchmarks (Technology-Specific) | cisecurity.org/cis-benchmarks | Free; AWS, Azure, Windows, Linux, M365 |
 | CIS CSAT Self-Assessment Tool | csat.cisecurity.org | Free online CIS assessment tracker |
 
@@ -53,12 +53,12 @@
 | EDPB Guidelines | edpb.europa.eu/our-work-tools/our-documents/guidelines | EU Data Protection Board guidance |
 | IAPP Privacy Resources | iapp.org/resources | Privacy news, GDPR articles |
 
-### PCI-DSS v4.0 (Free)
+### PCI DSS v4.0.1 (Free)
 
 | Resource | URL | Notes |
 |----------|-----|-------|
-| PCI-DSS v4.0 Standard | pcisecuritystandards.org/document_library | Free download; register required |
-| PCI-DSS v4.0 Quick Reference Guide | pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf | 2-page summary |
+| PCI DSS v4.0.1 Standard | pcisecuritystandards.org/document_library | Free download; register required |
+| PCI DSS v4.0.1 Quick Reference Guide | pcisecuritystandards.org/documents/PCI-DSS-v4-0-Quick-Reference-Guide.pdf | 2-page summary |
 | PCI SSC Training | pcisecuritystandards.org/training | Official PCI-DSS training |
 | Merchant Levels Explained | pcisecuritystandards.org/faq | Understanding Level 1, 2, 3, 4 |
 
@@ -66,8 +66,8 @@
 
 | Resource | URL | Notes |
 |----------|-----|-------|
-| AICPA SOC 2 Overview | us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome | Official description |
-| Trust Services Criteria 2017 (Updated) | aicpa.org/resources/download/2017-trust-services-criteria | Free PDF; the definitive TSC document |
+| AICPA & CIMA SOC 2 Overview | aicpa-cima.com/topic/audit-assurance/audit-and-assurance-greater-than-soc-2 | Official description (old us.aicpa.org link redirects) |
+| Trust Services Criteria 2017 (revised points of focus, 2022) | aicpa-cima.com/resources/download/2017-trust-services-criteria-with-revised-points-of-focus-2022 | Free PDF; the definitive TSC document |
 | Vanta SOC 2 Academy | vanta.com/resources/soc-2 | Excellent practical guides |
 | Secureframe SOC 2 Hub | secureframe.com/hub/soc-2 | Implementation guidance |
 
@@ -193,14 +193,14 @@
 
 **Why join:** ISACA is the premier professional body for GRC professionals. They own the CISA, CRISC, CGEIT, and CISM certifications. Membership provides access to the ISACA Journal, research publications, webinars, local chapter events, and the ISACA online community.
 
-- **Free:** ISACA Cybersecurity Fundamentals Certificate (entry-level; no experience required)
+- **Entry-level:** ISACA Cybersecurity Fundamentals Certificate (no experience required; paid — check current price)
 - **Membership cost:** ~£120/year
 - **Certifications:** CISA (IS Audit), CRISC (Risk Management), CGEIT (Governance), CISM (Security Management)
 - **Local chapters:** Find your nearest chapter at isaca.org/chapters
 
 ### IIA — Institute of Internal Auditors (theiia.org)
 
-**Why join:** For audit-focused GRC roles. IIA owns the CIA (Certified Internal Auditor) certification and publishes the IPPF (International Professional Practices Framework) which defines internal audit standards.
+**Why join:** For audit-focused GRC roles. IIA owns the CIA (Certified Internal Auditor) certification and publishes the Global Internal Audit Standards (effective 9 January 2025, replacing the IPPF's 2017 International Standards) and the Cybersecurity Topical Requirement (effective 5 February 2026).
 
 ### IAPP — International Association of Privacy Professionals (iapp.org)
 
@@ -208,7 +208,7 @@
 
 ### BCI — Business Continuity Institute (thebci.org)
 
-**Why join:** For business continuity and resilience roles. BCI owns the CBCI (Certificate of the BCI) certification. Good Practice Guidelines are free and excellent.
+**Why join:** For business continuity and resilience roles. BCI owns the CBCI (Certificate of the BCI) certification. The Good Practice Guidelines are excellent (a BCI member / paid resource).
 
 ---
 

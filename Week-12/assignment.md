@@ -14,7 +14,7 @@
 
 ## Scenario Brief — Read This Carefully
 
-**FinancePro Ltd.** is a 800-person UK financial services company providing investment management software to regulated wealth management firms. They are CREST-certified, ISO 27001 certified (certification due for renewal in 8 months), and currently preparing for their first SOC 2 Type II audit (their largest US client — Meridian Capital — has required one).
+**FinancePro Ltd.** is a 800-person UK financial services company providing investment management software to regulated wealth management firms. They use a CREST-accredited penetration testing provider (CREST accredits companies, not their clients), ISO 27001 certified (certification due for renewal in 8 months), and currently preparing for their first SOC 2 Type II audit (their largest US client — Meridian Capital — has required one).
 
 Their quarterly internal control testing programme is managed by the GRC Team. This quarter's control testing covers 15 controls across Access Control, Change Management, and Vulnerability Management. The GRC team has requested your assistance in completing the Q1 control testing workbook for this quarter.
 
@@ -38,8 +38,8 @@ Their quarterly internal control testing programme is managed by the GRC Team. T
 **Access Control (Controls 1–6):**
 1. CC6.2 / A.5.16: User provisioning — new accounts created only with manager approval
 2. CC6.3 / A.5.18: Access rights — access based on least privilege; role matrix exists and is followed
-3. CC6.5 / A.6.5: Offboarding — access removed within 24 hours of termination
-4. CC6.2 / A.8.5: MFA — all M365 accounts enforce MFA
+3. CC6.2 / A.5.18: Offboarding — access removed within 24 hours of termination (CC6.5 is asset disposal; A.6.5 is the leaver's continuing responsibilities)
+4. CC6.1 / A.8.5: MFA — all M365 accounts enforce MFA
 5. A.8.2: Privileged access — admin accounts separated from regular accounts (PAM used for network infra)
 6. A.5.18: Access reviews — quarterly access reviews completed for all in-scope systems
 
@@ -53,7 +53,7 @@ Their quarterly internal control testing programme is managed by the GRC Team. T
 11. A.8.8: Scanning — internal vulnerability scans conducted weekly
 12. A.8.8: Critical patch SLA — Critical CVEs patched within 48 hours of release
 13. A.8.8: High patch SLA — High CVEs patched within 7 days
-14. CC7.1: Penetration testing — annual penetration test conducted and findings tracked
+14. CC4.1: Penetration testing — annual penetration test conducted and findings tracked (penetration testing is a CC4.1 point of focus)
 15. A.8.8: Remediation tracking — all open vulnerabilities tracked in a remediation register
 
 **For each control, document:**
@@ -147,7 +147,7 @@ Example rows:
 
 | Framework | How Applied |
 |-----------|------------|
-| **ISO 27001:2022** | Controls tested against Annex A: A.5.16, A.5.18, A.6.5, A.8.2, A.8.5, A.8.8, A.8.32 |
+| **ISO 27001:2022** | Controls tested against Annex A: A.5.16, A.5.18, A.8.2, A.8.5, A.8.8, A.8.32 |
 | **SOC 2 Common Criteria** | Controls mapped to CC6 (access), CC7 (operations), CC8 (change management) |
 | **NIST CSF 2.0** | PROTECT and DETECT functions alignment |
 
@@ -156,7 +156,7 @@ Example rows:
 ## Week-Specific Resources
 
 - [AICPA: SOC 2 Common Criteria](https://us.aicpa.org/interestareas/frc/assuranceadvisoryservices/sorhome) — CC1–CC9 descriptions
-- [PCAOB AS 2201: Internal Control Testing](https://pcaobus.org/Standards/Auditing/Pages/AS2201.aspx) — Professional testing standards
+- [PCAOB AS 2201: Internal Control Testing](https://pcaobus.org/Standards/Auditing/Pages/AS2201.aspx) — US SOX standard; background on testing concepts only (SOC 2 uses AICPA attestation standards)
 - [ISACA: CISA Manual — Control Testing](https://www.isaca.org/credentialing/cisa) — IS control testing methodology
 - [CyberArk PAM Overview](https://www.cyberark.com/what-is/privileged-access-management/) — PAM context for Control 5
 - [Qualys Vulnerability Management](https://www.qualys.com/apps/vulnerability-management/) — Context for vulnerability management testing
